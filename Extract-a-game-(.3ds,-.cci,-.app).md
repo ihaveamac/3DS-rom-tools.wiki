@@ -29,7 +29,7 @@ This guide explains how you can extract the contents out of a game, decrypted or
     ```
 
     Explanation of possible arguments:
-    * `-n part` or `--ncch=part` - NCCH partition to use (use the table above), required
+    * `-n part` or `--ncch=part` - required, NCCH partition to use (use the table above)
     * `--exheader=file` - File to save the Extended Header to
     * `--logo=file` - File to save the Logo to
     * `--plainrgn=file` - File to save the Plain region to
