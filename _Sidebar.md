@@ -3,3 +3,7 @@ Decryption
 
 Extraction
 * [[Extract .3ds, .cci|Extract a game (.3ds, .cci)]]
+
+Extras
+* [[ctrtool arguments|ctrtool Terminal arguments]]
+* [[3dstool arguments|3dstool Terminal arguments]]
