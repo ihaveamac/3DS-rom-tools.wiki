@@ -1,5 +1,5 @@
 Decryption
-* [[Decrypt a game/app on a 3DS|Decrypt a game using a 3DS]]
+* [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
 
 Extraction
 * [[Extract .3ds, .cci|Extract a game (.3ds, .cci)]]
