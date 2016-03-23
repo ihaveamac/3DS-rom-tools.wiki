@@ -1,4 +1,3 @@
-# Decrypt a game on a 3DS console
 This guide explains how you can decrypt a game's contents so you can extract its files on a computer.
 
 ## Requirements
