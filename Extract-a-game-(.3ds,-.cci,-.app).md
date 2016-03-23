@@ -1,4 +1,3 @@
-# Extract a game's contents (.3ds, .cci, .app)
 This guide explains how you can extract the contents out of a game, decrypted or using XORpads.
 
 ## Requirements
