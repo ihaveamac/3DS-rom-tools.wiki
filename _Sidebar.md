@@ -7,3 +7,4 @@ Extraction
 Extras
 * [[ctrtool arguments|ctrtool Terminal arguments]]
 * [[3dstool arguments|3dstool Terminal arguments]]
+* [[3dstool samples|3dstool included samples]]
