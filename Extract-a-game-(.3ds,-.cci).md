@@ -3,8 +3,8 @@ This guide explains how you can extract the contents out of a game, decrypted or
 **This page is still very much a work in progress, but should be usable if you know enough about how to use ctrtool/3dstool.**
 
 ## Requirements
-* A decrypted game (use "Decrypt a game using a 3DS"), the more preferable option  
-  **or** XORpads for a rom (use "Generating XORpads for a 3ds/cxi" (WIP))
+* A decrypted game, the more preferable option  
+  **or** XORpads for a rom
 * [ctrtool](https://github.com/profi200/Project_CTR/releases)  
   If you are not using a 64-bit operating system, you must build the source yourself for now.
 * [3dstool](https://github.com/dnasdw/3dstool/releases), required if using XORpads  
