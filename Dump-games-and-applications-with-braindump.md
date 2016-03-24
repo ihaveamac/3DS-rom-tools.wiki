@@ -1,0 +1,16 @@
+This guide explains how you can dump a game's ExeFS and RomFS using braindump, a homebrew program that works on the latest 3DS firmware version.
+
+If you have a 3DS system with <=9.2.0-X or arm9loaderhax, you are able to get more complete dumps if you use [[uncart|Dump game cards with uncart]] for game cards, or [[FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]]/[[GroovyCIA|Download Nintendo eShop purchases and other downloads with GroovyCIA]] to download eShop purchases with a dumped `ticket.db`.
+
+## Limitations
+* You can only get a game or application's ExeFS and RomFS.
+* This does not work for titles that are using 9.6 digital game encryption.
+* The dumps cannot be used alone to build .3ds/.cia files.
+
+## Requirements
+* A 3DS system with access to *hax 2.5 or later
+* [braindump](https://github.com/neobrain/braindump/releases) by neobrain
+* Some patience with huge games
+
+## Setting up
+* *Work in progress*
