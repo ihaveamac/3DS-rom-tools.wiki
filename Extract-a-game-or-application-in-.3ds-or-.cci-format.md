@@ -1,7 +1,5 @@
 This guide explains how you can extract the contents out of a game or application, using a decrypted rom or XORpads.
 
-**This page is still very much a work in progress, but should be usable if you know enough about how to use ctrtool/3dstool.**
-
 ## Requirements
 * A decrypted game, the more preferable option  
   **or** XORpads for an encrypted game
@@ -50,7 +48,19 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
     Explanation of possible arguments for this situation:
-    * *Work in progress*
+    * `-x` or `--extract` - Extract the file
+    * `-v` or `--verbose` - Print more information
+    * `-t` or `--type` - optional, Type of file
+    * `-f` or `--file` - required, Target file
+    * `--header` - File to save the NCSD header to
+    * `-0` or `--partition0` - Save Partition 0
+    * `-1` or `--partition1` - Save Partition 1
+    * `-2` or `--partition2` - Save Partition 2
+    * `-3` or `--partition3` - Save Partition 3
+    * `-4` or `--partition4` - Save Partition 4
+    * `-5` or `--partition5` - Save Partition 5
+    * `-6` or `--partition6` - Save Partition 6
+    * `-7` or `--partition7` - Save Partition 7
 
 3. Extract the contents the CXI. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
@@ -92,7 +102,19 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
     Explanation of possible arguments for this situation:
-    * *Work in progress*
+    * `-x` or `--extract` - Extract the file
+    * `-v` or `--verbose` - Print more information
+    * `-t` or `--type` - optional, Type of file
+    * `-f` or `--file` - required, Target file
+    * `--header` - File to save the NCSD header to
+    * `-0` or `--partition0` - Save Partition 0
+    * `-1` or `--partition1` - Save Partition 1
+    * `-2` or `--partition2` - Save Partition 2
+    * `-3` or `--partition3` - Save Partition 3
+    * `-4` or `--partition4` - Save Partition 4
+    * `-5` or `--partition5` - Save Partition 5
+    * `-6` or `--partition6` - Save Partition 6
+    * `-7` or `--partition7` - Save Partition 7
 
 3. Extract the contents of the CXI using the XORpads. For example...
    If you have one ExeFS XORpad (`000400000XXXXX00.Main.exefs_norm.xorpad`):
@@ -108,7 +130,20 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
     Explanation of possible arguments for this situation:
-    * *Work in progress*
+    * `-x` or `--extract` - Extract the file
+    * `-v` or `--verbose` - Print more information
+    * `-t` or `--type` - optional, Type of file
+    * `-f` or `--file` - required, Target file
+    * `--romfs` - File to save the RomFS to
+    * `--exefs` - File to save the ExeFS to
+    * `--exh` or `--extendedheader` - File to save the Extended Header to
+    * `--exefs-xor` - XORpad for ExeFS
+    * `--exefs-top-xor` - XORpad for ExeFS (7.x NCCH)
+    * `--romfs-xor` - XORpad for RomFS
+    * `--exh-xor` or `--extendedheader-xor` - XORpad for Extended Header
+    * `--header` - File to save the NCCH header to
+    * `--logo` or `--logoregion` - File to save the Logo to
+    * `--plain` or `--plainregion` - File to save the Plain region to
 
     Possible XORpads (all beginning with `000400000XXXXX00`):
     * `.Main.exheader.xorpad` - Game Executable ExHeader
