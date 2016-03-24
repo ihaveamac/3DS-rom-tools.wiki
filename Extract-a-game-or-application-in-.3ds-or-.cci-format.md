@@ -148,8 +148,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `.Main.romfs.xorpad` - Game Executable RomFS
     * `.Manual.romfs.xorpad` - Manual RomFS
     * `.DownloadPlay.romfs.xorpad` - Download Play Child container RomFS
-    * `.Partition7.romfs.xorpad` - New3DS Update Data RomFS
-    * `.UpdateData.romfs.xorpad` - Old3DS Update Data RomFS
+    * `.N3DSUpdateData.romfs.xorpad` - New3DS Update Data RomFS
+    * `.O3DSUpdateData.romfs.xorpad` - Old3DS Update Data RomFS
 
 4. Extract the contents of the ExeFS and RomFS.
 
