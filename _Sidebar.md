@@ -6,6 +6,7 @@ Extraction
 * [[Extract .cia|Extract a game or application in .cia format]]
 
 Extras
+* [[Glossary|Glossary]]
 * [[ctrtool arguments|ctrtool Terminal arguments]]
 * [[3dstool arguments|3dstool Terminal arguments]]
 * [[3dstool samples|3dstool included samples]]
