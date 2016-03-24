@@ -4,3 +4,5 @@
 * **CFA** - CTR File Archive
 * **CIA** - CTR Importable Archive  
   Can be installed on a developer unit or console with access to "total control" hacks (e.g. Custom Firmware).
+
+* **RomFS** - ROM filesystem
