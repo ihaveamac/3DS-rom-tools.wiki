@@ -27,10 +27,10 @@ This guide explains how you can decrypt a game's contents so you can extract its
         - [SEEDDB Title List](http://pastebin.com/zNM8zYwa)
 
 ## Decrypting
-1. Place your games (.3ds, .cci, .app, .cia) in `/D9Game`.
+1. Place your games (.3ds, .cci, .cia) in `/D9Game`.
 2. Enter Decrypt9 using one of the various entry points.
 3. Choose "Game Decryptor Options".
-4. Choose "NCCH/NCSD Decryptor" (.3ds, .cci, .app), or "CIA Decryptor (deep)" (.cia).
+4. Choose "NCCH/NCSD Decryptor" (.3ds, .cci), or "CIA Decryptor (deep)" (.cia).
 5. Wait for the process to finish.
 6. Your games should now be decrypted and usable on a computer.
 
