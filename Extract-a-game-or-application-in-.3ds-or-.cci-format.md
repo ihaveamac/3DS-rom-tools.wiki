@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of a game, decrypted or using XORpads.
+This guide explains how you can extract the contents out of a game or application, using a decrypted rom or XORpads.
 
 **This page is still very much a work in progress, but should be usable if you know enough about how to use ctrtool/3dstool.**
 
