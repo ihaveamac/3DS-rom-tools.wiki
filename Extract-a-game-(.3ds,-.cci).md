@@ -28,7 +28,7 @@ This guide explains how you can extract the contents out of a game, decrypted or
     ctrtool -n 0 --exefsdir=exefs --romfsdir=romfs game.3ds
     ```
 
-    Explanation of possible arguments:
+    Explanation of possible arguments for this situation:
     * `-n part` or `--ncch=part` - required, NCCH partition to use (use the table above)
     * `--exheader=file` - File to save the Extended Header to
     * `--logo=file` - File to save the Logo to
@@ -40,7 +40,37 @@ This guide explains how you can extract the contents out of a game, decrypted or
     * `--listromfs` - List RomFS contents
 
 ## Method 2 - Decrypted game with 3dstool
-*Work in progress*
+1. Put your rom in its own folder.
+2. Extract the CXI/CFA of the rom. For example, to extract the Game Executable and Manual:
+
+    ```bash
+    3dstool -xvt01f cci 0.cxi 1.cfa game.3ds
+    ```
+
+    Explanation of possible arguments for this situation:
+    * *Work in progress*
+
+3. Extract the contents of the CXI. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
+
+    ```bash
+    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
+    ```
+
+    Explanation of possible arguments for this situation:
+    * *Work in progress*
+
+4. Extract the contents of the ExeFS and RomFS.
+
+    ```bash
+    3dstool -xvtf romfs romfs.bin --romfs-dir romfs
+    3dstool -xvtf exefs exefs.bin --exefs-dir exefs --header exefsheader.bin
+    ```
+
+5. *Only required if code.bin needs modifications:* Decompress the code.bin.
+
+    ```bash
+    3dstool -uvf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
+    ```
 
 ## Method 2 - XORpads with 3dstool
 *Work in progress*
