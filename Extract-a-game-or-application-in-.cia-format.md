@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of a game or application, using a decrypted rom or XORpads.
+This guide explains how you can extract the contents out of a game or application, using a decrypted CIA.
 
 ## Requirements
 * A decrypted game
