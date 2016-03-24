@@ -20,6 +20,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     6 | New3DS Update Data | [[CFA|Glossary]]
     7 | Old3DS Update Data | [[CFA|Glossary]]
 
+  3, 4, and 5 do exist and can be extracted, but don't usually contain anything. 
+
 ## Method 1 - Decrypted game with ctrtool
 1. Put your rom in its own folder.
 2. Extract the contents of the rom. For example, to extract the ExeFS and RomFS to directories from first NCCH partition:
@@ -56,9 +58,6 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `-0` or `--partition0` - Save Partition 0
     * `-1` or `--partition1` - Save Partition 1
     * `-2` or `--partition2` - Save Partition 2
-    * `-3` or `--partition3` - Save Partition 3
-    * `-4` or `--partition4` - Save Partition 4
-    * `-5` or `--partition5` - Save Partition 5
     * `-6` or `--partition6` - Save Partition 6
     * `-7` or `--partition7` - Save Partition 7
 
@@ -110,9 +109,6 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `-0` or `--partition0` - Save Partition 0
     * `-1` or `--partition1` - Save Partition 1
     * `-2` or `--partition2` - Save Partition 2
-    * `-3` or `--partition3` - Save Partition 3
-    * `-4` or `--partition4` - Save Partition 4
-    * `-5` or `--partition5` - Save Partition 5
     * `-6` or `--partition6` - Save Partition 6
     * `-7` or `--partition7` - Save Partition 7
 
