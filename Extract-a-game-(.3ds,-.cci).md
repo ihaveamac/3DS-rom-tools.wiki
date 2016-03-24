@@ -1,5 +1,7 @@
 This guide explains how you can extract the contents out of a game, decrypted or using XORpads.
 
+**This page is still very much a work in progress, but should be usable if you know enough about how to use ctrtool/3dstool.**
+
 ## Requirements
 * A decrypted game (use "Decrypt a game using a 3DS"), the more preferable option  
   **or** XORpads for a rom (use "Generating XORpads for a 3ds/cxi" (WIP))
@@ -41,7 +43,7 @@ This guide explains how you can extract the contents out of a game, decrypted or
 
 ## Method 2 - Decrypted game with 3dstool
 1. Put your rom in its own folder.
-2. Extract the CXI/CFA of the rom. For example, to extract the Game Executable and Manual:
+2. Extract the CXI/CFAs of the rom. For example, to extract the Game Executable and Manual:
 
     ```bash
     3dstool -xvt01f cci 0.cxi 1.cfa game.3ds
@@ -50,7 +52,7 @@ This guide explains how you can extract the contents out of a game, decrypted or
     Explanation of possible arguments for this situation:
     * *Work in progress*
 
-3. Extract the contents of the CXI. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
+3. Extract the contents the CXI. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
     ```bash
     3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
@@ -72,5 +74,42 @@ This guide explains how you can extract the contents out of a game, decrypted or
     3dstool -uvf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
     ```
 
-## Method 2 - XORpads with 3dstool
-*Work in progress*
+## Method 3 - XORpads with 3dstool
+1. Put your rom and XORpads in a folder.
+2. Extract the CXI/CFA from the rom.
+
+    ```bash
+    3dstool -xvt01f cci 0.cxi 1.cfa game.3ds
+    ```
+
+    Explanation of possible arguments for this situation:
+    * *Work in progress*
+
+3. Extract the contents of the CXI using the XORpads. For example...
+   If you have one ExeFS XORpad (`000400000XXXXX00.Main.exefs_norm.xorpad`):
+
+    ```bash
+    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
+    ```
+
+   If you have two ExeFS XORpads (`000400000XXXXX00.Main.exefs_norm.xorpad` and `000400000XXXXX00.Main.exefs_7x.xorpad`):
+
+    ```bash
+    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-xor 000400000XXXXX00.Main.exefs_7x.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
+    ```
+
+    Explanation of possible arguments for this situation:
+    * *Work in progress*
+
+4. Extract the contents of the ExeFS and RomFS.
+
+    ```bash
+    3dstool -xvtf romfs romfs.bin --romfs-dir romfs
+    3dstool -xvtf exefs exefs.bin --exefs-dir exefs --header exefsheader.bin
+    ```
+
+5. *Only required if code.bin needs modifications:* Decompress the code.bin.
+
+    ```bash
+    3dstool -uvf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
+    ```
