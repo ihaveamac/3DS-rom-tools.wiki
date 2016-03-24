@@ -24,7 +24,7 @@ This guide explains how you can decrypt a game's contents so you can extract its
     - `seeddb.bin` - 9.6 digital game/application encryption
         - Needed for digital/CIA games
         - Contains game-specific seeds
-        - [SEEDDB Title List](http://pastebin.com/zNM8zYwa)
+        - [SEEDDB Title List](http://pastebin.com/zNM8zYwa) (includes Title IDs and seeds)
 
 ## Decrypting
 1. Place your games (.3ds, .cci, .cia) in `/D9Game`.
