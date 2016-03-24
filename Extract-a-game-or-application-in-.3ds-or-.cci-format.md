@@ -101,6 +101,16 @@ This guide explains how you can extract the contents out of a game or applicatio
     Explanation of possible arguments for this situation:
     * *Work in progress*
 
+    Possible XORpads:
+    * `000400000XXXXX00.Main.exheader.xorpad` - Game Executable ExHeader
+    * `000400000XXXXX00.Main.exefs_norm.xorpad` - Game Executable ExeFS
+    * `000400000XXXXX00.Main.exefs_7x.xorpad`- Game Executable Exefs (7.x)
+    * `000400000XXXXX00.Main.romfs.xorpad` - Game Executable RomFS
+    * `000400000XXXXX00.Manual.romfs.xorpad` - Manual RomFS
+    * `000400000XXXXX00.DownloadPlay.romfs.xorpad` - Download Play Child container RomFS
+    * `000400000XXXXX00.Partition7.romfs.xorpad` - New3DS Update Data RomFS
+    * `000400000XXXXX00.UpdateData.romfs.xorpad` - Old3DS Update Data RomFS
+
 4. Extract the contents of the ExeFS and RomFS.
 
     ```bash
