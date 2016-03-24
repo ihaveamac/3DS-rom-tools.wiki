@@ -1,6 +1,6 @@
 This will tell you how you can trim a .3ds or .cci to remove or add padding.
 
-# Requirements
+## Requirements
 * [3dstool](https://github.com/dnasdw/3dstool/releases)  
   If you are not using Windows, you must build the source yourself for now.
 
