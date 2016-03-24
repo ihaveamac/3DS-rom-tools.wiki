@@ -14,9 +14,9 @@ This guide explains how you can extract the contents out of a game or applicatio
 
     Index | Use | Type
     --- | --- | ---
-    0 | Game Executable | CXI
-    1 | Manual | CFA
-    2 | Download Play Child container | CFA
+    0 | Game Executable | [[CXI|Glossary]]
+    1 | Manual | [[CFA|Glossary]]
+    2 | Download Play Child container | [[CFA|Glossary]]
 
 ## Extracting
 1. Put your CIA in its own folder.
