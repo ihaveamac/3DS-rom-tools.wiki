@@ -1,7 +1,5 @@
 This guide explains how you can extract the contents out of a game or application, using a decrypted rom or XORpads.
 
-**This page is still very much a work in progress, but should be usable if you know enough about how to use ctrtool/3dstool.**
-
 ## Requirements
 * A decrypted game
 * [ctrtool](https://github.com/profi200/Project_CTR/releases)  
