@@ -4,7 +4,7 @@ This will tell you how you can trim a .3ds or .cci to remove or add padding.
 * [3dstool](https://github.com/dnasdw/3dstool/releases) 
   If you are not using Windows, you must build the source yourself for now.
 
-# Trim
+## Trim
 Use this command on a padded rom:
 ```bash
 3dstool -rvtf cci game.3ds
@@ -16,7 +16,7 @@ Explanation of possible arguments for this situation:
 * `-t` or `--type` - optional, Type of file
 * `-f` or `--file` - required, Target file
 
-# Pad
+## Pad
 Use this command on a trimmed rom:
 ```bash
 3dstool -pvtf cci game.3ds
