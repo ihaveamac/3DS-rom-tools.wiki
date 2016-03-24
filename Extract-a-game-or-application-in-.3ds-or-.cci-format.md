@@ -59,7 +59,16 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
     Explanation of possible arguments for this situation:
-    * *Work in progress*
+    * `-x` or `--extract` - Extract the file
+    * `-v` or `--verbose` - Print more information
+    * `-t` or `--type` - optional, Type of file
+    * `-f` or `--file` - required, Target file
+    * `--romfs` - File to save the RomFS to
+    * `--exefs` - File to save the ExeFS to
+    * `--exh` or `--extendedheader` - File to save the Extended Header to
+    * `--header` - File to save the NCCH header to
+    * `--logo` or `--logoregion` - File to save the Logo to
+    * `--plain` or `--plainregion` - File to save the Plain region to
 
 4. Extract the contents of the ExeFS and RomFS.
 
