@@ -141,7 +141,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--logo` or `--logoregion` - File to save the Logo to
     * `--plain` or `--plainregion` - File to save the Plain region to
 
-    Possible XORpads (all beginning with `000400000XXXXX00`):
+    Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
     * `.Main.exheader.xorpad` - Game Executable ExHeader
     * `.Main.exefs_norm.xorpad` - Game Executable ExeFS
     * `.Main.exefs_7x.xorpad`- Game Executable Exefs (7.x)
