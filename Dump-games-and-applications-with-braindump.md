@@ -13,4 +13,10 @@ If you have a 3DS system with <=9.2.0-X or arm9loaderhax, you are able to get mo
 * Some patience with huge games
 
 ## Setting up
-* *Work in progress*
+* Use an entry point for \*hax to enter the Homebrew Launcher.
+* Find and choose braindump. By default it has a "?" icon.
+* Pick the title you wish to dump.
+* If braindump starts, wait for the ExeFS/RomFS to finish dumping.
+
+## What's next?
+* You can decrypt this rom using Decrypt9 to extract the contents of it.
