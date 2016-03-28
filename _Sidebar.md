@@ -15,8 +15,6 @@ Extraction
 * [[Extract ExeFS/RomFS|Extract ExeFS and RomFS]]
 
 Rebuilding
-<!-- I don't know if rebuilding a .3ds would really be useful. I'm trying to achieve everything using the Terminal.
-* [[Rebuild .3ds|Rebuilding a game or application in .3ds format]] -->
 * [[Rebuild .cia|Rebuilding a game or application in .cia format]]
 * [[Rebuild for HANS|Rebuilding a game or application for use with HANS]]
 
