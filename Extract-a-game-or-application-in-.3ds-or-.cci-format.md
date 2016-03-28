@@ -61,11 +61,11 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `-t` or `--type` - optional, Type of file
     * `-f` or `--file` - required, Target file
     * `--header` - File to save the NCSD header to
-    * `-0` or `--partition0` - Save Partition 0
-    * `-1` or `--partition1` - Save Partition 1
-    * `-2` or `--partition2` - Save Partition 2
-    * `-6` or `--partition6` - Save Partition 6
-    * `-7` or `--partition7` - Save Partition 7
+    * `-0` or `--partition0` - Save Partition 0 (Game Executable)
+    * `-1` or `--partition1` - Save Partition 1 (Manual)
+    * `-2` or `--partition2` - Save Partition 2 (Download Play Child container)
+    * `-6` or `--partition6` - Save Partition 6 (New3DS Update Data)
+    * `-7` or `--partition7` - Save Partition 7 (Old3DS Update Data)
 
 3. Extract the contents the CXI. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
@@ -112,11 +112,11 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `-t` or `--type` - optional, Type of file
     * `-f` or `--file` - required, Target file
     * `--header` - File to save the NCSD header to
-    * `-0` or `--partition0` - Save Partition 0
-    * `-1` or `--partition1` - Save Partition 1
-    * `-2` or `--partition2` - Save Partition 2
-    * `-6` or `--partition6` - Save Partition 6
-    * `-7` or `--partition7` - Save Partition 7
+    * `-0` or `--partition0` - Save Partition 0 (Game Executable)
+    * `-1` or `--partition1` - Save Partition 1 (Manual)
+    * `-2` or `--partition2` - Save Partition 2 (Download Play Child container)
+    * `-6` or `--partition6` - Save Partition 6 (New3DS Update Data)
+    * `-7` or `--partition7` - Save Partition 7 (Old3DS Update Data)
 
 3. Extract the contents of the CXI using the XORpads. For example...
    If you have one ExeFS XORpad (`000400000XXXXX00.Main.exefs_norm.xorpad`):
