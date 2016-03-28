@@ -41,6 +41,12 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--romfsdir=dir` - Directory to save the RomFS contents to
     * `--listromfs` - List RomFS contents
 
+**Note**: ctrtool can't extract the NCCH header. You can use 3dstool on "`contents.0000.xxxxxxxx`" to extract, or save the first 512 bytes of it to a file.
+
+```bash
+3dstool -xvtf cxi contents.0000.xxxxxxxx --header ncchheader.bin
+```
+
 ## Method 2 - Decrypted game with 3dstool
 1. Put your rom in its own folder.
 2. Extract the CXI/CFAs of the rom. For example, to extract the Game Executable and Manual:
