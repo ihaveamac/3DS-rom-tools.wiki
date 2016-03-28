@@ -52,3 +52,4 @@ This guide explains how you can extract the contents out of a game or applicatio
 
 ```bash
 3dstool -xvtf cxi contents.0000.xxxxxxxx --header ncchheader.bin
+```
