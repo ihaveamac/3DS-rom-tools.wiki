@@ -41,7 +41,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--romfsdir=dir` - Directory to save the RomFS contents to
     * `--listromfs` - List RomFS contents
 
-**Note**: ctrtool can't extract the NCCH header. You can use 3dstool on "`contents.0000.xxxxxxxx`" to extract, or save the first 512 bytes of it to a file.
+**Note**: ctrtool can't extract the NCCH header. You can save the first 512 bytes of it to a file, or use 3dstool on "`contents.0000.xxxxxxxx`".
 
 ```bash
 3dstool -xvtf cxi contents.0000.xxxxxxxx --header ncchheader.bin
