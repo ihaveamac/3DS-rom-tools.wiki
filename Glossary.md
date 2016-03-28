@@ -12,4 +12,5 @@
 
 ----
 
-* **RomFS** - ROM filesystem
+* **ExeFS** - Executable Filesystem
+* **RomFS** - Read-Only Filesystem
