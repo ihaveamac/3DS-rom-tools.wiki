@@ -36,6 +36,8 @@ This guide explains how you can decrypt a game's contents so you can extract its
 
 ## Common Errors
 `/Decrypt9/Decrypt9.log` can contain errors that might have happened decrypting games.
-- "7.x crypto will fail on O3DS < 7.x or A9LH", "Secure3 crypto will fail", "Secure4 crypto will fail"
+- "7.x crypto will fail on O3DS < 7.x or A9LH"  
+  "Secure3 crypto will fail"  
+  "Secure4 crypto will fail"
     - You need the appropriate key above.
 - *More will be added here...*
