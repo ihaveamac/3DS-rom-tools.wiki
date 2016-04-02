@@ -43,7 +43,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
     1 | Manual | [[CFA|Glossary]]
     2 | Download Play Child container | [[CFA|Glossary]]
 
-## Rebuilding from extracted .cia contents
+## Rebuilding from extracted decrypted CIA contents
 **Warning**: This is currently not fully tested.
 
 This is assuming you have extracted the ExeFS and RomFS out of the CIA's Game Executable.  
