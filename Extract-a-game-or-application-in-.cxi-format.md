@@ -1,6 +1,6 @@
 This guide explains how you can extract the contents out of a game or application, using a decrypted CXI.
 
-Usually you would only have a .cxi if you dumped a game using braindump. In many other cases, the .cxi might have been extracted from a different file, in which case you should use the appropriate guide instead:
+Usually you would only have a file with the .cxi extension if you dumped a game using braindump. In many other cases, the .cxi might have been extracted from a different file, in which case you should use the appropriate guide instead:
 * [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]]
 * [[Extract .cia|Extract a game or application in .cia format]]
 

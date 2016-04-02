@@ -2,6 +2,8 @@ This guide explains how you can rebuild a CIA from the extracted contents of a g
 
 This guide is focused on rebuilding contents that were already extracted from a .3ds/.cci/.cia.
 
+**This page is still a work in progress, and not everything on it has been fully tested.**
+
 ## Requirements
 * [Python 2.7](https://www.python.org/downloads/release/python-2711/)
 * [ctrtool and makerom](https://github.com/profi200/Project_CTR/releases)  
@@ -42,7 +44,67 @@ This guide is focused on rebuilding contents that were already extracted from a 
     2 | Download Play Child container | [[CFA|Glossary]]
 
 ## Rebuilding from extracted .cia contents
-* *Work in progress*
+**Warning**: This is currently not fully tested.
 
-## Rebuilding from decrypted .3ds/.cia
+This is assuming you have extracted the ExeFS and RomFS out of the CIA's Game Executable.  
+If the game supports Download Play, you would want the container as well (usually `contents.0002.xxxxxxxx` if extracted with ctrtool)
+
+1. Use `rsfgen_cia.py` on the CIA and a copy of the dummy RSF:
+
+    ```bash
+    python rsfgen_cia.py -c original_game.cia -o game.rsf
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-c` or `--cia` - CIA file to use
+    * `-o` or `--rsf` - Template RSF to use and write to
+    * `-f icon` or `--regionfree icon` - Apply region-free to the specified `icon.bin`
+    * `-s` or `--spoof` - Spoof the minimum required kernel version to 2.33 (4.0 NATIVE_FIRM)
+
+    You should make sure the RSF doesn't display garbage data. If it does, your CIA might be encrypted.
+    * [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
+
+2. Extract the "contents" if it isn't already:
+
+    ```bash
+    ctrtool --contents=contents original_game.cia
+    ```
+
+3. Extract the ExeFS if it isn't already:
+
+    ```bash
+    ctrtool --exefsdir=exefs --decompresscode contents.0000.xxxxxxxx
+    ```
+    *or, if you have an `exefs.bin` file:*
+    ```bash
+    ctrtool -t exefs --exefsdir=exefs --decompresscode exefs.bin
+    ```
+
+4. Extract the ExHeader if it isn't already:
+
+    ```bash
+    ctrtool --exheader=exheader.bin contents.0000.xxxxxxxx
+    ```
+
+5. Use makerom to rebuild the Game Executable from the extracted contents and RSF:
+
+    ```bash
+    makerom -f cxi -o game.cxi -target t -rsf game.rsf -icon exefs/icon.bin -banner exefs/banner.bin -code exefs/code.bin -exheader exheader.bin -romfs romfs.bin
+    ```
+
+    Explanation of possible arguments for this situation:
+    * *Work in progress*
+
+6. Use makerom to rebuild the CIA with contents. Include any others you might want, with the appropriate index.
+
+    ```bash
+    makerom -f cia -o game.cia -content game.cxi:0 manual.cfa:1 dlpchild.cfa:2
+    ```
+
+    Explanation of possible arguments for this situation:
+    * *Work in progress*
+
+*Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/D9Game`, then go to "Game Decryptor Options" and "CIA Encryptor (NCCH)".
+
+## Rebuilding from decrypted .3ds/.cci
 * *Work in progress*
