@@ -10,14 +10,14 @@ This guide explains how you can rebuild a RomFS and use decompressed code for us
 * Use 3dstool to rebuild the RomFS:
 
     ```bash
-    3dstool -cvtf romfs XXXXXX00.romfs -romfs-dir romfs
+    3dstool -cvtf romfs XXXXXX00.romfs --romfs-dir romfs
     ```
 
 * Name the filename after the last 8 characters of the title ID, with the extension `.romfs`.  
   Or, if using a text file with HANS (e.g. `eshop.txt`), use its file name (e.g. `eshop.romfs`)
 * Place this file in `/hans` on your SD card.
 
-## Using decompressed code
+## Using custom, decompressed code
 * If your `code.bin` is not decompressed, use 3dstool to decompress it:
 
     ```bash
