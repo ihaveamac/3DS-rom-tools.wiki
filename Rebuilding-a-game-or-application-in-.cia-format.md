@@ -33,7 +33,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
   3, 4, and 5 do exist and can be extracted, but don't usually contain anything. 
 
 * Content Indexes for a game or application (.cia)  
-  Downloadable Content (including Themes) do not follow this format.
+  Downloadable Content (including Themes) do not follow this format. Some system titles also only use a [[CFA|Glossary]] as the first index.
 
     Index | Use | Type
     --- | --- | ---
@@ -41,4 +41,8 @@ This guide is focused on rebuilding contents that were already extracted from a 
     1 | Manual | [[CFA|Glossary]]
     2 | Download Play Child container | [[CFA|Glossary]]
 
-## *Work in progress*
+## Rebuilding from extracted .cia contents
+* *Work in progress*
+
+## Rebuilding from decrypted .3ds/.cia
+* *Work in progress*
