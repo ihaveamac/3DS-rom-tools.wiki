@@ -22,5 +22,6 @@ Extras
 * [[Trim/pad a .3ds/.cci|Trim or pad a .3ds or .cci]]
 * [[Glossary|Glossary]]
 * [[ctrtool arguments|ctrtool Terminal arguments]]
+* [[makerom arguments|makerom Terminal arguments]]
 * [[3dstool arguments|3dstool Terminal arguments]]
 * [[3dstool samples|3dstool included samples]]

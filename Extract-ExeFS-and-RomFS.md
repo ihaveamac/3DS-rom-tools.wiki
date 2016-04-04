@@ -20,6 +20,7 @@ Usually you would only have just ExeFS/RomFS files if you dumped a game using an
     * `-t` or `--type` - Type of file (oddly required for extracting ExeFS, but not other types?)
     * `--exefsdir=dir` - Directory to save the ExeFS contents to
     * `--decompresscode` - Decompress code.bin
+
 2. Extract the contents of the RomFS. For example:
 
     ```bash
