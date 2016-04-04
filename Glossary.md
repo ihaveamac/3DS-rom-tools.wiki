@@ -14,3 +14,4 @@
 
 * **ExeFS** - Executable Filesystem
 * **RomFS** - Read-Only Filesystem
+* **RSF** - ROM Spec File 

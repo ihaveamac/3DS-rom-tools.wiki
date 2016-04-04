@@ -59,7 +59,7 @@ If the game supports Download Play, you would want the container as well (usuall
     Explanation of possible arguments for this situation:
     * `-c` or `--cia` - CIA file to use
     * `-o` or `--rsf` - Template RSF to use and write to
-    * `-f icon` or `--regionfree icon` - Apply region-free to the specified `icon.bin`
+    * `-f icon` or `--regionfree icon` - Apply region-free to the specified icon (usually `icon.bin`)
     * `-s` or `--spoof` - Spoof the minimum required kernel version to 2.33 (4.0 NATIVE_FIRM)
 
     You should make sure the RSF doesn't display garbage data. If it does, your CIA might not be fully decrypted.  
@@ -95,11 +95,21 @@ If the game supports Download Play, you would want the container as well (usuall
 6. Use makerom to rebuild the Game Executable from the extracted contents and RSF:
 
     ```bash
-    makerom -f cxi -o game.cxi -target t -rsf game.rsf -icon exefs/icon.bin -banner exefs/banner.bin -code exefs/code.bin -exheader exheader.bin -romfs romfs.bin
+    makerom -f cxi -o game.cxi -rsf game.rsf -code exefs/code.bin -icon exefs/icon.bin -banner exefs/banner.bin -exheader exheader.bin -romfs romfs.bin
     ```
 
     Explanation of possible arguments for this situation:
-    * *Work in progress*
+    * `-f` - Format to save as
+    * `-o` - File to save to
+    * `-rsf` - [[RSF|Glossary]] to use
+    * `-code` - Code to use
+    * `-icon` - Icon/SMDH to use
+      * An SMDH generated with smdhtool will probably not work out of the box. You should use [bannertool](https://github.com/Steveice10/bannertool)'s "makesmdh".
+    * `-exheader` - Extended Header to use
+    * `-romfs` - RomFS to use
+    * `-exefslogo` Include Logo in ExeFS, required if the CIA will be used on <5.0.0-11
+    * `-logo` - Logo file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
+    * `-plainrgn` - Plain Region file to use, generally not needed
 
 7. Use makerom to rebuild the CIA with contents. Include any others you might want, with the appropriate index.
 
@@ -108,7 +118,13 @@ If the game supports Download Play, you would want the container as well (usuall
     ```
 
     Explanation of possible arguments for this situation:
-    * *Work in progress*
+    * `-f` - Format to save as
+    * `-o` - File to save to
+    * `-content file:index:id` - Content to include, "`id`" not required
+    * `-ver` - Title Version, accepts decimal and hex
+    * `-major` - Major version
+    * `-minor` - Minor version
+    * `-micro` - Micro version
 
 *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/D9Game`, then go to "Game Decryptor Options" and "CIA Encryptor (NCCH)".
 
