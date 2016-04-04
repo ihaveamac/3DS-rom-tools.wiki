@@ -62,7 +62,8 @@ If the game supports Download Play, you would want the container as well (usuall
     * `-f icon` or `--regionfree icon` - Apply region-free to the specified `icon.bin`
     * `-s` or `--spoof` - Spoof the minimum required kernel version to 2.33 (4.0 NATIVE_FIRM)
 
-    You should make sure the RSF doesn't display garbage data. If it does, your CIA might be encrypted.
+    You should make sure the RSF doesn't display garbage data. If it does, your CIA might not be fully decrypted.
+    If you get "`NCCH magic not at a known offset, or CIA is encrypted`", your CIA might be encrypted. If you are sure it's fully decrypted, the NCCH magic offset might be at an unknown location. Please create a [new issue](https://github.com/ihaveamac/3DS-rom-tools/issues) if this is the case.
     * [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
 
 2. Modify the RSF file as needed (for instance, changing the UniqueId, Category, etc.).
