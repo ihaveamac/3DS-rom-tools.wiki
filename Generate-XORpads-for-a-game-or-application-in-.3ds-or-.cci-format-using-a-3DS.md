@@ -5,7 +5,7 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 ## Requirements
 * A 3DS system with one of the following:
  * Firmware version <=9.2.0-X, and access to homebrew
- * arm9loaderhax installed
+ * arm9loaderhax
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * One of the Python scripts for NCCHInfo generation:
@@ -61,7 +61,6 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
     python ncchinfo_gen.py game1.3ds game2.3ds
     python ncchinfo_gen_exh.py *.cci
     ```
-
 3. Place `ncchinfo.bin` in `/Decrypt9` on your 3DS SD card.
 4. Enter Decrypt9 using one of the various entry points.
 5. Choose "XORpad Generator Options".
@@ -70,5 +69,5 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 8. Your XORpads will now be in `/Decrypt9` and are usable on a computer.
 
 ## Common Errors
-`/Decrypt9/Decrypt9.log` can contain errors that might have happened decrypting games.
+`/Decrypt9/Decrypt9.log` can contain errors that might have happened generating.
 - *More will be added here...*
