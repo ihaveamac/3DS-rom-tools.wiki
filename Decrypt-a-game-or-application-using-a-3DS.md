@@ -24,10 +24,10 @@ This guide explains how you can decrypt a game's contents so you can extract its
     - `slot0x05KeyY.bin` - New3DS CTRNAND (not required for Old3DS)
         - Not actually needed for game decryption, however newer Decrypt9 versions will fail to start if used through New3DS arm9loaderhax and this key is not here
         - MD5: e3b5cdafdbd716a968fa436f725010d4
-    - `seeddb.bin` - 9.6 digital game/application encryption
+    - [`seeddb.bin`](https://github.com/ihaveamac/9.6-dbgen-xmls/blob/seeddb/seeddb.bin) - 9.6 digital game/application encryption
         - Needed for digital/CIA games
         - Contains game-specific seeds
-        - [SEEDDB Title List](http://pastebin.com/zNM8zYwa) (includes Title IDs and seeds)
+        - [List of games and title IDs that use seed crypto](https://github.com/ihaveamac/9.6-dbgen-xmls/wiki/SeedDB-list)
 
 ## Decrypting
 1. Place your games (.3ds, .cci, .app, .cia) in `/D9Game`.
