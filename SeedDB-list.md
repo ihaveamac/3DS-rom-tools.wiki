@@ -1,11 +1,30 @@
 This is based on [this Pastebin file](http://pastebin.com/zNM8zYwa). This does not contain new seeds of very-new games.
 
-[Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) (as of 6 April 2016)
+[Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) (as of 12 April 2016)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
 Game | Title ID
 --- | ---
+ディズニーアートアカデミー | 0004000000160E00
+ポムポムプリン コロコロ大冒険 | 0004000000190900
+マジックハンマー | 0004000000194C00
+＠SIMPLE DLシリーズ Vol.40<br>THE密室からの脱出 キャンプ場編 | 0004000000189200
+マル合格！宅建士試験<br>平成28年度版 | 0004000000198100
+スーパードンキーコング2<br>ディクシー&ディディー | 000400000F701F00
+スーパーメトロイド | 000400000F701100
+パイロットウイングス | 000400000F702100
+妖怪三国志 | 000400000018B000
+RV-7 マイ・ドローン | 0004000000195000
+暗殺教室 アサシン育成計画!! | 000400000017D700
+ドラゴンクエストモンスターズ<br>ジョーカー3 | 000400000016AD00
+ハローキティの<br>キラキラわくわくレース | 000400000016BC00
+TOKI TORI 3D | 0004000000190C00
+メダロット ガールズミッション<br>クワガタVer. | 000400000016A000
+メダロット ガールズミッション<br>カブトVer. | 0004000000169F00
+ビンゴde脳とれ ビンとれ | 0004000000190600
+脱出ファンタジー アリス・イン・エスケープランド | 0004000000180D00
+ドラゴンクエストモンスターズ<br>ジョーカー3 特別体験版 | 0004000000197400
 スーパーマリオワールド | 000400000F700D00
 スーパードンキーコング | 000400000F701A00
 F-ZERO | 000400000F701800
@@ -190,6 +209,22 @@ Shizuku Memory | 0004000000167D00
 新ひゅ～ストン | 0004000000169B00
 ベイマックス 3D | 000400000016BE00
 GIRLS MODE 3<br>キラキラ☆コーデ | 000400000012D800
+7th Dragon III Code: VFD | 000400000018F800
+Mini Mario & Friends<br>amiibo Challenge | 000400000016C200
+Doll Fashion Atelier | 000400000018AA00
+Justice Chronicles | 0004000000188200
+Hyrule Warriors Legends | 000400000017EA00
+EarthBound™ | 000400000F701600
+Super Mario Kart™ | 000400000F701400
+Donkey Kong Country™ | 000400000F701B00
+Japanese Rail Sim 3D<br>Journey in suburbs #1 Vol. 2 | 0004000000193D00
+Japanese Rail Sim 3D<br>Journey in suburbs #1 Vol. 3 | 0004000000193E00
+Japanese Rail Sim 3D <br>Journey in suburbs #1 Vol. 4 | 0004000000193F00
+Witch & Hero 2 | 000400000016D600
+Mario & Sonic at the Rio 2016<br>Olympic Games™ | 000400000017E200
+Mutant Mudds<br>Super Challenge | 0004000000165A00
+Blast 'Em Bunnies | 0004000000107700
+BRAVELY SECOND™:<br>END LAYER DEMO | 0004000000183700
 Super Mario World™ | 000400000F700E00
 Parascientific Escape Cruise<br>in the Distant Seas | 0004000000186500
 The Hand of Panda | 0004000000150700
@@ -302,13 +337,18 @@ Cube Creator 3D | 0004000000151100
 The Peanuts Movie:<br>Snoopy's Grand Adventure | 0004000000169900
 SmileBASIC | 000400000016DE00
 Smash Controller | 000400000014C500
+Mario & Sonic at the Rio 2016<br>Olympic Games™ | 000400000017E300
+Witch & Hero 2 | 000400000016D000
 Justice Chronicles | 0004000000193600
+Donkey Kong Country™ 2: <br>Diddy's Kong Quest™ | 000400000F702000
 Hyrule Warriors™ Legends | 000400000017EB00
+Mutant Mudds Super Challenge | 000400000018AC00
 Blast 'Em Bunnies | 0004000000107A00
 Stella Glow | 000400000017C700
+The Legend of Zelda™:<br>A Link to the Past | 000400000F701000
+Super Metroid™ | 000400000F701200
 Parascientific Escape Cruise<br>in the Distant Seas | 0004000000186000
 Musicverse:<br>Electronic Keyboard | 000400000016A700
-EarthBound™ | 000400000F701600
 Bravely Second™: End Layer | 000400000017BB00
 Excave III : Tower of Destiny | 000400000016D400
 SADAME | 0004000000182900
@@ -443,6 +483,8 @@ Johnny's Payday Panic(英日版) | 000400000017A900
 Goonyan(日文版) | 0004000000179100
 Puzzle & Dragons Z + Puzzle & Dragons Super Mario Bros. Edition(英文版) | 000400000016D100
 Puzzle & Dragons Z + Super Mario Bros. Edition 特別試玩版 | 000400000016D200
+Super Mario Bros. 3 | 0004000000184B00
+Baseball | 0004000000191700
 BRAVELY SECOND | 000400000017BC00
 Tennis | 0004000000181700
 Super Mario Bros. 2 | 0004000000181200
