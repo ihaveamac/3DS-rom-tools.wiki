@@ -1,11 +1,13 @@
 This is based on [this Pastebin file](http://pastebin.com/zNM8zYwa). This does not contain new seeds of very-new games.
 
-[Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) (as of 12 April 2016)
+[Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) (as of 19 April 2016)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
 Game | Title ID
 --- | ---
+Ninja Smasher! | 000400000018CD00
+ポラーラ -Polara- | 000400000016FB00
 ディズニーアートアカデミー | 0004000000160E00
 ポムポムプリン コロコロ大冒険 | 0004000000190900
 マジックハンマー | 0004000000194C00
@@ -211,6 +213,13 @@ Shizuku Memory | 0004000000167D00
 GIRLS MODE 3<br>キラキラ☆コーデ | 000400000012D800
 7th Dragon III Code: VFD | 000400000018F800
 Mini Mario & Friends<br>amiibo Challenge | 000400000016C200
+Langrisser Re:Incarnation<br>-TENSEI- | 0004000000187F00
+BRAVELY SECOND™:<br>END LAYER | 000400000017BA00
+The Legend of Zelda™:<br>A Link to the Past™ | 000400000F701000
+Super Metroid™ | 000400000F701200
+Donkey Kong Country 2:<br>Diddy's Kong Quest™ | 000400000F702000
+Super Strike Beach Volleyball™ | 0004000000190400
+Excave III : Tower of Destiny | 000400000016E000
 Doll Fashion Atelier | 000400000018AA00
 Justice Chronicles | 0004000000188200
 Hyrule Warriors Legends | 000400000017EA00
@@ -337,16 +346,16 @@ Cube Creator 3D | 0004000000151100
 The Peanuts Movie:<br>Snoopy's Grand Adventure | 0004000000169900
 SmileBASIC | 000400000016DE00
 Smash Controller | 000400000014C500
+Dan McFox: Head Hunter | 000400000018FB00
+Langrisser Re:Incarnation <br>-TENSEI- | 000400000018C100
+Super Strike Beach Volleyball™ | 0004000000191B00
 Mario & Sonic at the Rio 2016<br>Olympic Games™ | 000400000017E300
 Witch & Hero 2 | 000400000016D000
 Justice Chronicles | 0004000000193600
-Donkey Kong Country™ 2: <br>Diddy's Kong Quest™ | 000400000F702000
 Hyrule Warriors™ Legends | 000400000017EB00
 Mutant Mudds Super Challenge | 000400000018AC00
 Blast 'Em Bunnies | 0004000000107A00
 Stella Glow | 000400000017C700
-The Legend of Zelda™:<br>A Link to the Past | 000400000F701000
-Super Metroid™ | 000400000F701200
 Parascientific Escape Cruise<br>in the Distant Seas | 0004000000186000
 Musicverse:<br>Electronic Keyboard | 000400000016A700
 Bravely Second™: End Layer | 000400000017BB00
@@ -470,6 +479,7 @@ Little Battlers eXperience™ | 0004000000168C00
 LEGO® Jurassic World™ | 0004000000159D00
 LEGO® Marvel Vengadores | 0004000000168300
 LEGO® Jurassic World™ | 0004000000159C00
+Langrisser Re:Incarnation -TENSEI- <br>(英文版) | 000400000018BF00
 Moco Moco Friends (英文版) | 000400000018BB00
 Mega Man® Legacy Collection (日英版) | 000400000017C000
 マリオ&ソニック AT リオオリンピック™ (日文版) | 0004000000191C00
@@ -483,6 +493,7 @@ Johnny's Payday Panic(英日版) | 000400000017A900
 Goonyan(日文版) | 0004000000179100
 Puzzle & Dragons Z + Puzzle & Dragons Super Mario Bros. Edition(英文版) | 000400000016D100
 Puzzle & Dragons Z + Super Mario Bros. Edition 特別試玩版 | 000400000016D200
+Langrisser Re:Incarnation<br>-TENSEI- | 000400000018E500
 Super Mario Bros. 3 | 0004000000184B00
 Baseball | 0004000000191700
 BRAVELY SECOND | 000400000017BC00
