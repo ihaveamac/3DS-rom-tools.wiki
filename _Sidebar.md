@@ -21,6 +21,7 @@ Rebuilding
 
 Extras
 * [[Trim/pad a .3ds/.cci|Trim or pad a .3ds or .cci]]
+* [[Dump ticket.db|Dump ticket.db from a 3DS]]
 * [[Glossary|Glossary]]
 * [[ctrtool arguments|ctrtool Terminal arguments]]
 * [[makerom arguments|makerom Terminal arguments]]
