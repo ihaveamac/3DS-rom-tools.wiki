@@ -118,13 +118,13 @@ This guide explains how you can extract the contents out of a game or applicatio
    If you have one ExeFS XORpad (`000400000XXXXX00.Main.exefs_norm.xorpad`):
 
     ```bash
-    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
+    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
     ```
 
    If you have two ExeFS XORpads (`000400000XXXXX00.Main.exefs_norm.xorpad` and `000400000XXXXX00.Main.exefs_7x.xorpad`):
 
     ```bash
-    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-xor 000400000XXXXX00.Main.exefs_7x.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
+    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-xor 000400000XXXXX00.Main.exefs_7x.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
     ```
 
     Explanation of possible arguments for this situation:
