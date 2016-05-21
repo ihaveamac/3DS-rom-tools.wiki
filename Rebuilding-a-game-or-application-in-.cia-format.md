@@ -114,7 +114,7 @@ If the game supports Download Play, you would want the container as well (usuall
 7. Use makerom to rebuild the CIA with contents. Include any others you might want, with the appropriate index.
 
     ```bash
-    makerom -f cia -o game.cia -content game.cxi:0 manual.cfa:1 dlpchild.cfa:2
+    makerom -f cia -o game.cia -content game.cxi:0 -content manual.cfa:1 -content dlpchild.cfa:2
     ```
 
     Explanation of possible arguments for this situation:
