@@ -47,8 +47,6 @@ This guide is focused on rebuilding contents that were already extracted from a 
 ## Rebuilding based on a decrypted CIA
 **Warning**: This is currently not fully tested.
 
-If the game supports Download Play, you would want the container as well (usually `contents.0002.xxxxxxxx` if extracted with ctrtool)
-
 1. Use `rsfgen_cia.py` on the CIA and a copy of the dummy RSF:
 
     ```bash
@@ -121,4 +119,74 @@ If the game supports Download Play, you would want the container as well (usuall
 
 ## Rebuilding based on a .3ds/.cci
 **Warning**: This is currently not fully tested.
-* *Work in progress*
+
+1. Extract the ExHeader from the ROM. See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details.
+
+2. Use `rsfgen_cia.py` on the CIA and a copy of the dummy RSF:
+
+    ```bash
+    python rsfgen.py -r original_game.3ds -e exheader.bin -o game.rsf
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-r` or `--rom` - ROM to use
+    * `-e` or `--exheader` - Decrypted ExHeader to use
+    * `-o` or `--rsf` - Template RSF to use and write to
+    * `-f icon` or `--regionfree icon` - Apply region-free to the specified icon (usually `icon.bin`)
+    * `-s` or `--spoof` - Spoof the minimum required kernel version to 2.33 (4.0 NATIVE_FIRM)
+
+    You should make sure the RSF doesn't display garbage data. If it does, your CIA might not be fully decrypted.  
+    If you get "`CIA is probably encrypted (NCCH magic not found)`", your CIA might be encrypted.
+    * [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
+
+    If you are sure it's fully decrypted, the NCCH magic offset might be at an unknown location. Please create a [new issue](https://github.com/ihaveamac/3DS-rom-tools/issues) if this is the case.
+
+3. Modify the RSF file as needed (for instance, changing the UniqueId, Category, etc.).
+
+4. Make sure you have extracted:
+
+    * the ROM's contents,
+    * the ExeFS, and RomFS have been extracted from the first content (Game Executable),
+    * and the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
+
+    See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details on extracting.
+
+5. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
+
+    ```bash
+    3dstool -cvtf romfs romfs.bin --romfs-dir romfs/
+    ```
+
+6. Use makerom to rebuild the Game Executable from the extracted contents and RSF. For example:
+
+    ```bash
+    makerom -f cxi -o game.cxi -rsf game.rsf -code exefs/code.bin -icon exefs/icon.bin -banner exefs/banner.bin -exheader exheader.bin -romfs romfs.bin
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-f` - Format to save as
+    * `-o` - File to save to
+    * `-rsf` - [[RSF|Glossary]] to use
+    * `-code` - Code to use
+    * `-icon` - Icon/SMDH to use
+      * An SMDH generated with smdhtool will probably not work out of the box. You should use [bannertool](https://github.com/Steveice10/bannertool)'s "makesmdh".
+    * `-exheader` - Extended Header to use
+    * `-romfs` - RomFS to use
+    * `-exefslogo` Include Logo in ExeFS, required if the CIA will be used on <5.0.0-11
+    * `-logo` - Logo file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
+    * `-plainrgn` - Plain Region file to use, generally not needed
+
+7. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
+
+    ```bash
+    makerom -f cia -o game.cia -content game.cxi:0 -content manual.cfa:1 -content dlpchild.cfa:2
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-f` - Format to save as
+    * `-o` - File to save to
+    * `-content file:index:id` - Content to include, "`id`" not required
+    * `-ver` - Title Version, accepts decimal and hex
+    * `-major` - Major version
+    * `-minor` - Minor version
+    * `-micro` - Micro version
