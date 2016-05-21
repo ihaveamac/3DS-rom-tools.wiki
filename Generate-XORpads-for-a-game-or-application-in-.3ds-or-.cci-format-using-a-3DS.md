@@ -14,7 +14,7 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 * Some patience with huge games, especially if generating XORpads for the RomFS
 
 ## Useful notes
-* NCCH partitions of a rom
+* NCCH partitions of a ROM
 
     Partition | Use | Type
     --- | --- | ---

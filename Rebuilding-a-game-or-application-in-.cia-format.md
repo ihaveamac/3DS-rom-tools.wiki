@@ -23,7 +23,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
  * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
 
 ## Useful notes
-* NCCH partitions of a rom (.3ds/.cci)
+* NCCH partitions of a ROM (.3ds/.cci)
 
     Partition | Use | Type
     --- | --- | ---
