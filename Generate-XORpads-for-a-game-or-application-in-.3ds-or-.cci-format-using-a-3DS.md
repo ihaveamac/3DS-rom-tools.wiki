@@ -49,9 +49,6 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
     - `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
         - Needed for decrypting Secure4 for some New3DS exclusive titles in all cases
         - MD5: 79cd40405d0f5417ae73a064318cbf0d
-    - `slot0x05KeyY.bin` - New3DS CTRNAND (not required for Old3DS)
-        - Not actually needed for game decryption, however newer Decrypt9 versions will fail to start if used through New3DS arm9loaderhax and this key is not here
-        - MD5: e3b5cdafdbd716a968fa436f725010d4
 
 ## Generating
 1. Place your roms in a folder.

@@ -33,7 +33,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
     6 | New3DS Update Data | [[CFA|Glossary]]
     7 | Old3DS Update Data | [[CFA|Glossary]]
 
-  3, 4, and 5 do exist and can be extracted, but don't usually contain anything. 
+  3, 4, and 5 do exist, but don't usually contain anything. 
 
 * Content Indexes for a game or application (.cia)  
   Downloadable Content (including Themes) do not follow this format. Some system titles also only use a [[CFA|Glossary]] as the first index.
@@ -129,4 +129,5 @@ If the game supports Download Play, you would want the container as well (usuall
 *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/D9Game`, then go to "Game Decryptor Options" and "CIA Encryptor (NCCH)".
 
 ## Rebuilding based on a .3ds/.cci
+**Warning**: This is currently not fully tested.
 * *Work in progress*

@@ -20,7 +20,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     6 | New3DS Update Data | [[CFA|Glossary]]
     7 | Old3DS Update Data | [[CFA|Glossary]]
 
-  3, 4, and 5 do exist and can be extracted, but don't usually contain anything.
+  3, 4, and 5 do exist, but don't usually contain anything.
 
 ## Method 1 - Decrypted game with ctrtool
 1. Put your rom in its own folder.
@@ -41,14 +41,14 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--romfsdir=dir` - Directory to save the RomFS contents to
     * `--listromfs` - List RomFS contents
 
-**Note**: ctrtool can't extract the NCCH header. 3dstool can extract the CXI from the rom, and then the header.
+**Note**: ctrtool can't extract the NCCH partition entirely or the header. Use 3dstool to extract the CXI from the rom, and then the header.
 
 ## Method 2 - Decrypted game with 3dstool
 1. Put your rom in its own folder.
 2. Extract the CXI/CFAs of the rom. For example, to extract the Game Executable and Manual:
 
     ```bash
-    3dstool -xvt01f cci 0.cxi 1.cfa game.3ds
+    3dstool -xvt012f cci game.cxi manual.cfa dlpchild.cfa game.3ds
     ```
 
     Explanation of possible arguments for this situation:
@@ -66,7 +66,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 3. Extract the contents the CXI. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
     ```bash
-    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
+    3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
     ```
 
     Explanation of possible arguments for this situation:
@@ -99,7 +99,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 2. Extract the CXI/CFA from the rom.
 
     ```bash
-    3dstool -xvt01f cci 0.cxi 1.cfa game.3ds
+    3dstool -xvt012f cci game.cxi manual.cfa dlpchild.cfa game.3ds
     ```
 
     Explanation of possible arguments for this situation:
@@ -118,13 +118,13 @@ This guide explains how you can extract the contents out of a game or applicatio
    If you have one ExeFS XORpad (`000400000XXXXX00.Main.exefs_norm.xorpad`):
 
     ```bash
-    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
+    3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
     ```
 
    If you have two ExeFS XORpads (`000400000XXXXX00.Main.exefs_norm.xorpad` and `000400000XXXXX00.Main.exefs_7x.xorpad`):
 
     ```bash
-    3dstool -xvtf cxi 0.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-xor 000400000XXXXX00.Main.exefs_7x.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
+    3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-xor 000400000XXXXX00.Main.exefs_7x.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
     ```
 
     Explanation of possible arguments for this situation:
@@ -136,7 +136,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--exefs` - File to save the ExeFS to
     * `--exh` or `--extendedheader` - File to save the Extended Header to
     * `--exefs-xor` - XORpad for ExeFS
-    * `--exefs-top-xor` - XORpad for ExeFS (7.x NCCH)
+    * `--exefs-top-xor` - XORpad for ExeFS (Extra NCCH encryption e.g. 7.x/9.3/9.6)
     * `--romfs-xor` - XORpad for RomFS
     * `--exh-xor` or `--extendedheader-xor` - XORpad for Extended Header
     * `--header` - File to save the NCCH header to
@@ -146,14 +146,14 @@ This guide explains how you can extract the contents out of a game or applicatio
     Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
     * `.Main.exheader.xorpad` - Game Executable ExHeader
     * `.Main.exefs_norm.xorpad` - Game Executable ExeFS
-    * `.Main.exefs_7x.xorpad`- Game Executable Exefs (7.x NCCH)
+    * `.Main.exefs_7x.xorpad`- Game Executable Exefs (Extra NCCH encryption e.g. 7.x/9.3/9.6)
     * `.Main.romfs.xorpad` - Game Executable RomFS
     * `.Manual.romfs.xorpad` - Manual RomFS
     * `.DownloadPlay.romfs.xorpad` - Download Play Child container RomFS
     * `.N3DSUpdateData.romfs.xorpad` - New3DS Update Data RomFS
     * `.O3DSUpdateData.romfs.xorpad` - Old3DS Update Data RomFS
 
-4. Extract the contents of the ExeFS and RomFS.
+4. Extract the contents of the ExeFS and RomFS if needed.
 
     ```bash
     3dstool -xvtf romfs romfs.bin --romfs-dir romfs
