@@ -47,7 +47,6 @@ This guide is focused on rebuilding contents that were already extracted from a 
 ## Rebuilding based on a decrypted CIA
 **Warning**: This is currently not fully tested.
 
-This is assuming you have extracted the ExeFS and RomFS out of the CIA's Game Executable.  
 If the game supports Download Play, you would want the container as well (usually `contents.0002.xxxxxxxx` if extracted with ctrtool)
 
 1. Use `rsfgen_cia.py` on the CIA and a copy of the dummy RSF:
@@ -70,29 +69,21 @@ If the game supports Download Play, you would want the container as well (usuall
 
 2. Modify the RSF file as needed (for instance, changing the UniqueId, Category, etc.).
 
-3. Extract the "contents" if it isn't already:
+3. Make sure you have extracted:
+
+    * the CIA's contents,
+    * the ExHeader, ExeFS, and RomFS have been extracted from the first content (Game Executable),
+    * and the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
+
+    See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
+
+4. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
 
     ```bash
-    ctrtool --contents=contents original_game.cia
+    3dstool -cvtf romfs romfs.bin --romfs-dir romfs/
     ```
 
-4. Extract the ExeFS if it isn't already:
-
-    ```bash
-    ctrtool --exefsdir=exefs --decompresscode contents.0000.xxxxxxxx
-    ```
-    *or, if you have an `exefs.bin` file:*
-    ```bash
-    ctrtool -t exefs --exefsdir=exefs --decompresscode exefs.bin
-    ```
-
-5. Extract the ExHeader if it isn't already:
-
-    ```bash
-    ctrtool --exheader=exheader.bin contents.0000.xxxxxxxx
-    ```
-
-6. Use makerom to rebuild the Game Executable from the extracted contents and RSF:
+5. Use makerom to rebuild the Game Executable from the extracted contents and RSF. For example:
 
     ```bash
     makerom -f cxi -o game.cxi -rsf game.rsf -code exefs/code.bin -icon exefs/icon.bin -banner exefs/banner.bin -exheader exheader.bin -romfs romfs.bin
@@ -111,7 +102,7 @@ If the game supports Download Play, you would want the container as well (usuall
     * `-logo` - Logo file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
     * `-plainrgn` - Plain Region file to use, generally not needed
 
-7. Use makerom to rebuild the CIA with contents. Include any others you might want, with the appropriate index.
+6. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
 
     ```bash
     makerom -f cia -o game.cia -content game.cxi:0 -content manual.cfa:1 -content dlpchild.cfa:2
