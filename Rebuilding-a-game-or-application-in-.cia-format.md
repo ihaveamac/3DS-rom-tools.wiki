@@ -135,11 +135,10 @@ This guide is focused on rebuilding contents that were already extracted from a 
     * `-f icon` or `--regionfree icon` - Apply region-free to the specified icon (usually `icon.bin`)
     * `-s` or `--spoof` - Spoof the minimum required kernel version to 2.33 (4.0 NATIVE_FIRM)
 
-    You should make sure the RSF doesn't display garbage data. If it does, your CIA might not be fully decrypted.  
-    If you get "`CIA is probably encrypted (NCCH magic not found)`", your CIA might be encrypted.
+    You should make sure the RSF doesn't display garbage data. If it does, your ExHeader might not be decrypted.  
+    If the ROM is encrypted, you need to decrypt it, or generate XORpads and use the ExHeader XORpad to decrypt & extract it.
     * [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
-
-    If you are sure it's fully decrypted, the NCCH magic offset might be at an unknown location. Please create a [new issue](https://github.com/ihaveamac/3DS-rom-tools/issues) if this is the case.
+    * [[Generate XORpads for .3ds/.cci|]]
 
 3. Modify the RSF file as needed (for instance, changing the UniqueId, Category, etc.).
 
