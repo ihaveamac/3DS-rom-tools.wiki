@@ -1,6 +1,7 @@
 Dumping/Downloading
 * [[Using braindump|Dump games and applications with braindump]]
 * [[Using uncart|Dump game cards with uncart]]
+* [[Dump ticket.db|Dump ticket.db from a 3DS]]
 * [[Download from eShop using FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]]
 * [[Download from eShop using FunKeyCIA|Download Nintendo eShop purchases and other downloads with FunKeyCIA]]
 * [[Download from eShop using CDN-FX|Download Nintendo eShop purchases and other downloads with CDN-FX]]
@@ -23,7 +24,6 @@ Rebuilding
 
 Extras
 * [[Trim/pad a .3ds/.cci|Trim or pad a .3ds or .cci]]
-* [[Dump ticket.db|Dump ticket.db from a 3DS]]
 * [[Glossary|Glossary]]
 * [[ctrtool arguments|ctrtool Terminal arguments]]
 * [[makerom arguments|makerom Terminal arguments]]
