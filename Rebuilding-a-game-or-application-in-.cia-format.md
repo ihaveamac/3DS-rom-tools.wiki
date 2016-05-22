@@ -2,6 +2,8 @@ This guide explains how you can rebuild a CIA from the extracted contents of a g
 
 This guide is focused on rebuilding contents that were already extracted from a .3ds/.cci/.cia.
 
+This guide, at the moment, is not entirely fit for rebuilding anything except normal games and applications, not system titles/game updates/etc.
+
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
 ## Requirements
@@ -101,7 +103,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
     * `-plainrgn` - Plain Region file to use, generally not needed
 
 6. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
-   
+
     For example, to include just the Game Executable:
     ```bash
     makerom -f cia -o game.cia -content game.cxi:0
