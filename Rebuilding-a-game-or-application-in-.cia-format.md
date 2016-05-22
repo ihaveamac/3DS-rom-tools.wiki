@@ -101,10 +101,19 @@ This guide is focused on rebuilding contents that were already extracted from a 
     * `-plainrgn` - Plain Region file to use, generally not needed
 
 6. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
-
+   
+    For example, to include just the Game Executable:
+    ```bash
+    makerom -f cia -o game.cia -content game.cxi:0
+    ```
+    ...or to include the Manual and Download Play child container as well:
     ```bash
     makerom -f cia -o game.cia -content game.cxi:0 -content manual.cfa:1 -content dlpchild.cfa:2
     ```
+    The original content names might be:
+    * `contents.0000.xxxxxxxx` - Game Executable
+    * `contents.0001.xxxxxxxx` - Manual
+    * `contents.0002.xxxxxxxx` - Download Play child container
 
     Explanation of possible arguments for this situation:
     * `-f` - Format to save as
