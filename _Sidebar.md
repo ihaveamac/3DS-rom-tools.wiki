@@ -1,8 +1,9 @@
-Dumping
+Dumping/Downloading
 * [[Using braindump|Dump games and applications with braindump]]
 * [[Using uncart|Dump game cards with uncart]]
 * [[Download from eShop using FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]]
-* [[Download from eShop using GroovyCIA|Download Nintendo eShop purchases and other downloads with GroovyCIA]]
+* [[Download from eShop using FunKeyCIA|Download Nintendo eShop purchases and other downloads with FunKeyCIA]]
+* [[Download from eShop using CDN-FX|Download Nintendo eShop purchases and other downloads with CDN-FX]]
 
 Decryption
 * [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
@@ -12,7 +13,8 @@ Decryption
 Extraction
 * [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]]
 * [[Extract .cia|Extract a game or application in .cia format]]
-* [[Extract .cxi|Extract a game or application in .cxi format]]
+* [[Extract .cxi/.cfa|Extract a game or application in .cxi or .cfa format]]
+* [[Extract .cxi (braindump)|Extract a game or application dumped from braindump in .cxi format]]
 * [[Extract ExeFS/RomFS|Extract ExeFS and RomFS]]
 
 Rebuilding
