@@ -27,28 +27,28 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
   3, 4, and 5 do exist and can be extracted, but don't usually contain anything.
 
 * Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
-    * `.Main.exheader.xorpad` - Game Executable ExHeader
-    * `.Main.exefs_norm.xorpad` - Game Executable ExeFS
-    * `.Main.exefs_7x.xorpad`- Game Executable Exefs (7.x NCCH)
-    * `.Main.romfs.xorpad` - Game Executable RomFS
-    * `.Manual.romfs.xorpad` - Manual RomFS
-    * `.DownloadPlay.romfs.xorpad` - Download Play Child container RomFS
-    * `.N3DSUpdateData.romfs.xorpad` - New3DS Update Data RomFS
-    * `.O3DSUpdateData.romfs.xorpad` - Old3DS Update Data RomFS
+ * `.Main.exheader.xorpad` - Game Executable ExHeader
+ * `.Main.exefs_norm.xorpad` - Game Executable ExeFS
+ * `.Main.exefs_7x.xorpad`- Game Executable Exefs (7.x NCCH)
+ * `.Main.romfs.xorpad` - Game Executable RomFS
+ * `.Manual.romfs.xorpad` - Manual RomFS
+ * `.DownloadPlay.romfs.xorpad` - Download Play Child container RomFS
+ * `.N3DSUpdateData.romfs.xorpad` - New3DS Update Data RomFS
+ * `.O3DSUpdateData.romfs.xorpad` - Old3DS Update Data RomFS
 
 ## Setting up
 1. Get the latest release of Decrypt9WIP.
 2. Make two folders at the root of the SD card: `D9Game` and `Decrypt9`
 3. Get these keys and place them at the root or `/Decrypt9` (you can find them online):
-    - `slot0x25KeyX.bin` - 7.x NCCH
-        - Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
-        - MD5: 817fd1bffba60f79cf8cdf19caf28923
-    - `slot0x18KeyX.bin` - New3DS 9.3 NCCH
-        - Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS or arm9loaderhax
-        - MD5: 32ae55444f3feca802a6ed251a619bc7
-    - `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
-        - Needed for decrypting Secure4 for some New3DS exclusive titles in all cases
-        - MD5: 79cd40405d0f5417ae73a064318cbf0d
+ - `slot0x25KeyX.bin` - 7.x NCCH
+  - Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
+  - MD5: 817fd1bffba60f79cf8cdf19caf28923
+ - `slot0x18KeyX.bin` - New3DS 9.3 NCCH
+  - Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS or arm9loaderhax
+  - MD5: 32ae55444f3feca802a6ed251a619bc7
+ - `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
+  - Needed for decrypting Secure4 for some New3DS exclusive titles in all cases
+  - MD5: 79cd40405d0f5417ae73a064318cbf0d
 
 ## Generating
 1. Place your roms in a folder.
