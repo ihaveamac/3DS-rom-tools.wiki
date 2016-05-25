@@ -16,4 +16,4 @@ This guide explains how you can dump `ticket.db` from a 3DS console.
 6. Choose the filename you want (e.g. `ticket_emu.db`, `emuticket.db`, `ticket.db`).
 7. Press A, and the file will be dumped to `/Decrypt9`.
 
-Now you can use `ticket.db` with other programs such as [[FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]] or [[CDN-FX|Download Nintendo eShop purchases and other downloads with CDN-FX]].
+Now you can use `ticket.db` with other programs such as [[FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]] to download games and applications from Nintendo eShop and pack them into the CIA format.

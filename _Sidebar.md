@@ -4,7 +4,6 @@ Dumping/Downloading
 * [[Dump ticket.db|Dump ticket.db from a 3DS]]
 * [[Download from eShop using FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]]
 * [[Download from eShop using FunKeyCIA|Download Nintendo eShop purchases and other downloads with FunKeyCIA]]
-* [[Download from eShop using CDN-FX|Download Nintendo eShop purchases and other downloads with CDN-FX]]
 
 Decryption
 * [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
