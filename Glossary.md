@@ -1,5 +1,5 @@
-* **CTR** - Codename for Nintendo 3DS (Citrus?)
-* **KTR** - Codename for New Nintendo 3DS (Kontrolle?)
+* **CTR** - Development codename for Nintendo 3DS (Citrus?)
+* **KTR** - Development codename for New Nintendo 3DS (Kontrolle?)
 
 ----
 
@@ -8,7 +8,7 @@
   Used on retail game cards.
 * **CFA** - CTR File Archive
 * **CIA** - CTR Importable Archive  
-  Can be installed on a developer unit or console with access to "total control" hacks (e.g. Custom Firmware).
+  Can be installed on a developer unit or console with access to "total control" hacks (e.g. Custom/Modified Firmware).
 
 ----
 
