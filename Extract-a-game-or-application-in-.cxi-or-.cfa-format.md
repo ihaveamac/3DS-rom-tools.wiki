@@ -59,8 +59,8 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
     3dstool -xvtf exefs exefs.bin --exefs-dir exefs --header exefsheader.bin
     ```
 
-3. Decompress the code.bin.
+4. Decompress the code.bin.
 
     ```bash
-    3dstool -uvf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
+    3dstool -uf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
     ```
