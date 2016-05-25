@@ -1,4 +1,4 @@
-This guide explains how you can dump a game's ExeFS and RomFS using braindump, a homebrew program that works on the latest 3DS firmware version.
+This guide explains how you can dump a game's Executable Filesystem (ExeFS) and Read-Only Filesystem (RomFS) using braindump, a homebrew program that works on the latest 3DS firmware version.
 
 If you have a 3DS system with <=9.2.0-X or arm9loaderhax, you are able to get more complete dumps if you use [[uncart|Dump game cards with uncart]] for game cards, or [[FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]]/[[GroovyCIA|Download Nintendo eShop purchases and other downloads with GroovyCIA]] to download eShop purchases with a dumped `ticket.db`.
 
@@ -17,3 +17,6 @@ If you have a 3DS system with <=9.2.0-X or arm9loaderhax, you are able to get mo
 * Find and choose braindump. By default it has a "?" icon.
 * Pick the title you wish to dump.
 * If braindump starts, wait for the ExeFS/RomFS to finish dumping.
+* A .cxi file will be created at the root of the SD card.
+
+You can now use the file in [Citra, a Nintendo 3DS emulator](https://citra-emu.org), or [[extracted further|Extract a game or application dumped from braindump in .cxi format]].

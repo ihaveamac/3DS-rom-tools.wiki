@@ -1,4 +1,4 @@
-This guide explains how you can rebuild a RomFS and use decompressed code for use with smealum's HANS, included with the \*hax starter kit.
+This guide explains how you can rebuild a Read-Only Filesystem (RomFS) and use decompressed code for use with smealum's HANS, included with the \*hax starter kit.
 
 ## Requirements
 * A 3DS system with access to *hax 2.5 or later

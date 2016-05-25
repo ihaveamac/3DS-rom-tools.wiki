@@ -1,4 +1,4 @@
-This guide explains how you can rebuild a CIA from the extracted contents of a game or application.
+This guide explains how you can rebuild a CTR Importable Archive (CIA) from the extracted contents of a game or application.
 
 This guide is focused on rebuilding contents that were already extracted from a .3ds/.cci/.cia.
 

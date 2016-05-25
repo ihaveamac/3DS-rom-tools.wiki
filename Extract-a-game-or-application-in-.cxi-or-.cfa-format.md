@@ -1,0 +1,53 @@
+This guide explains how you can extract the contents out of a game or application, using a CTR Executable Image (CXI) or CTR File Archive (CFA).
+
+If this CXI/CFA was extracted from another file, you should follow the respective guide instead.
+* [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]]
+* [[Extract .cia|Extract a game or application in .cia format]]
+
+**This page is still a work in progress.**
+
+## Requirements
+* A .cxi or .cfa
+* [ctrtool](https://github.com/profi200/Project_CTR/releases)  
+  If you are not using a 64-bit operating system, you must build the source yourself for now.
+* [3dstool](https://github.com/dnasdw/3dstool/releases)  
+  If you are not using Windows, you must build the source yourself for now.
+* Basic knowledge of the Terminal/Command Line
+
+## Method 1: ctrtool
+1. Put your CXI/CFA in its own folder.
+2. Extract the contents of the CXI/CFA. For example, to extract the ExeFS and RomFS:
+
+    ```bash
+    ctrtool --exefsdir=exefs --romfsdir=romfs game.cxi
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `--exheader=file` - File to save the Extended Header to (does not exist for CFAs)
+    * `--logo=file` - File to save the Logo to (does not exist for CFAs)
+    * `--plainrgn=file` - File to save the Plain region to (does not exist for CFAs)
+    * `--exefs=file` - File to save the ExeFS to
+    * `--exefsdir=dir` - Directory to save the ExeFS contents to
+    * `--romfs=file` - File to save the RomFS to
+    * `--romfsdir=dir` - Directory to save the RomFS contents to
+    * `--listromfs` - List RomFS contents
+
+## Method 2: 3dstool
+1. Put your CXI/CFA in its own folder.
+3. Extract the contents the CXI/CFA. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
+
+    ```bash
+    3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-x` or `--extract` - Extract the file
+    * `-v` or `--verbose` - Print more information
+    * `-t` or `--type` - optional, Type of file
+    * `-f` or `--file` - required, Target file
+    * `--romfs` - File to save the RomFS to
+    * `--exefs` - File to save the ExeFS to
+    * `--exh` or `--extendedheader` - File to save the Extended Header to (does not exist for CFAs)
+    * `--header` - File to save the NCCH header to
+    * `--logo` or `--logoregion` - File to save the Logo to (does not exist for CFAs)
+    * `--plain` or `--plainregion` - File to save the Plain region to (does not exist for CFAs)

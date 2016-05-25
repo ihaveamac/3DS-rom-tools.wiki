@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of a game or application, using a CXI that was dumped with the homebrew braindump.
+This guide explains how you can extract the contents out of a game or application, using a CTR Executable Image (CXI) that was dumped with the homebrew braindump.
 
 ## Requirements
 * A .cxi

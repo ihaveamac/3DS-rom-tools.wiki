@@ -1,4 +1,4 @@
-This will tell you how you can trim a .3ds or .cci to remove or add padding.
+This will tell you how you can trim a CTR Cart Image (.3ds/.cci) to remove or add padding.
 
 ## Requirements
 * [3dstool](https://github.com/dnasdw/3dstool/releases)  

@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of a game or application, using a decrypted ROM or XORpads.
+This guide explains how you can extract the contents out of a game or application, using a decrypted CTR Cart Image (.3ds/.cci) or XORpads.
 
 ## Requirements
 * A decrypted game, the more preferable option  
@@ -41,7 +41,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--romfsdir=dir` - Directory to save the RomFS contents to
     * `--listromfs` - List RomFS contents
 
-**Note**: ctrtool can't extract the NCCH partition entirely or the header. Use 3dstool to extract the CXI from the ROM, and then the header.
+**Note**: ctrtool can't extract the NCCH partition as a single file or the header. Use 3dstool to extract the CXI from the ROM, and then the header.
 
 ## Method 2 - Decrypted game with 3dstool
 1. Put your ROM in its own folder.

@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of an ExeFS and RomFS.
+This guide explains how you can extract the contents out of an Executable Filesystem (ExeFS) and Read-Only Filesystem (RomFS).
 
 Usually you would only have just ExeFS/RomFS files if you dumped a game using an older version of braindump.
 
