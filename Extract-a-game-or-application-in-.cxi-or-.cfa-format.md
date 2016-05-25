@@ -34,7 +34,7 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 
 ## Method 2: 3dstool
 1. Put your CXI/CFA in its own folder.
-3. Extract the contents the CXI/CFA. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
+2. Extract the contents the CXI/CFA. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
     ```bash
     3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
@@ -51,3 +51,16 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
     * `--header` - File to save the NCCH header to
     * `--logo` or `--logoregion` - File to save the Logo to (does not exist for CFAs)
     * `--plain` or `--plainregion` - File to save the Plain region to (does not exist for CFAs)
+
+3. Extract the contents of the ExeFS and RomFS.
+
+    ```bash
+    3dstool -xvtf romfs romfs.bin --romfs-dir romfs
+    3dstool -xvtf exefs exefs.bin --exefs-dir exefs --header exefsheader.bin
+    ```
+
+3. Decompress the code.bin.
+
+    ```bash
+    3dstool -uvf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
+    ```

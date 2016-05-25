@@ -88,7 +88,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     3dstool -xvtf exefs exefs.bin --exefs-dir exefs --header exefsheader.bin
     ```
 
-5. *Only required if code.bin needs modifications:* Decompress the code.bin.
+5. Decompress the code.bin.
 
     ```bash
     3dstool -uvf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
