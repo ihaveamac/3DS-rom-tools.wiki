@@ -32,6 +32,19 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
     * `--romfsdir=dir` - Directory to save the RomFS contents to
     * `--listromfs` - List RomFS contents
 
+**Note**: ctrtool can't extract the NCCH header. You can save the first 0x200 (512) bytes of it to a file, or use 3dstool on the file.
+
+```bash
+3dstool -xvtf cxi game.cxi --header ncchheader.bin
+```
+
+**Note**: ctrtool can't extract the ExeFS header. You can save the first 0x200 (512) bytes of it to a file, use 3dstool on an extracted ExeFS file.
+
+```bash
+3dstool -xvtf exefs exefs --exefs-dir exefs --header exefsheader.bin
+```
+You must also extract the ExeFS contents or you might get a segfault.
+
 ## Method 2: 3dstool
 1. Put your CXI/CFA in its own folder.
 2. Extract the contents the CXI/CFA. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
