@@ -96,6 +96,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     * `-code` - Code to use
     * `-icon` - Icon/SMDH to use
       * An SMDH generated with smdhtool will probably not work out of the box. You should use [bannertool](https://github.com/Steveice10/bannertool)'s "makesmdh".
+    * `-banner` - Banner to use
     * `-exheader` - Extended Header to use
     * `-romfs` - RomFS to use
     * `-exefslogo` Include Logo in ExeFS, required if the CIA will be used on <5.0.0-11
@@ -180,6 +181,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     * `-code` - Code to use
     * `-icon` - Icon/SMDH to use
       * An SMDH generated with smdhtool will probably not work out of the box. You should use [bannertool](https://github.com/Steveice10/bannertool)'s "makesmdh".
+    * `-banner` - Banner to use
     * `-exheader` - Extended Header to use
     * `-romfs` - RomFS to use
     * `-exefslogo` Include Logo in ExeFS, required if the CIA will be used on <5.0.0-11
