@@ -1,6 +1,6 @@
 ```
 CTR MAKEROM v0.15 (C) 3DSGuy 2014
-Built: 19:51:10 Jan 19 2016
+Built: 21:03:35 Jun  5 2016
 
 Usage: makerom [options... ]
 Option          Parameter           Explanation
@@ -28,6 +28,7 @@ NCCH OPTIONS:
  -logo          <file>              Logo file (Overrides "BasicInfo/Logo" in RSF)
  -desc          <apptype>:<fw>      Specify Access Descriptor template
  -exefslogo                         Include Logo in ExeFS (Required for usage on <5.0 systems)
+ -nocodepadding                     For building sysmodules, do not pad .code segments
 NCCH REBUILD OPTIONS:
  -code          <file>              Decompressed ExeFS ".code"
  -exheader      <file>              Exheader template
