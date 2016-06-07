@@ -29,8 +29,12 @@ This guide explains how you can decrypt a game's contents so you can extract its
 ## Decrypting
 1. Place your games (.3ds, .cci, .app, .cia) in `/D9Game`.
 2. Enter Decrypt9 using one of the various entry points.
-3. Choose "Game Decryptor Options".
-4. Choose "NCCH/NCSD Decryptor" (.3ds, .cci, .app), or "CIA Decryptor (deep)" (.cia).
+3. Choose "Content Decryptor Options".
+4. Choose the option that fits what you need:
+    * NCCH/NCSD Decryptor (.3ds, .cci, .app) - decrypt NCCH containers and partitions
+    * CIA Decryptor (shallow) - decrypt CIA contents, don't decrypt NCCH containers
+    * CIA Decryptor (deep) - decrypt CIA contents and NCCH containers. This is usually what most users want; pick this if you're unsure.
+    * CIA Decryptor (CXI only) - decrypt CIA contents and first NCCH contianer for compatibility with Gateway 3DS
 5. Wait for the process to finish.
 6. Your games should now be decrypted and usable on a computer.
 
