@@ -57,6 +57,6 @@ This guide explains how you can extract the contents out of a game or applicatio
 **Note**: ctrtool can't extract the ExeFS header. You can save the first 0x200 (512) bytes of it to a file, use 3dstool on an extracted ExeFS file.
 
 ```bash
-3dstool -xvtf exefs exefs --exefs-dir exefs --header exefsheader.bin
+3dstool -xvtf exefs exefs.bin --exefs-dir exefs --header exefsheader.bin
 ```
 You must also extract the ExeFS contents or you might get a segfault.
