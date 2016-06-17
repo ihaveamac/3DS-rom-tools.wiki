@@ -4,6 +4,8 @@ This was last updated 17 June 2016.
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
+This contains 643 seeds of known titles.
+
 Game | Region | Title ID
 --- | --- | ---
 Flick Golf 3D | EUR | `000400000007a400`
@@ -649,3 +651,10 @@ Donkey Kong Country 3: Dixie Kong's Double Trouble™ | USA | `000400000f702f00`
 がんばれゴエモン ゆき姫救出絵巻 | JPN | `000400000f703600`
 カービィボウル | JPN | `000400000f703a00`
 Kirby's Dream Course™ | EUR | `000400000f703b00`
+
+## Unknown titles
+Seeds for these exist, but info about the title ID is a mystery.
+
+Title ID |
+--- |
+0004000000176500 |
