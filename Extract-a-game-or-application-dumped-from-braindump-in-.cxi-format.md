@@ -7,6 +7,8 @@ This guide explains how you can extract the contents out of a game or applicatio
 * Basic knowledge of the Terminal/Command Line
 
 ## Extracting
+**Note**: Ignore the "Error, exheader hash mismatch. Wrong key?" error message.
+
 1. Put your CXI in its own folder.
 2. Extract the contents of the CXI. For example, to extract the ExeFS and RomFS:
 
