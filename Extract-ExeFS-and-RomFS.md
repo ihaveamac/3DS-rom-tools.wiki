@@ -29,3 +29,4 @@ Usually you would only have just ExeFS/RomFS files if you dumped a game using an
 
     Explanation of possible arguments for this situation:
     * `--romfsdir=dir` - Directory to save the RomFS contents to
+    * `--listromfs` - List RomFS contents
