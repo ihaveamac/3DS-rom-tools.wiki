@@ -24,7 +24,7 @@ Usually you would only have just ExeFS/RomFS files if you dumped a game using an
 2. Extract the contents of the RomFS. For example:
 
     ```bash
-    ctrtool --romfsdir=exefs romfs.bin
+    ctrtool --romfsdir=romfs romfs.bin
     ```
 
     Explanation of possible arguments for this situation:
