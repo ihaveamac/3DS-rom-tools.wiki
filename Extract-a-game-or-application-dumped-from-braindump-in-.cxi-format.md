@@ -18,7 +18,25 @@ This guide explains how you can extract the contents out of a game or applicatio
 
     Explanation of possible arguments for this situation:
     * `--exefs=file` - File to save the ExeFS to
-    * `--exefsdir=dir` - Directory to save the ExeFS contents to
     * `--romfs=file` - File to save the RomFS to
+
+3. Extract the contents of the ExeFS. For example:
+
+    ```bash
+    ctrtool -t exefs --exefsdir=exefs --decompresscode exefs.bin
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-t` or `--type` - Type of file (oddly required for extracting ExeFS, but not other types?)
+    * `--exefsdir=dir` - Directory to save the ExeFS contents to
+    * `--decompresscode` - Decompress code.bin
+
+4. Extract the contents of the RomFS. For example:
+
+    ```bash
+    ctrtool --romfsdir=romfs romfs.bin
+    ```
+
+    Explanation of possible arguments for this situation:
     * `--romfsdir=dir` - Directory to save the RomFS contents to
     * `--listromfs` - List RomFS contents
