@@ -27,11 +27,11 @@ This guide explains how you can extract the contents out of a game or applicatio
 2. Extract the contents of the ROM. For example, to extract the ExeFS and RomFS to directories from first NCCH partition:
 
     ```bash
-    ctrtool -n 0 --exefsdir=exefs --romfsdir=romfs game.3ds
+    ctrtool --exefsdir=exefs --romfsdir=romfs game.3ds
     ```
 
     Explanation of possible arguments for this situation:
-    * `-n part` or `--ncch=part` - required, NCCH partition to use (use the table above)
+    * `-n part` or `--ncch=part` - NCCH partition to use (use the table above), default 0
     * `--exheader=file` - File to save the Extended Header to
     * `--logo=file` - File to save the Logo to
     * `--plainrgn=file` - File to save the Plain region to
