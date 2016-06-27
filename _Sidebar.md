@@ -1,6 +1,6 @@
 Dumping/Downloading
-* [[Using braindump|Dump games and applications with braindump]]
-* [[Using uncart|Dump game cards with uncart]]
+* [[Dump games (braindump)|Dump games and applications with braindump]]
+* [[Dump game cards (Decrypt9)|Dump game cards with Decrypt9]]
 * [[Dump ticket.db|Dump ticket.db from a 3DS]]
 * [[Download from eShop using FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]]
 * [[Download from eShop using FunKeyCIA|Download Nintendo eShop purchases and other downloads with FunKeyCIA]]
