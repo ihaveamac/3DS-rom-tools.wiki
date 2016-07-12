@@ -5,21 +5,21 @@ This will tell you how you can trim a CTR Cart Image (.3ds/.cci) to remove or ad
   If you are not using Windows, you must build the source yourself for now.
 
 ## Trim
-Use this command on a padded ROM:
+Use this command on a padded CCI:
 ```bash
 3dstool -rf game.3ds
 ```
 
 Explanation of possible arguments for this situation:
-* `-r` or `--trim` - Trim the .3ds/.cci
+* `-r` or `--trim` - Trim the CCI
 * `-f` or `--file` - required, Target file
 
 ## Pad
-Use this command on a trimmed ROM:
+Use this command on a trimmed CCI:
 ```bash
 3dstool -pf game.3ds
 ```
 
 Explanation of possible arguments for this situation:
-* `-p` or `--pad` - Pad the .3ds/.cci
+* `-p` or `--pad` - Pad the CCI
 * `-f` or `--file` - required, Target file
