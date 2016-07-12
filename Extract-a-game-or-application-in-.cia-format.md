@@ -29,7 +29,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--tik=file` - File to save the Ticket to
     * `--tmd=tmd` - File to save the TMD to
     * `--contents=file` - File to save the Contents to
-    * `--meta=file` - File to save the Meta contents to
+    * `--meta=file` - File to save the Meta region to
 
    This will create files with names like `contents.0000.XXXXXXXX`, `contents.0001.XXXXXXXX`, etc.
 3. Extract the contents of the CXI. For example, to extract the ExeFS and RomFS from the Game Executable:
