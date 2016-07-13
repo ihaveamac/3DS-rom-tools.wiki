@@ -11,8 +11,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 * [Python 2.7](https://www.python.org/downloads/release/python-2711/)
 * [ctrtool and makerom](https://github.com/profi200/Project_CTR/releases)  
   If you are not using a 64-bit operating system, you must build the source yourself for now.
-* [3dstool](https://github.com/dnasdw/3dstool/releases)  
-  If you are not using Windows, you must build the source yourself for now.
+* [3dstool](https://github.com/dnasdw/3dstool/releases)
 * A 3DS system with 9.2.0-20 or arm9loaderhax, and "custom firmware" with signature patches to install "un-legit" CIA files
 * An extracted game's contents
  * At the very least, you need the code, banner, icon, ExHeader, and RomFS to easily rebuild.

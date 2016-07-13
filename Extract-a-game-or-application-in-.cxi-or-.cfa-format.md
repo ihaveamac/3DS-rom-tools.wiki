@@ -10,8 +10,7 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 * A .cxi or .cfa
 * [ctrtool](https://github.com/profi200/Project_CTR/releases)  
   If you are not using a 64-bit operating system, you must build the source yourself for now.
-* [3dstool](https://github.com/dnasdw/3dstool/releases)  
-  If you are not using Windows, you must build the source yourself for now.
+* [3dstool](https://github.com/dnasdw/3dstool/releases)
 * Basic knowledge of the Terminal/Command Line
 
 ## Method 1: ctrtool
