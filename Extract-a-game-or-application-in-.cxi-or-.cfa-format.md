@@ -7,7 +7,7 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 **This page is still a work in progress.**
 
 ## Requirements
-* A .cxi or .cfa
+* A CXI or CFA
 * [ctrtool](https://github.com/profi200/Project_CTR/releases)  
   If you are not using a 64-bit operating system, you must build the source yourself for now.
 * [3dstool](https://github.com/dnasdw/3dstool/releases)

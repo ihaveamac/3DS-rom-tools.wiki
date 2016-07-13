@@ -1,15 +1,15 @@
 This guide explains how you can extract the contents out of a game or application, using a decrypted CTR Cart Image (.3ds/.cci) or XORpads.
 
 ## Requirements
-* A decrypted game, the more preferable option  
-  **or** XORpads for an encrypted game
+* A decrypted CCI, the recommended option  
+  **or** XORpads for an encrypted CCI
 * [ctrtool](https://github.com/profi200/Project_CTR/releases)  
   If you are not using a 64-bit operating system, you must build the source yourself for now.
 * [3dstool](https://github.com/dnasdw/3dstool/releases), required if using XORpads
 * Basic knowledge of the Terminal/Command Line
 
 ## Useful notes
-* NCCH partitions of a ROM
+* NCCH partitions of a CCI
 
     Partition | Use | Type
     --- | --- | ---
@@ -22,8 +22,8 @@ This guide explains how you can extract the contents out of a game or applicatio
   3, 4, and 5 do exist, but don't usually contain anything.
 
 ## Method 1 - Decrypted game with ctrtool
-1. Put your ROM in its own folder.
-2. Extract the contents of the ROM. For example, to extract the ExeFS and RomFS to directories from first NCCH partition:
+1. Put your CCI in its own folder.
+2. Extract the contents of the CCI. For example, to extract the ExeFS and RomFS to directories from first NCCH partition:
 
     ```bash
     ctrtool --exefsdir=exefs --romfsdir=romfs game.3ds
@@ -43,7 +43,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 **Note**: ctrtool can't extract the NCCH partition as a single file or the header. Use 3dstool to extract the CXI from the ROM, and then the header.
 
 ## Method 2 - Decrypted game with 3dstool
-1. Put your ROM in its own folder.
+1. Put your CCI in its own folder.
 2. Extract the CXI/CFAs of the ROM. For example, to extract the Game Executable and Manual:
 
     ```bash
@@ -94,8 +94,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
 ## Method 3 - XORpads with 3dstool
-1. Put your ROM and XORpads in a folder.
-2. Extract the CXI/CFA from the ROM.
+1. Put your CCI and XORpads in a folder.
+2. Extract the CXI/CFA from the CCI.
 
     ```bash
     3dstool -xvt012f cci game.cxi manual.cfa dlpchild.cfa game.3ds

@@ -24,7 +24,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
  * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
 
 ## Useful notes
-* NCCH partitions of a ROM (.3ds/.cci)
+* NCCH partitions of a CCI (.3ds/.cci)
 
     Partition | Use | Type
     --- | --- | ---
