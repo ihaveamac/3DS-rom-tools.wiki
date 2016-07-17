@@ -191,11 +191,11 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 
     For example, to include just the Game Executable:
     ```bash
-    makerom -f cia -o game.cia -content game.cxi:0
+    makerom -f cia -o game.cia -content game.cxi:0:0
     ```
     ...or to include the Manual and Download Play child container as well:
     ```bash
-    makerom -f cia -o game.cia -content game.cxi:0 -content manual.cfa:1 -content dlpchild.cfa:2
+    makerom -f cia -o game.cia -content game.cxi:0:0 -content manual.cfa:1:1 -content dlpchild.cfa:2:2
     ```
     
 
