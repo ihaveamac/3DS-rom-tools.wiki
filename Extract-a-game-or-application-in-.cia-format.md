@@ -31,7 +31,14 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--contents=file` - File to save the Contents to
     * `--meta=file` - File to save the Meta region to
 
-   This will create files with names like `contents.0000.XXXXXXXX`, `contents.0001.XXXXXXXX`, etc.
+    This will create files with names like `contents.0000.XXXXXXXX`.
+
+    Contents filename format:  
+    `contents.XXXX.YYYYYYYY`
+    * `contents` - Filename given to `--contents=file`
+    * `XXXX` - Content index (see "Useful notes" above)
+    * `YYYYYYYY` - Content ID
+
 3. Extract the contents of the CXI. For example, to extract the ExeFS and RomFS from the Game Executable:
 
     ```bash
