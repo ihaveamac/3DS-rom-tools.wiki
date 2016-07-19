@@ -6,6 +6,8 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
+**Rebuilding CIAs using `rsfgen_cia.py` seems to be broken at the moment.**
+
 ## Requirements
 * *Work in progress*
 * [Python 2.7](https://www.python.org/downloads/release/python-2711/)
