@@ -6,7 +6,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
-**Rebuilding CIAs using `rsfgen_cia.py` seems to be broken at the moment.**
+**Rebuilding CIAs using `rsfgen_cia.py` seems to be broken at the moment. I'm looking into this.**
 
 ## Requirements
 * *Work in progress*
