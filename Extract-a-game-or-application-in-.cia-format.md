@@ -42,7 +42,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 3. Extract the contents of the CXI. For example, to extract the ExeFS and RomFS from the Game Executable:
 
     ```bash
-    ctrtool --exefsdir=exefs --romfsdir=romfs contents.0000.XXXXXXXX
+    ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin contents.0000.XXXXXXXX
     ```
 
     Explanation of possible arguments for this situation:
