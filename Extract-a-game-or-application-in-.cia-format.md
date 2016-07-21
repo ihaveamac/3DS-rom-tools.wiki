@@ -33,8 +33,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 
     This will create files with names like `contents.0000.XXXXXXXX`.
 
-    Contents filename format:  
-    `contents.XXXX.YYYYYYYY`
+    Contents filename format: `contents.XXXX.YYYYYYYY`
     * `contents` - Filename given to `--contents=file`
     * `XXXX` - Content index (see "Useful notes" above)
     * `YYYYYYYY` - Content ID
