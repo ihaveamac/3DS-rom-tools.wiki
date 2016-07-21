@@ -33,8 +33,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 
     This will create files with names like `contents.0000.XXXXXXXX`.
 
-    Contents filename format:  
-    `contents.XXXX.YYYYYYYY`
+    Contents filename format: `contents.XXXX.YYYYYYYY`
     * `contents` - Filename given to `--contents=file`
     * `XXXX` - Content index (see "Useful notes" above)
     * `YYYYYYYY` - Content ID
@@ -42,7 +41,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 3. Extract the contents of the CXI. For example, to extract the ExeFS and RomFS from the Game Executable:
 
     ```bash
-    ctrtool --exefsdir=exefs --romfsdir=romfs contents.0000.XXXXXXXX
+    ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin contents.0000.XXXXXXXX
     ```
 
     Explanation of possible arguments for this situation:
