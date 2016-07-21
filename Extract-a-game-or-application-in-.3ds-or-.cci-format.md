@@ -51,7 +51,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
     Explanation of possible arguments for this situation:
-    * `-x` or `--extract` - Extract the file
+    * `-x` or `--extract` - Extract file
     * `-v` or `--verbose` - Print more information
     * `-t` or `--type` - optional, Type of file
     * `-f` or `--file` - required, Target file
@@ -69,7 +69,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
     Explanation of possible arguments for this situation:
-    * `-x` or `--extract` - Extract the file
+    * `-x` or `--extract` - Extract file
     * `-v` or `--verbose` - Print more information
     * `-t` or `--type` - optional, Type of file
     * `-f` or `--file` - required, Target file
@@ -102,7 +102,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
     Explanation of possible arguments for this situation:
-    * `-x` or `--extract` - Extract the file
+    * `-x` or `--extract` - Extract file
     * `-v` or `--verbose` - Print more information
     * `-t` or `--type` - optional, Type of file
     * `-f` or `--file` - required, Target file
@@ -127,7 +127,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     ```
 
     Explanation of possible arguments for this situation:
-    * `-x` or `--extract` - Extract the file
+    * `-x` or `--extract` - Extract file
     * `-v` or `--verbose` - Print more information
     * `-t` or `--type` - optional, Type of file
     * `-f` or `--file` - required, Target file

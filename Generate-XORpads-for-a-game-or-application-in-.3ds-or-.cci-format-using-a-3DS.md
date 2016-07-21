@@ -3,6 +3,7 @@ This guide explains how you can generate XORpads for a CTR Cart Image (.3ds/.cci
 Generally [[decrypting the game directly|Decrypt a game or application using a 3DS]] is preferred now. If you still need to generate XORpads, or only want access to the ExHeader/ExeFS, XORpads can still be used.
 
 ## Requirements
+* [Python 2.7](https://www.python.org/downloads/release/python-2711/)
 * A 3DS system with one of the following:
     * Firmware version <=9.2.0-X, and access to homebrew
     * arm9loaderhax
@@ -12,6 +13,7 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
     * [`ncchinfo_gen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/ncchinfo_gen/ncchinfo_gen.py) - will generate XORpads for all partitions and sections
     * [`ncchinfo_gen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/ncchinfo_gen/ncchinfo_gen_exh.py) - will generate XORpads for ExHeader/ExeFS only
 * Some patience with huge games, especially if generating XORpads for the RomFS
+* Basic knowledge of the Terminal/Command Line
 
 ## Useful notes
 * NCCH partitions of a CCI
@@ -52,11 +54,11 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 
 ## Generating
 1. Place your roms in a folder.
-2. Use one of the `ncchinfo_gen` scripts to generate a file called `ncchinfo.bin`:
+2. Use one of the `ncchinfo_gen` scripts to generate a file called `ncchinfo.bin`. For example:
 
     ```bash
-    python ncchinfo_gen.py game1.3ds game2.3ds
-    python ncchinfo_gen_exh.py *.cci
+    python2 ncchinfo_gen.py game1.3ds game2.cci  # generate XORpads for all parts
+    python2 ncchinfo_gen_exh.py *.3ds  # generate XORpads for just ExHeader and ExeFS
     ```
 3. Place `ncchinfo.bin` in `/Decrypt9` on your 3DS SD card.
 4. Enter Decrypt9 using one of the various entry points.

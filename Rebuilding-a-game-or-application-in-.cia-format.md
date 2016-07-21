@@ -25,6 +25,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
  * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
  * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia - **might be broken at the moment**
  * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
+* Basic knowledge of the Terminal/Command Line
 
 ## Useful notes
 * NCCH partitions of a CCI (.3ds/.cci)
@@ -134,7 +135,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 ## Rebuilding based on a CCI (.3ds/.cci), using RSF
 **Warning**: This is currently not fully tested.
 
-1. Extract the ExHeader from the ROM. See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details.
+1. Extract the ExHeader from the CCI. See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details.
 
 2. Use `rsfgen_cia.py` on the CIA and a copy of the dummy RSF:
 
@@ -143,16 +144,16 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     ```
 
     Explanation of possible arguments for this situation:
-    * `-r` or `--rom` - ROM to use
+    * `-r` or `--rom` - CCI to use
     * `-e` or `--exheader` - Decrypted ExHeader to use
     * `-o` or `--rsf` - Template RSF to use and write to
     * `-f icon` or `--regionfree icon` - Apply region-free to the specified icon (usually `icon.bin`)
     * `-s` or `--spoof` - Spoof the minimum required kernel version to 2.33 (4.0 NATIVE_FIRM)
 
     You should make sure the RSF doesn't display garbage data. If it does, your ExHeader might not be decrypted.  
-    If the ROM is encrypted, you need to decrypt it, or generate XORpads and use the ExHeader XORpad to decrypt & extract it.
+    If the CCI is encrypted, you need to decrypt it, or generate XORpads and use the ExHeader XORpad to decrypt & extract it.
     * [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
-    * [[Generate XORpads for .3ds/.cci|]]
+    * [[Generate XORpads for .3ds/.cci|Generate XORpads for a game or application in .3ds or .cci format using a 3DS]]
 
 3. Modify the RSF file as needed (for instance, changing the UniqueId, Category, etc.).
 
@@ -242,7 +243,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     ```
 
     Explanation of possible arguments for this situation:
-    * `-c` or `--create` - Create the file
+    * `-c` or `--create` - Create file
     * `-v` or `--verbose` - Print more information
     * `-t` or `--type` - optional, Type of file
     * `-f` or `--file` - required, Target file
