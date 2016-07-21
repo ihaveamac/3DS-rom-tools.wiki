@@ -1,6 +1,6 @@
 This guide explains how you can rebuild a CTR Importable Archive (CIA) from the extracted contents of a game or application.
 
-This guide is focused on rebuilding contents that were already extracted from a .3ds/.cci/.cia.
+This guide is focused on rebuilding contents that were already extracted from a CIA or CCI (.3ds/.cci).
 
 This guide, at the moment, is not entirely fit for rebuilding anything except normal games and applications, not system titles/game updates/etc.
 
@@ -14,15 +14,16 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 * [ctrtool and makerom](https://github.com/profi200/Project_CTR/releases)  
   If you are not using a 64-bit operating system, you must build the source yourself for now.
 * [3dstool](https://github.com/dnasdw/3dstool/releases)
-* A 3DS system with 9.2.0-20 or arm9loaderhax, and "custom firmware" with signature patches to install "un-legit" CIA files
+* A 3DS system with signature patches to install "un-legit" CIA files
 * An extracted game's contents
  * At the very least, you need the code, banner, icon, ExHeader, and RomFS to easily rebuild.
  * Having the original game/application means you can get the CompanyCode, ProductCode, and UniqueId from it. These can be filled in manually if needed.
+ * If rebuilding a game based on an extracted NCCH Header, extracting the logo and plain region is recommended.
 * [`dummy.rsf`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/rsfgen/dummy.rsf.zip)
  * This file must have DOS line endings. If your resulting RSF looks strange, this might be the reason.
 * One of the Python scripts for RSF generation:
  * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
- * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia
+ * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia - **might be broken at the moment**
  * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
 
 ## Useful notes
@@ -36,9 +37,9 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     6 | New3DS Update Data | [[CFA|Glossary]]
     7 | Old3DS Update Data | [[CFA|Glossary]]
 
-  3, 4, and 5 do exist, but don't usually contain anything. 
+  3, 4, and 5 do exist, but don't usually contain anything.
 
-* Content Indexes for a game or application (.cia)  
+* Content Indexes for a CIA (i.e. `XXXX` in `contents.XXXX.00000000`)  
   Downloadable Content (including Themes) do not follow this format. Some system titles also only use a [[CFA|Glossary]] as the first index.
 
     Index | Use | Type
@@ -47,7 +48,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     1 | Manual | [[CFA|Glossary]]
     2 | Download Play Child container | [[CFA|Glossary]]
 
-## Rebuilding based on a decrypted CIA
+## Rebuilding based on a decrypted CIA, using RSF
 **Warning**: This is currently not fully tested.
 
 1. Use `rsfgen_cia.py` on the CIA and a copy of the dummy RSF:
@@ -73,8 +74,8 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 3. Make sure you have extracted:
 
     * the CIA's contents,
-    * the ExHeader, ExeFS, and RomFS have been extracted from the first content (Game Executable),
-    * and the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
+    * the ExHeader, ExeFS and RomFS have been extracted from the first content (Game Executable),
+    * the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
 
     See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
 
@@ -130,7 +131,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 
 *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/D9Game`, then go to "Game Decryptor Options" and "CIA Encryptor (NCCH)".
 
-## Rebuilding based on a .3ds/.cci
+## Rebuilding based on a CCI (.3ds/.cci), using RSF
 **Warning**: This is currently not fully tested.
 
 1. Extract the ExHeader from the ROM. See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details.
@@ -157,9 +158,9 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 
 4. Make sure you have extracted:
 
-    * the ROM's contents,
-    * the ExeFS, and RomFS have been extracted from the first content (Game Executable),
-    * and the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
+    * the CCI's contents,
+    * the ExeFS and RomFS have been extracted from the first content (Game Executable),
+    * the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
 
     See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details on extracting.
 
@@ -195,11 +196,74 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     ```bash
     makerom -f cia -o game.cia -content game.cxi:0:0
     ```
+
     ...or to include the Manual and Download Play child container as well:
     ```bash
     makerom -f cia -o game.cia -content game.cxi:0:0 -content manual.cfa:1:1 -content dlpchild.cfa:2:2
     ```
-    
+
+    Explanation of possible arguments for this situation:
+    * `-f` - Format to save as
+    * `-o` - File to save to
+    * `-content file:index:id` - Content to include, "`id`" not required
+    * `-ver` - Title Version, accepts decimal and hex
+    * `-major` - Major version
+    * `-minor` - Minor version
+    * `-micro` - Micro version
+
+## Rebuilding based on a decrypted CIA, using extracted NCCH Header
+**Warning**: This is currently not fully tested.
+
+1. Make sure you have extracted:
+
+    * the CIA's contents,
+    * the ExHeader, Logo region, Plain region, ExeFS and RomFS have been extracted from the first content (Game Executable),
+      * Note that the Logo region is inside the ExeFS for pre-5.0.0-11 applications.
+    * the ExeFS header extracted (if the ExeFS contents were extracted at all)
+
+    See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
+
+2. If the ExeFS needs to be rebuilt, use 3dstool to rebuild:
+
+    ```bash
+    3dstool -cvtf exefs exefs.bin --exefs-dir exefs/ --header exefsheader.bin
+    ```
+
+3. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
+
+    ```bash
+    3dstool -cvtf romfs romfs.bin --romfs-dir romfs/
+    ```
+
+4. Use 3dstool to rebuild the CXI. For example:
+
+    ```bash
+    3dstool -cvtf cxi game.cxi --header ncchheader.bin --exh exheader.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-c` or `--create` - Extract the file
+    * `-v` or `--verbose` - Print more information
+    * `-t` or `--type` - optional, Type of file
+    * `-f` or `--file` - required, Target file
+    * `--header` - NCCH header to use
+    * `--exh` or `--extendedheader` - Extended Header to use
+    * `--logo` or `--logoregion` - Logo to use (only for 5.0.0-11+ applications)
+    * `--plain` or `--plainregion` - Plain region to use
+    * `--romfs` - RomFS to use
+    * `--exefs` - ExeFS to use
+
+5. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
+
+    For example, to include just the Game Executable:
+    ```bash
+    makerom -f cia -o game.cia -content game.cxi:0:0
+    ```
+
+    ...or to include the Manual and Download Play child container as well:
+    ```bash
+    makerom -f cia -o game.cia -content game.cxi:0:0 -content manual.cfa:1:1 -content dlpchild.cfa:2:2
+    ```
 
     Explanation of possible arguments for this situation:
     * `-f` - Format to save as

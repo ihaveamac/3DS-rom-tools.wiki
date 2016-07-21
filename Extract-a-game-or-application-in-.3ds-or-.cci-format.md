@@ -120,7 +120,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
     ```
 
-   If you have two ExeFS XORpads (`000400000XXXXX00.Main.exefs_norm.xorpad` and `000400000XXXXX00.Main.exefs_7x.xorpad`):
+    If you have two ExeFS XORpads (`000400000XXXXX00.Main.exefs_norm.xorpad` and `000400000XXXXX00.Main.exefs_7x.xorpad`):
 
     ```bash
     3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-xor 000400000XXXXX00.Main.exefs_7x.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
@@ -139,13 +139,13 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--romfs-xor` - XORpad for RomFS
     * `--exh-xor` or `--extendedheader-xor` - XORpad for Extended Header
     * `--header` - File to save the NCCH header to
-    * `--logo` or `--logoregion` - File to save the Logo to
+    * `--logo` or `--logoregion` - File to save the Logo to (only for 5.0.0-11+ applications)
     * `--plain` or `--plainregion` - File to save the Plain region to
 
     Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
     * `.Main.exheader.xorpad` - Game Executable ExHeader
     * `.Main.exefs_norm.xorpad` - Game Executable ExeFS
-    * `.Main.exefs_7x.xorpad`- Game Executable Exefs (Extra NCCH encryption e.g. 7.x/9.3/9.6)
+    * `.Main.exefs_7x.xorpad`- Game Executable ExeFS (Extra NCCH encryption e.g. 7.x/9.3/9.6)
     * `.Main.romfs.xorpad` - Game Executable RomFS
     * `.Manual.romfs.xorpad` - Manual RomFS
     * `.DownloadPlay.romfs.xorpad` - Download Play Child container RomFS

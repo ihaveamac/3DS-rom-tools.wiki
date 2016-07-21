@@ -7,7 +7,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 * Basic knowledge of the Terminal/Command Line
 
 ## Useful notes
-* Content Indexes for a game or application (i.e. `XXXX` in `contents.XXXX.00000000`)  
+* Content Indexes for a CIA (i.e. `XXXX` in `contents.XXXX.00000000`)  
   Downloadable Content (including Themes) do not follow this format.  Some system titles also only use a [[CFA|Glossary]] as the first index.
 
     Index | Use | Type
