@@ -242,7 +242,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     ```
 
     Explanation of possible arguments for this situation:
-    * `-c` or `--create` - Extract the file
+    * `-c` or `--create` - Create the file
     * `-v` or `--verbose` - Print more information
     * `-t` or `--type` - optional, Type of file
     * `-f` or `--file` - required, Target file
