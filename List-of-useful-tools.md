@@ -1,21 +1,21 @@
 This is a list of useful tools for use with ROM Hacking, save editing, and others.
 
 ## Dumping & Decryption
-* [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP) by d0k3  
+* [**Decrypt9WIP**](https://github.com/d0k3/Decrypt9WIP) by d0k3  
   Multipurpose content dumper and decryptor for Nintendo 3DS
-* [Decrypt9UI](https://github.com/Shadowtrance/Decrypt9) by Shadowtrance  
+* [**Decrypt9UI**](https://github.com/Shadowtrance/Decrypt9) by Shadowtrance  
   Decrypt9 with a themed graphical user interface (not always up to date)
-* [braindump](https://github.com/neobrain/braindump) by neobrain  
+* [**braindump**](https://github.com/neobrain/braindump) by neobrain  
   Userland game dumper for \*hax 2.5+
-* [JKSM](https://github.com/J-D-K/JKSM) by JK_  
+* [**JKSM**](https://github.com/J-D-K/JKSM) by JK_  
   Export and import SaveData and ExtData
 
 ## Extraction & Creation
-* [ctrtool](https://github.com/profi200/Project_CTR) by jakcron, profi200 & others  
+* [**ctrtool**](https://github.com/profi200/Project_CTR) by jakcron, profi200 & others  
   Extract & and show file info CCI, CIA & NCCH containers
-* [makerom](https://github.com/profi200/Project_CTR) by jakcron, profi200 & others  
+* [**makerom**](https://github.com/profi200/Project_CTR) by jakcron, profi200 & others  
   Create CCI, CIA & NCCH containers
-* [3dstool](https://github.com/dnasdw/3dstool) by dnasdw  
+* [**3dstool**](https://github.com/dnasdw/3dstool) by dnasdw  
   Extract and create CCI and NCCH containers
 
 ## ROM File Editing
@@ -23,19 +23,19 @@ This is a list of useful tools for use with ROM Hacking, save editing, and other
 
 ## Save Editing
 * *Work in progress...*
-* [FEAST](https://github.com/SciresM/FEAST) by SciresM  
+* [**FEAST**](https://github.com/SciresM/FEAST) by SciresM  
   Fire Emblem Awakening save [de]compression
-* [Fire Editor](https://gbatemp.net/threads/wip-fireeditor-fe-a-save-editor.397493/) by Olmectron  
+* [**Fire Editor**](https://gbatemp.net/threads/wip-fireeditor-fe-a-save-editor.397493/) by Olmectron  
   Fire Emblem Awakening save editor (requires FEAST)
-* [FEFTwiddler](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/) by Soaprman  
+* [**FEFTwiddler**](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/) by Soaprman  
   Fire Emblem Fates save editor
-* [Fire-Emblem-Fates-Convoy-Editor](https://github.com/RainThunder/Fire-Emblem-Fates-Convoy-Editor) by RainThunder  
+* [**Fire-Emblem-Fates-Convoy-Editor**](https://github.com/RainThunder/Fire-Emblem-Fates-Convoy-Editor) by RainThunder  
   Fire Embelm Fates convoy editor
-* [Bravely Default Village Save Editor](https://gbatemp.net/threads/release-bravely-default-village-save-editor.381061/) by Oswarlan  
+* [**Bravely Default Village Save Editor**](https://gbatemp.net/threads/release-bravely-default-village-save-editor.381061/) by Oswarlan  
   Bravely Default save editor
-* [PKHeX](https://projectpokemon.org/forums/showthread.php?36986-PKHeX-(Gen-6-SAV-PKX-Editor)) by Kaphotics  
+* [**PKHeX**](https://projectpokemon.org/forums/showthread.php?36986-PKHeX-(Gen-6-SAV-PKX-Editor)) by Kaphotics  
   Generation 6 (X/Y/Omega Ruby/Alpha Sapphire) save editor for PC  
-* [PCHex++](https://gbatemp.net/threads/wip-pchex-pchex-with-its-own-gui.405302/) by Slashcash & Stracker  
+* [**PCHex++**](https://gbatemp.net/threads/wip-pchex-pchex-with-its-own-gui.405302/) by Slashcash & Stracker  
   On-console Generation 6 save editor
-* [Rhydon](https://github.com/SciresM/Rhydon) by SciresM  
+* [**Rhydon**](https://github.com/SciresM/Rhydon) by SciresM  
   Generation 1 save editor
