@@ -31,7 +31,7 @@ This is a list of useful tools for use with ROM Hacking, save editing, and other
   Fire Emblem Fates save editor
 * [Fire-Emblem-Fates-Convoy-Editor](https://github.com/RainThunder/Fire-Emblem-Fates-Convoy-Editor) by RainThunder  
   Fire Embelm Fates convoy editor
-* [Bravely Default Village Save Editor](https://gbatemp.net/threads/release-bravely-default-village-save-editor.381061/)
+* [Bravely Default Village Save Editor](https://gbatemp.net/threads/release-bravely-default-village-save-editor.381061/) by Oswarlan  
   Bravely Default save editor
 * [PKHeX](https://projectpokemon.org/forums/showthread.php?36986-PKHeX-(Gen-6-SAV-PKX-Editor)) by Kaphotics  
   Generation 6 (X/Y/Omega Ruby/Alpha Sapphire) save editor for PC  
