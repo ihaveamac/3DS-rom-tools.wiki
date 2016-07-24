@@ -6,10 +6,10 @@ If you have a 3DS system with <=9.2.0-X or arm9loaderhax, you are able to get mo
 * You can only get a game or application's ExeFS and RomFS.
 * This does not work for titles that are using 9.6 digital game encryption.
     * If a [custom mmap](https://github.com/ihaveamac/9.6-dbgen-xmls) is used for these games, the game's code can't be dumped, but the RomFS can.
-* The dumps cannot be used alone to build .3ds/.cia files.
+* The dumps cannot be used alone to build CCI(.3ds/.cci)/CIA files.
 
 ## Requirements
-* A 3DS system with access to *hax 2.5 or later
+* A 3DS system with access to \*hax 2.5 or later
 * [braindump](https://github.com/neobrain/braindump/releases) by neobrain
 * Some patience with huge games
 

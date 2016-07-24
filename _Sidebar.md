@@ -22,9 +22,9 @@ Rebuilding
 * [[Rebuild for HANS|Rebuilding a game or application for use with HANS]]
 
 Extras
+* [[Useful tools|List of useful tools]]
 * [[Trim/pad a .3ds/.cci|Trim or pad a .3ds or .cci]]
 * [[Glossary|Glossary]]
-* [[List of useful tools|List of useful tools]]
 * [[ctrtool arguments|ctrtool Terminal arguments]]
 * [[makerom arguments|makerom Terminal arguments]]
 * [[3dstool arguments|3dstool Terminal arguments]]
