@@ -103,8 +103,8 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     * `-exheader` - Extended Header to use
     * `-romfs` - RomFS to use
     * `-exefslogo` Include Logo in ExeFS, required if the CIA will be used on <5.0.0-11
-    * `-logo` - Logo file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
-    * `-plainrgn` - Plain Region file to use, generally not needed
+    * `-logo` - [[Logo|Glossary]] file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
+    * `-plainrgn` - [[Plain region|Glossary]] file to use, generally not needed
 
 6. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
 
@@ -160,7 +160,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 4. Make sure you have extracted:
 
     * the CCI's contents,
-    * the ExeFS and RomFS have been extracted from the first content (Game Executable),
+    * the ExHeader, ExeFS, and RomFS have been extracted from the first content (Game Executable),
     * the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
 
     See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details on extracting.
@@ -188,8 +188,8 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     * `-exheader` - Extended Header to use
     * `-romfs` - RomFS to use
     * `-exefslogo` Include Logo in ExeFS, required if the CIA will be used on <5.0.0-11
-    * `-logo` - Logo file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
-    * `-plainrgn` - Plain Region file to use, generally not needed
+    * `-logo` - [[Logo|Glossary]] file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
+    * `-plainrgn` - [[Plain region|Glossary]] file to use, generally not needed
 
 7. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
 
@@ -249,8 +249,8 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     * `-f` or `--file` - required, Target file
     * `--header` - NCCH header to use
     * `--exh` or `--extendedheader` - Extended Header to use
-    * `--logo` or `--logoregion` - Logo to use (only for 5.0.0-11+ applications)
-    * `--plain` or `--plainregion` - Plain region to use
+    * `--logo` or `--logoregion` - [[Logo|Glossary]] to use (only for 5.0.0-11+ applications)
+    * `--plain` or `--plainregion` - [[Plain region|Glossary]] to use
     * `--romfs` - RomFS to use
     * `--exefs` - ExeFS to use
 

@@ -33,7 +33,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `-n part` or `--ncch=part` - NCCH partition to use (use the table above), default 0
     * `--exheader=file` - File to save the Extended Header to
     * `--logo=file` - File to save the [[Logo|Glossary]] to
-    * `--plainrgn=file` - File to save the [[Plain|Glossary]] region to
+    * `--plainrgn=file` - File to save the [[Plain region|Glossary]] to
     * `--exefs=file` - File to save the ExeFS to
     * `--exefsdir=dir` - Directory to save the ExeFS contents to
     * `--romfs=file` - File to save the RomFS to
@@ -78,7 +78,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--exh` or `--extendedheader` - File to save the Extended Header to
     * `--header` - File to save the NCCH header to
     * `--logo` or `--logoregion` - File to save the [[Logo|Glossary]] to
-    * `--plain` or `--plainregion` - File to save the [[Plain|Glossary]] region to
+    * `--plain` or `--plainregion` - File to save the [[Plain region|Glossary]] to
 
 4. Extract the contents of the ExeFS and RomFS.
 
@@ -140,7 +140,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--exh-xor` or `--extendedheader-xor` - XORpad for Extended Header
     * `--header` - File to save the NCCH header to
     * `--logo` or `--logoregion` - File to save the [[Logo|Glossary]] to
-    * `--plain` or `--plainregion` - File to save the [[Plain|Glossary]] region to
+    * `--plain` or `--plainregion` - File to save the [[Plain region|Glossary]] to
 
     Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
     * `.Main.exheader.xorpad` - Game Executable ExHeader
