@@ -19,7 +19,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     6 | New3DS Update Data | [[CFA|Glossary]]
     7 | Old3DS Update Data | [[CFA|Glossary]]
 
-  3, 4, and 5 do exist, but don't usually contain anything.
+    3, 4, and 5 do exist, but don't usually contain anything.
 
 ## Method 1 - Decrypted game with ctrtool
 1. Put your CCI in its own folder.
@@ -32,8 +32,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     Explanation of possible arguments for this situation:
     * `-n part` or `--ncch=part` - NCCH partition to use (use the table above), default 0
     * `--exheader=file` - File to save the Extended Header to
-    * `--logo=file` - File to save the Logo to
-    * `--plainrgn=file` - File to save the Plain region to
+    * `--logo=file` - File to save the Logo to ("Nintendo 3DS" logo animation at boot, only for 5.0.0-11+ applications)
+    * `--plainrgn=file` - File to save the Plain region to (SDK information)
     * `--exefs=file` - File to save the ExeFS to
     * `--exefsdir=dir` - Directory to save the ExeFS contents to
     * `--romfs=file` - File to save the RomFS to
@@ -77,8 +77,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--exefs` - File to save the ExeFS to
     * `--exh` or `--extendedheader` - File to save the Extended Header to
     * `--header` - File to save the NCCH header to
-    * `--logo` or `--logoregion` - File to save the Logo to
-    * `--plain` or `--plainregion` - File to save the Plain region to
+    * `--logo` or `--logoregion` - File to save the Logo to ("Nintendo 3DS" logo animation at boot, only for 5.0.0-11+ applications)
+    * `--plain` or `--plainregion` - File to save the Plain region to (SDK information)
 
 4. Extract the contents of the ExeFS and RomFS.
 
@@ -139,8 +139,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--romfs-xor` - XORpad for RomFS
     * `--exh-xor` or `--extendedheader-xor` - XORpad for Extended Header
     * `--header` - File to save the NCCH header to
-    * `--logo` or `--logoregion` - File to save the Logo to (only for 5.0.0-11+ applications)
-    * `--plain` or `--plainregion` - File to save the Plain region to
+    * `--logo` or `--logoregion` - File to save the Logo to ("Nintendo 3DS" logo animation at boot, only for 5.0.0-11+ applications)
+    * `--plain` or `--plainregion` - File to save the Plain region to (SDK information)
 
     Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
     * `.Main.exheader.xorpad` - Game Executable ExHeader

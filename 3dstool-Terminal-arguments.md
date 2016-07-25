@@ -89,7 +89,7 @@ cxi:
       --plainregion
                 the plainregion file of the cxi file
    encrypt:
-      --exh-xor 
+      --exh-xor
       --extendedheader-xor
                 the xor data file used by encrypt the extendedheader of the cxi file
       --exefs-top-xor
