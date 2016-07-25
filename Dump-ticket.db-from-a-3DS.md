@@ -7,7 +7,7 @@ This guide explains how you can dump `ticket.db` from a 3DS console.
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 
-# Dumping
+## Dumping
 1. Get the latest release of Decrypt9WIP.
 2. Make a folder at the root called `Decrypt9`.
 3. Enter Decrypt9 using one of the various entry points.
