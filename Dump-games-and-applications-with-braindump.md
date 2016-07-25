@@ -1,6 +1,6 @@
 This guide explains how you can dump a game's Executable Filesystem (ExeFS) and Read-Only Filesystem (RomFS) using braindump, a homebrew program that works on the latest 3DS firmware version.
 
-If you have a 3DS system with <=9.2.0-X or arm9loaderhax, you are able to get more complete dumps if you use [[Decrypt9|Dump game cards with Decrypt9]] for game cards, [[FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]] to download eShop purchases with a [[dumped `ticket.db`|Dump ticket.db from a 3DS]], or [[FunKeyCIA|Download Nintendo eShop purchases and other downloads with FunKeyCIA]] to download titles with titlekeys.
+If you have a 3DS system with <=9.2.0-X or arm9loaderhax, you are able to get more complete dumps if you use [[Decrypt9|Dump game cards with Decrypt9]] for game cards, [[FunkyCIA2|Download Nintendo eShop purchases and other downloads with FunkyCIA2]] to download eShop purchases with a dumped `[[ticket.db|Dump ticket.db from a 3DS]], or [[FunKeyCIA|Download Nintendo eShop purchases and other downloads with FunKeyCIA]]` to download titles with titlekeys.
 
 ## Limitations
 * You can only get a game or application's ExeFS and RomFS.
