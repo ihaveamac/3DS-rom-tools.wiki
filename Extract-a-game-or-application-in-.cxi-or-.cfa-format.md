@@ -23,8 +23,8 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 
     Explanation of possible arguments for this situation:
     * `--exheader=file` - File to save the Extended Header to (does not exist for CFAs)
-    * `--logo=file` - File to save the Logo to (does not exist for CFAs)
-    * `--plainrgn=file` - File to save the Plain region to (does not exist for CFAs)
+    * `--logo=file` - File to save the [[Logo|Glossary]] to (does not exist for CFAs)
+    * `--plainrgn=file` - File to save the [[Plain|Glossary]] region to (does not exist for CFAs)
     * `--exefs=file` - File to save the ExeFS to
     * `--exefsdir=dir` - Directory to save the ExeFS contents to
     * `--romfs=file` - File to save the RomFS to
@@ -61,8 +61,8 @@ You must also extract the ExeFS contents or you might get a segfault.
     * `--exefs` - File to save the ExeFS to
     * `--exh` or `--extendedheader` - File to save the Extended Header to (does not exist for CFAs)
     * `--header` - File to save the NCCH header to
-    * `--logo` or `--logoregion` - File to save the Logo to (does not exist for CFAs)
-    * `--plain` or `--plainregion` - File to save the Plain region to (does not exist for CFAs)
+    * `--logo` or `--logoregion` - File to save the [[Logo|Glossary]] to (does not exist for CFAs)
+    * `--plain` or `--plainregion` - File to save the [[Plain|Glossary]] region to (does not exist for CFAs)
 
 3. Extract the contents of the ExeFS and RomFS.
 

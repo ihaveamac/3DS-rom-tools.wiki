@@ -21,7 +21,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 
     3, 4, and 5 do exist, but don't usually contain anything.
 
-## Method 1 - Decrypted game with ctrtool
+## Method 1: Decrypted game with ctrtool
 1. Put your CCI in its own folder.
 2. Extract the contents of the CCI. For example, to extract the ExeFS and RomFS to directories from first NCCH partition:
 
@@ -32,8 +32,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     Explanation of possible arguments for this situation:
     * `-n part` or `--ncch=part` - NCCH partition to use (use the table above), default 0
     * `--exheader=file` - File to save the Extended Header to
-    * `--logo=file` - File to save the Logo to ("Nintendo 3DS" logo animation at boot, only for 5.0.0-11+ applications)
-    * `--plainrgn=file` - File to save the Plain region to (SDK information)
+    * `--logo=file` - File to save the [[Logo|Glossary]] to
+    * `--plainrgn=file` - File to save the [[Plain|Glossary]] region to
     * `--exefs=file` - File to save the ExeFS to
     * `--exefsdir=dir` - Directory to save the ExeFS contents to
     * `--romfs=file` - File to save the RomFS to
@@ -42,7 +42,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 
 **Note**: ctrtool can't extract the NCCH partition as a single file or the header. Use 3dstool to extract the CXI/CFA from the CCI, and then the header.
 
-## Method 2 - Decrypted game with 3dstool
+## Method 2: Decrypted game with 3dstool
 1. Put your CCI in its own folder.
 2. Extract the CXI/CFAs of the CCI. For example, to extract the Game Executable and Manual:
 
@@ -77,8 +77,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--exefs` - File to save the ExeFS to
     * `--exh` or `--extendedheader` - File to save the Extended Header to
     * `--header` - File to save the NCCH header to
-    * `--logo` or `--logoregion` - File to save the Logo to ("Nintendo 3DS" logo animation at boot, only for 5.0.0-11+ applications)
-    * `--plain` or `--plainregion` - File to save the Plain region to (SDK information)
+    * `--logo` or `--logoregion` - File to save the [[Logo|Glossary]] to
+    * `--plain` or `--plainregion` - File to save the [[Plain|Glossary]] region to
 
 4. Extract the contents of the ExeFS and RomFS.
 
@@ -93,7 +93,7 @@ This guide explains how you can extract the contents out of a game or applicatio
     3dstool -uvf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
     ```
 
-## Method 3 - XORpads with 3dstool
+## Method 3: XORpads with 3dstool
 1. Put your CCI and XORpads in a folder.
 2. Extract the CXI/CFA from the CCI.
 
@@ -139,8 +139,8 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--romfs-xor` - XORpad for RomFS
     * `--exh-xor` or `--extendedheader-xor` - XORpad for Extended Header
     * `--header` - File to save the NCCH header to
-    * `--logo` or `--logoregion` - File to save the Logo to ("Nintendo 3DS" logo animation at boot, only for 5.0.0-11+ applications)
-    * `--plain` or `--plainregion` - File to save the Plain region to (SDK information)
+    * `--logo` or `--logoregion` - File to save the [[Logo|Glossary]] to
+    * `--plain` or `--plainregion` - File to save the [[Plain|Glossary]] region to
 
     Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
     * `.Main.exheader.xorpad` - Game Executable ExHeader

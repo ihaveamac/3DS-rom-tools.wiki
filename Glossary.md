@@ -14,4 +14,8 @@
 
 * **ExeFS** - Executable Filesystem
 * **RomFS** - Read-Only Filesystem
+* **Logo** - Logo region
+  Contains the "Nintendo 3DS" logo animation when launching an application.
+* **Plain** - Plain region
+  Contains information about the SDK version and other tools used.
 * **RSF** - ROM Spec File
