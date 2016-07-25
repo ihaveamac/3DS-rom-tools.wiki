@@ -18,7 +18,7 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 2. Extract the contents of the CXI/CFA. For example, to extract the ExeFS and RomFS:
 
     ```bash
-    ctrtool --exefsdir=exefs --romfsdir=romfs game.cxi
+    ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin game.cxi
     ```
 
     Explanation of possible arguments for this situation:

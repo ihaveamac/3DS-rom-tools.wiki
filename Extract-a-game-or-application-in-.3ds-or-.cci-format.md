@@ -26,7 +26,7 @@ This guide explains how you can extract the contents out of a game or applicatio
 2. Extract the contents of the CCI. For example, to extract the ExeFS and RomFS to directories from first NCCH partition:
 
     ```bash
-    ctrtool --exefsdir=exefs --romfsdir=romfs game.3ds
+    ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin game.3ds
     ```
 
     Explanation of possible arguments for this situation:
