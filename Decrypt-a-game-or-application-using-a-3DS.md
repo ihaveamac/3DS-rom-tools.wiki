@@ -2,8 +2,8 @@ This guide explains how you can decrypt a game's contents so you can extract its
 
 ## Requirements
 * A 3DS system with one of the following:
- * Firmware version <=9.2.0-X, and access to homebrew
- * arm9loaderhax installed
+    * Firmware version <=9.2.0-X, and access to homebrew
+    * arm9loaderhax installed
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * Some patience with huge games
@@ -40,8 +40,8 @@ This guide explains how you can decrypt a game's contents so you can extract its
 
 ## Common Errors
 `/Decrypt9/Decrypt9.log` can contain errors that might have happened decrypting games.
-- "7.x crypto will fail on O3DS < 7.x or A9LH"  
+* "7.x crypto will fail on O3DS < 7.x or A9LH"  
   "Secure3 crypto will fail"  
   "Secure4 crypto will fail"
-    - You need the appropriate key above.
-- *More will be added here...*
+    * You need the appropriate key above.
+* *More will be added here...*
