@@ -40,11 +40,11 @@ This guide explains how you can extract the contents out of a game or applicatio
     * `--romfsdir=dir` - Directory to save the RomFS contents to
     * `--listromfs` - List RomFS contents
 
-**Note**: ctrtool can't extract the NCCH partition as a single file or the header. Use 3dstool to extract the CXI from the ROM, and then the header.
+**Note**: ctrtool can't extract the NCCH partition as a single file or the header. Use 3dstool to extract the CXI/CFA from the CCI, and then the header.
 
 ## Method 2 - Decrypted game with 3dstool
 1. Put your CCI in its own folder.
-2. Extract the CXI/CFAs of the ROM. For example, to extract the Game Executable and Manual:
+2. Extract the CXI/CFAs of the CCI. For example, to extract the Game Executable and Manual:
 
     ```bash
     3dstool -xvt012f cci game.cxi manual.cfa dlpchild.cfa game.3ds
