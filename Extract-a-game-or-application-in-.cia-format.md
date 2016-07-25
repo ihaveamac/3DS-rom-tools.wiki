@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of a game or application, using a decrypted CTR Importable Archive (CIA).
+This guide explains how you can extract the contents out of a decrypted CTR Importable Archive (CIA).
 
 ## Requirements
 * A decrypted CIA

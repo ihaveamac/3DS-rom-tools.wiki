@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of a game or application, using a decrypted CTR Cart Image (.3ds/.cci) or XORpads.
+This guide explains how you can extract the contents out of a CTR Cart Image (.3ds/.cci), decrypted or using or XORpads.
 
 ## Requirements
 * A decrypted CCI, the recommended option  

@@ -5,6 +5,8 @@ This is a list of useful tools for use with ROM Hacking, save editing, and other
   Multipurpose content dumper and decryptor for Nintendo 3DS
 * [**Decrypt9UI**](https://github.com/Shadowtrance/Decrypt9) by Shadowtrance  
   Decrypt9 with a themed graphical user interface (not always up to date)
+* [**GodMode9**](https://github.com/d0k3/GodMode9) by d0k3  
+  Full access file browser (NAND & SD)
 * [**braindump**](https://github.com/neobrain/braindump) by neobrain  
   Userland game dumper for \*hax 2.5+
 * [**JKSM**](https://github.com/J-D-K/JKSM) by JK_  

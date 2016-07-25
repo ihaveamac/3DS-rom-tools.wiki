@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of a game or application, using a CTR Executable Image (CXI) or CTR File Archive (CFA).
+This guide explains how you can extract the contents out of a decrypted CTR Executable Image (CXI) or CTR File Archive (CFA).
 
 If this CXI/CFA was extracted from another file, you should follow the respective guide instead.
 * [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]]
