@@ -16,15 +16,15 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 * [3dstool](https://github.com/dnasdw/3dstool/releases)
 * A 3DS system with signature patches to install "un-legit" CIA files
 * An extracted game's contents
- * At the very least, you need the code, banner, icon, ExHeader, and RomFS to easily rebuild.
- * Having the original game/application means you can get the CompanyCode, ProductCode, and UniqueId from it. These can be filled in manually if needed.
- * If rebuilding a game based on an extracted NCCH Header, extracting the logo and plain region is recommended.
+    * At the very least, you need the code, banner, icon, ExHeader, and RomFS to easily rebuild.
+    * Having the original game/application means you can get the CompanyCode, ProductCode, and UniqueId from it. These can be filled in manually if needed.
+    * If rebuilding a game based on an extracted NCCH Header, extracting the logo and plain region is recommended.
 * [`dummy.rsf`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/rsfgen/dummy.rsf.zip)
- * This file must have DOS line endings. If your resulting RSF looks strange, this might be the reason.
+    * This file must have DOS line endings. If your resulting RSF looks strange, this might be the reason.
 * One of the Python scripts for RSF generation:
- * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
- * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia - **might be broken at the moment**
- * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
+    * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
+    * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia - **might be broken at the moment**
+    * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
 * Basic knowledge of the Terminal/Command Line
 
 ## Useful notes
@@ -137,7 +137,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 
 1. Extract the ExHeader from the CCI. See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details.
 
-2. Use `rsfgen_cia.py` on the CIA and a copy of the dummy RSF:
+2. Use `rsfgen.py` on the CCI and a copy of the dummy RSF:
 
     ```bash
     python rsfgen.py -r original_game.3ds -e exheader.bin -o game.rsf
