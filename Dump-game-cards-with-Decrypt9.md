@@ -30,7 +30,7 @@ This guide explains how you can dump game cards to a CTR Cart Image (.3ds/.cci) 
     * Dump Cart (full) - dump game card as-is with padding data
     * Dump Cart (trim) - dump game card as-is without padding data (trimmed)
     * Dump & Decrypt Cart (full) - dump game card decrypted with padding-data
-    * Dump & Decrypt Cart (full) - dump game card decrypted without padding-data (trimmed)
+    * Dump & Decrypt Cart (trim) - dump game card decrypted without padding-data (trimmed)
       Usually this is the option you want for converting to CIA, extracting, or for use in an emulator like Citra.
     * Dump Private Header - dump private header from game card, for use with flash carts in particular
 5. Wait for the process to finish.
