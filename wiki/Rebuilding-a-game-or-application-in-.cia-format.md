@@ -254,7 +254,7 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
   * `-banner` - Banner to use
   * `-exheader` - Extended Header to use
   * `-romfs` - RomFS to use
-  * `-exefslogo` Include Logo in ExeFS, required if the CIA will be used on <5.0.0-11
+  * `-exefslogo` Include [[Logo|Glossary]] in ExeFS, required if the CIA will be used on pre-5.0.0-11
   * `-logo` - [[Logo|Glossary]] file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
   * `-plainrgn` - [[Plain region|Glossary]] file to use, generally not needed
 
