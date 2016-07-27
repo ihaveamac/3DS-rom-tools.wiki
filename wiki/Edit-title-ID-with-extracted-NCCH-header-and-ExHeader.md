@@ -16,7 +16,7 @@ Each unique ID is three bytes long. For example, `EDF` is `000EDF` normally, and
 The title ID is stored in little-endian, so the bytes are in reverse order. For example, a unique ID of `0F7014` would be `0F 70 14` normally, and `14 70 0F` in reverse.
 
 ## Editing NCCH header
-1. Open the NCCH header (might be `ncchheader.bin`) in your hex editor.
+1. Open the NCCH header (might be `ncchheader.bin`), or CFA in your hex editor.
 2. Find the unique ID in two locations:
   * `0x109`
   * `0x119`
@@ -24,7 +24,7 @@ The title ID is stored in little-endian, so the bytes are in reverse order. For 
 
 <img src="ncchheader.png" width="501">
 
-## Editing ExHeader
+## Editing ExHeader (only for CXI)
 1. Open the ExHeader (`exheader.bin`) in your hex editor.
 2. Find the unique ID in three possible locations:
   * `0x1C9`
