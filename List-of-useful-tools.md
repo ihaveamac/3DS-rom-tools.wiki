@@ -1,5 +1,7 @@
 This is a list of useful tools for use with ROM Hacking, save editing, and others.
 
+To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-tools/issues).
+
 ## Dumping & Decryption
 * [**Decrypt9WIP**](https://github.com/d0k3/Decrypt9WIP) by d0k3  
   Multipurpose content dumper and decryptor for Nintendo 3DS
@@ -23,10 +25,8 @@ This is a list of useful tools for use with ROM Hacking, save editing, and other
 ## ROM File Editing
 * [**Ohana3DS**](https://projectpokemon.org/forums/showthread.php?44168-Ohana3DS-(BCH-Tool)) by gdkchan & Reisyukaku  
   3D Model Editor
-* *Work in progress...*
 
 ## Save Editing
-* *Work in progress...*
 * [**FEAST**](https://github.com/SciresM/FEAST) by SciresM  
   Fire Emblem Awakening save [de]compression
 * [**Fire Editor**](https://gbatemp.net/threads/wip-fireeditor-fe-a-save-editor.397493/) by Olmectron  
