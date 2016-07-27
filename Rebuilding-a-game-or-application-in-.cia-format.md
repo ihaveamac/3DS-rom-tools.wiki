@@ -6,7 +6,9 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
 
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
-**Rebuilding CIAs using `rsfgen_cia.py` seems to be broken at the moment. I'm looking into this.**
+**The RSF methods are currently not good methods for newer games (9.0+?) or system titles. If possible use the "extracted NCCH header".**
+
+If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF method, at the moment it would be easier to convert it to CIA using a tool like [3dsconv](https://github.com/ihaveamac/3dsconv).
 
 ## Requirements
 * *Work in progress*
@@ -23,7 +25,7 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     * This file must have DOS line endings. If your resulting RSF looks strange, this might be the reason.
 * One of the Python scripts for RSF generation:
     * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
-    * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia - **might be broken at the moment**
+    * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia
     * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
 * Basic knowledge of the Terminal/Command Line
 
@@ -48,6 +50,71 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     0 | Game Executable | [[CXI|Glossary]]
     1 | Manual | [[CFA|Glossary]]
     2 | Download Play Child container | [[CFA|Glossary]]
+
+* *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/D9Game`, then go to "Game Decryptor Options" and "CIA Encryptor (NCCH)".
+
+## Rebuilding based on a decrypted CIA, using extracted NCCH Header
+**Warning**: This is currently not fully tested.
+
+1. Make sure you have extracted:
+
+    * the CIA's contents,
+    * the ExHeader, Logo region, Plain region, ExeFS and RomFS have been extracted from the first content (Game Executable),
+      * Note that the Logo region is inside the ExeFS for pre-5.0.0-11 applications.
+    * the ExeFS header extracted (if the ExeFS contents were extracted at all)
+
+    See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
+
+2. If the ExeFS needs to be rebuilt, use 3dstool to rebuild:
+
+    ```bash
+    3dstool -cvtf exefs exefs.bin --exefs-dir exefs/ --header exefsheader.bin
+    ```
+
+3. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
+
+    ```bash
+    3dstool -cvtf romfs romfs.bin --romfs-dir romfs/
+    ```
+
+4. Use 3dstool to rebuild the CXI. For example:
+
+    ```bash
+    3dstool -cvtf cxi game.cxi --header ncchheader.bin --exh exheader.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-c` or `--create` - Create file
+    * `-v` or `--verbose` - Print more information
+    * `-t` or `--type` - optional, Type of file
+    * `-f` or `--file` - required, Target file
+    * `--header` - NCCH header to use
+    * `--exh` or `--extendedheader` - Extended Header to use
+    * `--logo` or `--logoregion` - [[Logo|Glossary]] to use (only for 5.0.0-11+ applications)
+    * `--plain` or `--plainregion` - [[Plain region|Glossary]] to use
+    * `--romfs` - RomFS to use
+    * `--exefs` - ExeFS to use
+
+5. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
+
+    For example, to include just the Game Executable:
+    ```bash
+    makerom -f cia -o game.cia -content game.cxi:0:0
+    ```
+
+    ...or to include the Manual and Download Play child container as well:
+    ```bash
+    makerom -f cia -o game.cia -content game.cxi:0:0 -content manual.cfa:1:1 -content dlpchild.cfa:2:2
+    ```
+
+    Explanation of possible arguments for this situation:
+    * `-f` - Format to save as
+    * `-o` - File to save to
+    * `-content file:index:id` - Content to include, "`id`" not required
+    * `-ver` - Title Version, accepts decimal and hex
+    * `-major` - Major version
+    * `-minor` - Minor version
+    * `-micro` - Micro version
 
 ## Rebuilding based on a decrypted CIA, using RSF
 **Warning**: This is currently not fully tested.
@@ -130,8 +197,6 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     * `-minor` - Minor version
     * `-micro` - Micro version
 
-*Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/D9Game`, then go to "Game Decryptor Options" and "CIA Encryptor (NCCH)".
-
 ## Rebuilding based on a CCI (.3ds/.cci), using RSF
 **Warning**: This is currently not fully tested.
 
@@ -192,69 +257,6 @@ This guide, at the moment, is not entirely fit for rebuilding anything except no
     * `-plainrgn` - [[Plain region|Glossary]] file to use, generally not needed
 
 7. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
-
-    For example, to include just the Game Executable:
-    ```bash
-    makerom -f cia -o game.cia -content game.cxi:0:0
-    ```
-
-    ...or to include the Manual and Download Play child container as well:
-    ```bash
-    makerom -f cia -o game.cia -content game.cxi:0:0 -content manual.cfa:1:1 -content dlpchild.cfa:2:2
-    ```
-
-    Explanation of possible arguments for this situation:
-    * `-f` - Format to save as
-    * `-o` - File to save to
-    * `-content file:index:id` - Content to include, "`id`" not required
-    * `-ver` - Title Version, accepts decimal and hex
-    * `-major` - Major version
-    * `-minor` - Minor version
-    * `-micro` - Micro version
-
-## Rebuilding based on a decrypted CIA, using extracted NCCH Header
-**Warning**: This is currently not fully tested.
-
-1. Make sure you have extracted:
-
-    * the CIA's contents,
-    * the ExHeader, Logo region, Plain region, ExeFS and RomFS have been extracted from the first content (Game Executable),
-      * Note that the Logo region is inside the ExeFS for pre-5.0.0-11 applications.
-    * the ExeFS header extracted (if the ExeFS contents were extracted at all)
-
-    See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
-
-2. If the ExeFS needs to be rebuilt, use 3dstool to rebuild:
-
-    ```bash
-    3dstool -cvtf exefs exefs.bin --exefs-dir exefs/ --header exefsheader.bin
-    ```
-
-3. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
-
-    ```bash
-    3dstool -cvtf romfs romfs.bin --romfs-dir romfs/
-    ```
-
-4. Use 3dstool to rebuild the CXI. For example:
-
-    ```bash
-    3dstool -cvtf cxi game.cxi --header ncchheader.bin --exh exheader.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin
-    ```
-
-    Explanation of possible arguments for this situation:
-    * `-c` or `--create` - Create file
-    * `-v` or `--verbose` - Print more information
-    * `-t` or `--type` - optional, Type of file
-    * `-f` or `--file` - required, Target file
-    * `--header` - NCCH header to use
-    * `--exh` or `--extendedheader` - Extended Header to use
-    * `--logo` or `--logoregion` - [[Logo|Glossary]] to use (only for 5.0.0-11+ applications)
-    * `--plain` or `--plainregion` - [[Plain region|Glossary]] to use
-    * `--romfs` - RomFS to use
-    * `--exefs` - ExeFS to use
-
-5. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
 
     For example, to include just the Game Executable:
     ```bash
