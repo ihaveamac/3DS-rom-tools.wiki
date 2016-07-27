@@ -31,7 +31,7 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
   * `--contents=file` - File to save the Contents to
   * `--meta=file` - File to save the Meta region to
 
-  This will create files with names like `contents.0000.XXXXXXXX`.
+  This will create files with names like `contents.0000.xxxxxxxx`.
 
   Contents filename format: `contents.XXXX.YYYYYYYY`
   * `contents` - Filename given to `--contents=file`
@@ -41,7 +41,7 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
 3. Extract the contents of the CXI. For example, to extract the ExeFS and RomFS from the Game Executable:
 
   ```bash
-  ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin contents.0000.XXXXXXXX
+  ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin contents.0000.xxxxxxxx
   ```
 
   Explanation of possible arguments for this situation:
