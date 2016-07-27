@@ -81,21 +81,21 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
 
 5. Use 3dstool to rebuild the CXI. For example:
 
-    ```bash
-    3dstool -cvtf cxi game.cxi --header ncchheader.bin --exh exheader.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin
-    ```
+  ```bash
+  3dstool -cvtf cxi game.cxi --header ncchheader.bin --exh exheader.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin
+  ```
 
-    Explanation of possible arguments for this situation:
-    * `-c` or `--create` - Create file
-    * `-v` or `--verbose` - Print more information
-    * `-t` or `--type` - optional, Type of file
-    * `-f` or `--file` - required, Target file
-    * `--header` - NCCH header to use
-    * `--exh` or `--extendedheader` - Extended Header to use
-    * `--logo` or `--logoregion` - [[Logo|Glossary]] to use (only for 5.0.0-11+ applications)
-    * `--plain` or `--plainregion` - [[Plain region|Glossary]] to use
-    * `--romfs` - RomFS to use
-    * `--exefs` - ExeFS to use
+  Explanation of possible arguments for this situation:
+  * `-c` or `--create` - Create file
+  * `-v` or `--verbose` - Print more information
+  * `-t` or `--type` - optional, Type of file
+  * `-f` or `--file` - required, Target file
+  * `--header` - NCCH header to use
+  * `--exh` or `--extendedheader` - Extended Header to use
+  * `--logo` or `--logoregion` - [[Logo|Glossary]] to use (only for 5.0.0-11+ applications)
+  * `--plain` or `--plainregion` - [[Plain region|Glossary]] to use
+  * `--romfs` - RomFS to use
+  * `--exefs` - ExeFS to use
 
 6. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
 
