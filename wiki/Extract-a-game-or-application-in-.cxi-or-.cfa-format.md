@@ -17,19 +17,19 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 1. Put your CXI/CFA in its own folder.
 2. Extract the contents of the CXI/CFA. For example, to extract the ExeFS and RomFS:
 
-    ```bash
-    ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin game.cxi
-    ```
+  ```bash
+  ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin game.cxi
+  ```
 
-    Explanation of possible arguments for this situation:
-    * `--exheader=file` - File to save the Extended Header to (does not exist for CFAs)
-    * `--logo=file` - File to save the [[Logo|Glossary]] to (does not exist for CFAs)
-    * `--plainrgn=file` - File to save the [[Plain region|Glossary]] to (does not exist for CFAs)
-    * `--exefs=file` - File to save the ExeFS to
-    * `--exefsdir=dir` - Directory to save the ExeFS contents to
-    * `--romfs=file` - File to save the RomFS to
-    * `--romfsdir=dir` - Directory to save the RomFS contents to
-    * `--listromfs` - List RomFS contents
+  Explanation of possible arguments for this situation:
+  * `--exheader=file` - File to save the Extended Header to (does not exist for CFAs)
+  * `--logo=file` - File to save the [[Logo|Glossary]] to (does not exist for CFAs)
+  * `--plainrgn=file` - File to save the [[Plain region|Glossary]] to (does not exist for CFAs)
+  * `--exefs=file` - File to save the ExeFS to
+  * `--exefsdir=dir` - Directory to save the ExeFS contents to
+  * `--romfs=file` - File to save the RomFS to
+  * `--romfsdir=dir` - Directory to save the RomFS contents to
+  * `--listromfs` - List RomFS contents
 
 **Note**: ctrtool can't extract the NCCH header. You can save the first 0x200 (512) bytes of it to a file, or use 3dstool on the file.
 
@@ -48,31 +48,31 @@ You must also extract the ExeFS contents or you might get a segfault.
 1. Put your CXI/CFA in its own folder.
 2. Extract the contents the CXI/CFA. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
-    ```bash
-    3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
-    ```
+  ```bash
+  3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
+  ```
 
-    Explanation of possible arguments for this situation:
-    * `-x` or `--extract` - Extract the file
-    * `-v` or `--verbose` - Print more information
-    * `-t` or `--type` - optional, Type of file
-    * `-f` or `--file` - required, Target file
-    * `--romfs` - File to save the RomFS to
-    * `--exefs` - File to save the ExeFS to
-    * `--exh` or `--extendedheader` - File to save the Extended Header to (does not exist for CFAs)
-    * `--header` - File to save the NCCH header to
-    * `--logo` or `--logoregion` - File to save the [[Logo|Glossary]] to (does not exist for CFAs)
-    * `--plain` or `--plainregion` - File to save the [[Plain region|Glossary]] to (does not exist for CFAs)
+  Explanation of possible arguments for this situation:
+  * `-x` or `--extract` - Extract the file
+  * `-v` or `--verbose` - Print more information
+  * `-t` or `--type` - optional, Type of file
+  * `-f` or `--file` - required, Target file
+  * `--romfs` - File to save the RomFS to
+  * `--exefs` - File to save the ExeFS to
+  * `--exh` or `--extendedheader` - File to save the Extended Header to (does not exist for CFAs)
+  * `--header` - File to save the NCCH header to
+  * `--logo` or `--logoregion` - File to save the [[Logo|Glossary]] to (does not exist for CFAs)
+  * `--plain` or `--plainregion` - File to save the [[Plain region|Glossary]] to (does not exist for CFAs)
 
 3. Extract the contents of the ExeFS and RomFS.
 
-    ```bash
-    3dstool -xvtf romfs romfs.bin --romfs-dir romfs
-    3dstool -xvtf exefs exefs.bin --exefs-dir exefs --header exefsheader.bin
-    ```
+  ```bash
+  3dstool -xvtf romfs romfs.bin --romfs-dir romfs
+  3dstool -xvtf exefs exefs.bin --exefs-dir exefs --header exefsheader.bin
+  ```
 
 4. Decompress the code.bin.
 
-    ```bash
-    3dstool -uf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
-    ```
+  ```bash
+  3dstool -uf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
+  ```

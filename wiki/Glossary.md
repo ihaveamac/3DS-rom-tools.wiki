@@ -1,5 +1,5 @@
-* **CTR** - Development codename for Nintendo 3DS (Citrus?)
-* **KTR** - Development codename for New Nintendo 3DS (Kontrolle?)
+* **CTR** - Development codename for Nintendo 3DS
+* **KTR** - Development codename for New Nintendo 3DS
 
 ----
 

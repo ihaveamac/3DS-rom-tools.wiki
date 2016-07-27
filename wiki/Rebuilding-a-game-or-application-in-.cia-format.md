@@ -21,11 +21,11 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
     * If rebuilding a game based on an extracted NCCH Header, extracting the logo and plain region is recommended.
 * If using the RSF methods:
   * [`dummy.rsf`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/rsfgen/dummy.rsf.zip)
-      * This file must have DOS line endings. If your resulting RSF looks strange, this might be the reason.
+    * This file must have DOS line endings. If your resulting RSF looks strange, this might be the reason.
   * One of the Python scripts for RSF generation:
-      * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
-      * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia
-      * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
+    * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
+    * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia
+    * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
 * Basic knowledge of the Terminal/Command Line
 
 ## Useful notes
@@ -65,19 +65,19 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
   See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
 
 2. If you want to edit the title ID, it needs to be edited in the NCCH header and ExHeader. For other contents (CFAs) besides Game Executable, the CFA can be edited directly instead.
-    * [[Edit title ID with extracted NCCH header and ExHeader|Edit title ID with extracted NCCH header and ExHeader]]
+  * [[Edit title ID with extracted NCCH header and ExHeader|Edit title ID with extracted NCCH header and ExHeader]]
 
 3. If the ExeFS needs to be rebuilt, use 3dstool to rebuild:
 
-    ```bash
-    3dstool -cvtf exefs exefs.bin --exefs-dir exefs/ --header exefsheader.bin
-    ```
+  ```bash
+  3dstool -cvtf exefs exefs.bin --exefs-dir exefs/ --header exefsheader.bin
+  ```
 
 4. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
 
-    ```bash
-    3dstool -cvtf romfs romfs.bin --romfs-dir romfs/
-    ```
+  ```bash
+  3dstool -cvtf romfs romfs.bin --romfs-dir romfs/
+  ```
 
 5. Use 3dstool to rebuild the CXI. For example:
 
