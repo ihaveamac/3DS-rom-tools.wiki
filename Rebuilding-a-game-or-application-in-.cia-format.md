@@ -2,11 +2,9 @@ This guide explains how you can rebuild a CTR Importable Archive (CIA) from the 
 
 This guide is focused on rebuilding contents that were already extracted from a CIA or CCI (.3ds/.cci).
 
-This guide, at the moment, is not entirely fit for rebuilding anything except normal games and applications, not system titles/game updates/etc.
-
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
-**The RSF methods are currently not good methods for newer games (9.0+?) or system titles. If possible use the "extracted NCCH header".**
+**The RSF methods are currently not good methods for newer games (9.0+?), update data or system titles. If possible use the "extracted NCCH header".**
 
 If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF method, at the moment it would be easier to convert it to CIA using a tool like [3dsconv](https://github.com/ihaveamac/3dsconv).
 
@@ -21,12 +19,13 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
     * At the very least, you need the code, banner, icon, ExHeader, and RomFS to easily rebuild.
     * Having the original game/application means you can get the CompanyCode, ProductCode, and UniqueId from it. These can be filled in manually if needed.
     * If rebuilding a game based on an extracted NCCH Header, extracting the logo and plain region is recommended.
-* [`dummy.rsf`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/rsfgen/dummy.rsf.zip)
-    * This file must have DOS line endings. If your resulting RSF looks strange, this might be the reason.
-* One of the Python scripts for RSF generation:
-    * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
-    * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia
-    * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
+* If using the RSF methods:
+  * [`dummy.rsf`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/rsfgen/dummy.rsf.zip)
+      * This file must have DOS line endings. If your resulting RSF looks strange, this might be the reason.
+  * One of the Python scripts for RSF generation:
+      * [`rsfgen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen.py) - used with an existing .3ds/.cci and decrypted/extracted ExHeader
+      * [`rsfgen_cia.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_cia.py) - used with an existing decrypted .cia
+      * [`rsfgen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/rsfgen/rsfgen_exh.py) - used with an ExHeader (does not get CompanyCode, ProductCode, or UniqueId automatically)
 * Basic knowledge of the Terminal/Command Line
 
 ## Useful notes
@@ -65,19 +64,21 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
 
     See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
 
-2. If the ExeFS needs to be rebuilt, use 3dstool to rebuild:
+2. If you want to edit the Title ID, use 
+
+3. If the ExeFS needs to be rebuilt, use 3dstool to rebuild:
 
     ```bash
     3dstool -cvtf exefs exefs.bin --exefs-dir exefs/ --header exefsheader.bin
     ```
 
-3. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
+4. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
 
     ```bash
     3dstool -cvtf romfs romfs.bin --romfs-dir romfs/
     ```
 
-4. Use 3dstool to rebuild the CXI. For example:
+5. Use 3dstool to rebuild the CXI. For example:
 
     ```bash
     3dstool -cvtf cxi game.cxi --header ncchheader.bin --exh exheader.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin
@@ -95,7 +96,7 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
     * `--romfs` - RomFS to use
     * `--exefs` - ExeFS to use
 
-5. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
+6. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
 
     For example, to include just the Game Executable:
     ```bash
