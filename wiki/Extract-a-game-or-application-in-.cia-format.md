@@ -25,11 +25,11 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
   ```
 
   Explanation of possible arguments for this situation:
-  * `--certs=file` - File to save the Certificate chain to
-  * `--tik=file` - File to save the Ticket to
-  * `--tmd=tmd` - File to save the TMD to
+  * `--certs=file` - File to save the [Certificate chain](https://3dbrew.org/wiki/CIA#Certificate_Chain) to
+  * `--tik=file` - File to save the [Ticket](https://3dbrew.org/wiki/Ticket) to
+  * `--tmd=tmd` - File to save the [TMD](https://3dbrew.org/wiki/Title_metadata) to
   * `--contents=file` - File to save the Contents to
-  * `--meta=file` - File to save the Meta region to
+  * `--meta=file` - File to save the [Meta](https://3dbrew.org/wiki/CIA#Meta) region to
 
   This will create files with names like `contents.0000.xxxxxxxx`.
 
