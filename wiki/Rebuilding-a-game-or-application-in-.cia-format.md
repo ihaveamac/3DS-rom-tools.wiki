@@ -58,9 +58,9 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
 1. Make sure you have extracted:
 
   * the CIA's contents,
-  * the ExHeader, Logo region, Plain region, ExeFS and RomFS have been extracted from the first content (Game Executable),
+  * the NCCH header, ExHeader, Logo region, Plain region, ExeFS and RomFS have been extracted from the first content (Game Executable),
     * Note that the Logo region is inside the ExeFS for pre-5.0.0-11 applications.
-  * the ExeFS header extracted (if the ExeFS contents were extracted at all)
+  * the ExeFS header extracted (if the ExeFS contents were extracted at all),
 
   See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
 
