@@ -1,4 +1,4 @@
-This guide explains how you can extract the contents out of a decrypted CTR Executable Image (CXI) or CTR File Archive (CFA).
+This guide explains how you can extract the contents out of a decrypted CTR Executable Image (CXI) or CTR File Archive (CFA), both NCCH containers.
 
 If this CXI/CFA was extracted from another file, you should follow the respective guide instead.
 * [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]]
@@ -7,7 +7,7 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 **This page is still a work in progress.**
 
 ## Requirements
-* A CXI or CFA
+* A decrypted CXI or CFA
 * [ctrtool](https://github.com/profi200/Project_CTR/releases)  
   If you are not using a 64-bit operating system, you must build the source yourself for now.
 * [3dstool](https://github.com/dnasdw/3dstool/releases)

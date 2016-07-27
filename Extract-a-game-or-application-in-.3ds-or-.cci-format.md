@@ -1,8 +1,8 @@
-This guide explains how you can extract the contents out of a CTR Cart Image (.3ds/.cci), decrypted or using or XORpads.
+This guide explains how you can extract the contents out of a CTR Cart Image (.3ds/.cci), an NCSD container, decrypted or using or XORpads.
 
 ## Requirements
 * A decrypted CCI, the recommended option  
-  **or** XORpads for an encrypted CCI
+  **or** XORpads for an encrypted CCI (zero-key encrypted CCIs do not need decryption)
 * [ctrtool](https://github.com/profi200/Project_CTR/releases)  
   If you are not using a 64-bit operating system, you must build the source yourself for now.
 * [3dstool](https://github.com/dnasdw/3dstool/releases), required if using XORpads
@@ -21,7 +21,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
 
     3, 4, and 5 do exist, but don't usually contain anything.
 
-## Method 1: Decrypted game with ctrtool
+## Method 1: Decrypted or zero-key encrypted CCI with ctrtool
 1. Put your CCI in its own folder.
 2. Extract the contents of the CCI. For example, to extract the ExeFS and RomFS to directories from first NCCH partition:
 
@@ -42,7 +42,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
 
 **Note**: ctrtool can't extract the NCCH partition as a single file or the header. Use 3dstool to extract the CXI/CFA from the CCI, and then the header.
 
-## Method 2: Decrypted game with 3dstool
+## Method 2: Decrypted CCI with 3dstool
 1. Put your CCI in its own folder.
 2. Extract the CXI/CFAs of the CCI. For example, to extract the Game Executable and Manual:
 
@@ -93,7 +93,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
     3dstool -uvf exefs/code.bin --compress-type blz --compress-out decompressed_code.bin
     ```
 
-## Method 3: XORpads with 3dstool
+## Method 3: Encrypted CCI with 3dstool, using XORpads
 1. Put your CCI and XORpads in a folder.
 2. Extract the CXI/CFA from the CCI.
 

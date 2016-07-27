@@ -42,15 +42,15 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 1. Get the latest release of Decrypt9WIP.
 2. Make two folders at the root of the SD card: `D9Game` and `Decrypt9`
 3. Get these keys and place them at the root or `/Decrypt9` (you can find them online):
-    - `slot0x25KeyX.bin` - 7.x NCCH
-        - Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
-        - MD5: 817fd1bffba60f79cf8cdf19caf28923
-    - `slot0x18KeyX.bin` - New3DS 9.3 NCCH
-        - Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS or arm9loaderhax
-        - MD5: 32ae55444f3feca802a6ed251a619bc7
-    - `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
-        - Needed for decrypting Secure4 for some New3DS exclusive titles in all cases
-        - MD5: 79cd40405d0f5417ae73a064318cbf0d
+    * `slot0x25KeyX.bin` - 7.x NCCH
+        * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
+        * MD5: 817fd1bffba60f79cf8cdf19caf28923
+    * `slot0x18KeyX.bin` - New3DS 9.3 NCCH
+        * Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS or arm9loaderhax
+        * MD5: 32ae55444f3feca802a6ed251a619bc7
+    * `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
+        * Needed for decrypting Secure4 for some New3DS exclusive titles in all cases
+        * MD5: 79cd40405d0f5417ae73a064318cbf0d
 
 ## Generating
 1. Place your roms in a folder.
@@ -60,6 +60,7 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
     python2 ncchinfo_gen.py game1.3ds game2.cci  # generate XORpads for all parts
     python2 ncchinfo_gen_exh.py *.3ds  # generate XORpads for just ExHeader and ExeFS
     ```
+
 3. Place `ncchinfo.bin` in `/Decrypt9` on your 3DS SD card.
 4. Enter Decrypt9 using one of the various entry points.
 5. Choose "XORpad Generator Options".
