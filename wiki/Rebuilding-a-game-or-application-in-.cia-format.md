@@ -31,24 +31,24 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
 ## Useful notes
 * NCCH partitions of a CCI (.3ds/.cci)
 
-    Partition | Use | Type
-    --- | --- | ---
-    0 | Game Executable | [[CXI|Glossary]]
-    1 | Manual | [[CFA|Glossary]]
-    2 | Download Play Child container | [[CFA|Glossary]]
-    6 | New3DS Update Data | [[CFA|Glossary]]
-    7 | Old3DS Update Data | [[CFA|Glossary]]
+  Partition | Use | Type
+  --- | --- | ---
+  0 | Game Executable | [[CXI|Glossary]]
+  1 | Manual | [[CFA|Glossary]]
+  2 | Download Play Child container | [[CFA|Glossary]]
+  6 | New3DS Update Data | [[CFA|Glossary]]
+  7 | Old3DS Update Data | [[CFA|Glossary]]
 
   3, 4, and 5 do exist, but don't usually contain anything.
 
 * Content Indexes for a CIA (i.e. `XXXX` in `contents.XXXX.00000000`)  
   Downloadable Content (including Themes) do not follow this format. Some system titles also only use a [[CFA|Glossary]] as the first index.
 
-    Index | Use | Type
-    --- | --- | ---
-    0 | Game Executable | [[CXI|Glossary]]
-    1 | Manual | [[CFA|Glossary]]
-    2 | Download Play Child container | [[CFA|Glossary]]
+  Index | Use | Type
+  --- | --- | ---
+  0 | Game Executable | [[CXI|Glossary]]
+  1 | Manual | [[CFA|Glossary]]
+  2 | Download Play Child container | [[CFA|Glossary]]
 
 * *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/D9Game`, then go to "Game Decryptor Options" and "CIA Encryptor (NCCH)".
 
@@ -57,12 +57,12 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
 
 1. Make sure you have extracted:
 
-    * the CIA's contents,
-    * the ExHeader, Logo region, Plain region, ExeFS and RomFS have been extracted from the first content (Game Executable),
-        * Note that the Logo region is inside the ExeFS for pre-5.0.0-11 applications.
-    * the ExeFS header extracted (if the ExeFS contents were extracted at all)
+  * the CIA's contents,
+  * the ExHeader, Logo region, Plain region, ExeFS and RomFS have been extracted from the first content (Game Executable),
+    * Note that the Logo region is inside the ExeFS for pre-5.0.0-11 applications.
+  * the ExeFS header extracted (if the ExeFS contents were extracted at all)
 
-    See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
+  See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
 
 2. If you want to edit the title ID, it needs to be edited in the NCCH header and ExHeader. For other contents (CFAs) besides Game Executable, the CFA can be edited directly instead.
     * [[Edit title ID with extracted NCCH header and ExHeader|Edit title ID with extracted NCCH header and ExHeader]]
