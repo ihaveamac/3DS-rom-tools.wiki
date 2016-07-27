@@ -1,4 +1,4 @@
-This mini guide explains how to change the title ID (specifically unique ID) in an extracted NCCH header and Extended Header (ExHeader).
+elThis mini guide explains how to change the title ID (specifically unique ID) in an extracted NCCH header and Extended Header (ExHeader).
 
 Examples in this guide use information for USA Super Smash Bros. for Nintendo 3DS (`00040000000EDF00`).
 
@@ -13,9 +13,10 @@ Note this might break Download Play, unless the CIA inside the Download Play chi
   * Mac: [Hex Fiend](http://ridiculousfish.com/hexfiend/)
   * Linux: [Bless](http://home.gna.org/bless/) (your package manager might have it)
 
-Each unique ID is three bytes long. For example, `EDF` is `000EDF` normally, and `00 0E DF` when separated by bytes.
-
-The title ID is stored in little-endian, so the bytes are in reverse order. For example, a unique ID of `0F7014` would be `0F 70 14` normally, and `14 70 0F` in reverse.
+Each unique ID is three bytes long and stored in little-endian, so the bytes are in reverse order. For example:
+* `EDF` is `000EDF` normally,
+* `00 0E DF` when separated by bytes, and
+* `DF 0E 00` in little-endian.
 
 ## Editing NCCH header
 1. Open the NCCH header (might be `ncchheader.bin`), or CFA in your hex editor.
