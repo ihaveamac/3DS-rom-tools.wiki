@@ -27,9 +27,9 @@ To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-
   3D Model Editor
 
 ## Save Editing
-* [ACNL Editor](http://usuaris.tinet.cat/mark/acnl_editor/) by marc_max  
+* [**ACNL Editor**](http://usuaris.tinet.cat/mark/acnl_editor/) by marc_max  
   Browser-based Animal Crossing: New Leaf save editor
-* [NLSE](https://github.com/kwsch/NLSE) by Kaphotics  
+* [**NLSE**](https://github.com/kwsch/NLSE) by Kaphotics  
   Animal Crossing: New Leaf save editor
 * [**FEAST**](https://github.com/SciresM/FEAST) by SciresM  
   Fire Emblem Awakening save [de]compression
