@@ -1,6 +1,6 @@
 This mini guide explains how to change the title ID (specifically unique ID) in an extracted NCCH header and Extended Header (ExHeader).
 
-Examples in this guide use information for Super Smash Bros. for Nintendo 3DS (`00040000000EDF00`).
+Examples in this guide use information for USA Super Smash Bros. for Nintendo 3DS (`00040000000EDF00`).
 
 Note this might break Download Play, unless the CIA inside the Download Play child container is edited too. A guide for this will be worked on eventually.
 
