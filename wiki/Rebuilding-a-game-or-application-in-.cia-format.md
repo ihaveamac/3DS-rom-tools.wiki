@@ -64,7 +64,8 @@ If you're rebuilding based off a CCI (.3ds/.cci) and are not using the RSF metho
 
     See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
 
-2. If you want to edit the Title ID, use 
+2. If you want to edit the title ID, it needs to be edited in the NCCH header and ExHeader.
+    * [[Edit title ID with extracted NCCH header and ExHeader|Edit title ID with extracted NCCH header and ExHeader]]
 
 3. If the ExeFS needs to be rebuilt, use 3dstool to rebuild:
 
