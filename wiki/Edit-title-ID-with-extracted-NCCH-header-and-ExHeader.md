@@ -32,5 +32,5 @@ The title ID is stored in little-endian, so the bytes are in reverse order. For 
     * `0x601`
 3. If the unique ID is at one of these locations, edit it with your new unique ID.
 
-<img src="wiki/exheader-1.png" width="501">
-<img src="wiki/exheader-2.png" width="501">
+<img src="exheader-1.png" width="501">
+<img src="exheader-2.png" width="501">
