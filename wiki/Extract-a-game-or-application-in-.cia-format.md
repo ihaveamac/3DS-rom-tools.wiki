@@ -54,6 +54,11 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
   * `--romfsdir=dir` - Directory to save the RomFS contents to
   * `--listromfs` - List RomFS contents
 
+For the purposes of these guides, the contents are referred to by different filenames.
+* `contents.0000.xxxxxxxx` - `game.cxi`
+* `contents.0001.xxxxxxxx` - `manual.cfa`
+* `contents.0002.xxxxxxxx` - `dlpchild.cfa`
+
 **Note**: ctrtool can't extract the NCCH header. You can save the first 0x200 (512) bytes of it to a file, or use 3dstool on the contents.
 
 ```bash
