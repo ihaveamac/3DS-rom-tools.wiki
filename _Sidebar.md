@@ -1,9 +1,9 @@
 * [[Glossary|Glossary]]
 
-Dumping/Downloading
-* [[Dump games (braindump)|Dump games and applications with braindump]]
-* [[Dump game cards (Decrypt9)|Dump game cards with Decrypt9]]
-* [[Dump ticket.db|Dump ticket.db from a 3DS]]
+Dumping
+* [[Games (braindump)|Dump games and applications with braindump]]
+* [[Game cards (Decrypt9)|Dump game cards with Decrypt9]]
+* [[ticket.db|Dump ticket.db from a 3DS]]
 
 Decryption
 * [[Decrypt content on 3DS|Decrypt a game or application using a 3DS]]
@@ -11,16 +11,16 @@ Decryption
 * [[SeedDB list|SeedDB list]]
 
 Extraction
-* [[Extract CCI|Extract a game or application in .3ds or .cci format]]
-* [[Extract CIA|Extract a game or application in .cia format]]
-* [[Extract CXI/CFA|Extract a game or application in .cxi or .cfa format]]
-* [[Extract CXI (braindump)|Extract a game or application dumped from braindump in .cxi format]]
-* [[Extract ExeFS/RomFS|Extract ExeFS and RomFS]]
+* [[CCI (.3ds/.cci)|Extract a game or application in .3ds or .cci format]]
+* [[CIA|Extract a game or application in .cia format]]
+* [[CXI/CFA|Extract a game or application in .cxi or .cfa format]]
+* [[CXI (braindump)|Extract a game or application dumped from braindump in .cxi format]]
+* [[ExeFS/RomFS|Extract ExeFS and RomFS]]
 
 Rebuilding
-* [[Rebuild CIA|Rebuilding a game or application in .cia format]]
-* [[Rebuild CIA (RSF)|Rebuilding a game or application in .cia format using RSF files]]
-* [[Rebuild for HANS|Rebuilding a game or application for use with HANS]]
+* [[CIA|Rebuilding a game or application in .cia format]]
+* [[CIA (RSF)|Rebuilding a game or application in .cia format using RSF files]]
+* [[For HANS|Rebuilding a game or application for use with HANS]]
 
 Extras
 * [[Useful tools|List of useful tools]]
