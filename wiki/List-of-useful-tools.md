@@ -47,9 +47,9 @@ To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-
   Fire Embelm Fates convoy editor
 * [**Bravely Default Village Save Editor**](https://gbatemp.net/threads/release-bravely-default-village-save-editor.381061/) by Oswarlan  
   Bravely Default save editor
-* [**PKHeX**](https://projectpokemon.org/forums/showthread.php?36986-PKHeX-(Gen-6-SAV-PKX-Editor)) by Kaphotics  
-  Generation 6 (X/Y/Omega Ruby/Alpha Sapphire) save editor for PC  
 * [**PCHex++**](https://gbatemp.net/threads/wip-pchex-pchex-with-its-own-gui.405302/) by Slashcash & Stracker  
-  On-console Generation 6 save editor
+  On-console Generation VI (X/Y/Omega Ruby/Alpha Sapphire) save editor
+* [**PKHeX**](https://projectpokemon.org/forums/showthread.php?36986-PKHeX-(Gen-6-SAV-PKX-Editor)) by Kaphotics  
+  Generation III, IV, V, VI save editor for PC  
 * [**Rhydon**](https://github.com/SciresM/Rhydon) by SciresM  
   Generation 1 save editor

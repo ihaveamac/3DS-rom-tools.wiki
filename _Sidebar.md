@@ -17,6 +17,7 @@ Extraction
 
 Rebuilding
 * [[Rebuild .cia|Rebuilding a game or application in .cia format]]
+* [[Rebuild .cia (rsf)|Rebuilding a game or application in .cia format using RSF files]]
 * [[Rebuild for HANS|Rebuilding a game or application for use with HANS]]
 
 Extras
