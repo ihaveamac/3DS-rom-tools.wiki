@@ -5,13 +5,13 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 ## Requirements
 * [Python 2.7](https://www.python.org/downloads/release/python-2711/)
 * A 3DS system with one of the following:
-    * Firmware version <=9.2.0-X, and access to homebrew
-    * arm9loaderhax
+  * Firmware version <=9.2.0-X, and access to homebrew
+  * arm9loaderhax
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * One of the Python scripts for NCCHInfo generation:
-    * [`ncchinfo_gen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/ncchinfo_gen/ncchinfo_gen.py) - will generate XORpads for all partitions and sections
-    * [`ncchinfo_gen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/ncchinfo_gen/ncchinfo_gen_exh.py) - will generate XORpads for ExHeader/ExeFS only
+  * [`ncchinfo_gen.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/ncchinfo_gen/ncchinfo_gen.py) - will generate XORpads for all partitions and sections
+  * [`ncchinfo_gen_exh.py`](https://github.com/ihaveamac/3DS-rom-tools/blob/master/ncchinfo_gen/ncchinfo_gen_exh.py) - will generate XORpads for ExHeader/ExeFS only
 * Some patience with huge games, especially if generating XORpads for the RomFS
 * Basic knowledge of the Terminal/Command Line
 
@@ -44,13 +44,13 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 3. Get these keys and place them at the root or `/Decrypt9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
-    * MD5: 817fd1bffba60f79cf8cdf19caf28923
+    * MD5: `817fd1bffba60f79cf8cdf19caf28923`
   * `slot0x18KeyX.bin` - New3DS 9.3 NCCH
     * Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS or arm9loaderhax
-    * MD5: 32ae55444f3feca802a6ed251a619bc7
+    * MD5: `32ae55444f3feca802a6ed251a619bc7`
   * `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
     * Needed for decrypting Secure4 for some New3DS exclusive titles in all cases
-    * MD5: 79cd40405d0f5417ae73a064318cbf0d
+    * MD5: `79cd40405d0f5417ae73a064318cbf0d`
 
 ## Generating
 1. Place your roms in a folder.
