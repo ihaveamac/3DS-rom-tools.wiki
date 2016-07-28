@@ -4,7 +4,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
 
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
-**The RSF methods are currently not good methods for newer games (9.0+?), update data or system titles. If possible use the "[[extracted NCCH header|Rebuilding a game or application in .cia format]] one.".**
+**The RSF methods are currently not good methods for newer games (9.0+?), update data or system titles. If possible use the "[[extracted NCCH header|Rebuilding a game or application in .cia format]]" method.**
 
 ## Requirements
 * *Work in progress*
