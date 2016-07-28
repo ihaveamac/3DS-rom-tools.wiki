@@ -4,8 +4,6 @@ This guide is focused on rebuilding contents that were already extracted from a 
 
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
-**The RSF methods are currently not good methods for newer games (9.0+?), update data or system titles. If possible use the "extracted NCCH header".**
-
 ## Requirements
 * *Work in progress*
 * [ctrtool and makerom](https://github.com/profi200/Project_CTR/releases)  
