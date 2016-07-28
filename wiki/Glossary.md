@@ -5,7 +5,7 @@
 
 * **CXI** - CTR Executable Image
 * **CCI** - CTR Cart Image  
-  Used on retail game cards.
+  Used on retail game cards. Usually has the extension .3ds, or .cci for developer images.
 * **CFA** - CTR File Archive
 * **CIA** - CTR Importable Archive  
   Can be installed on a developer unit or retail console with access to "total control" hacks (e.g. Custom/Modified Firmware).
