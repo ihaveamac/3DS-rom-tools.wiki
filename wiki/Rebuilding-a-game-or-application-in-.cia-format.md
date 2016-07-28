@@ -1,6 +1,6 @@
 This guide explains how you can rebuild a CTR Importable Archive (CIA) from the extracted contents of another CIA.
 
-This guide is focused on rebuilding contents that were already extracted from a CIA. If you're rebuilding based off a CCI (.3ds/.cci), at the moment it would be easier to convert it to CIA using a tool like [3dsconv](https://github.com/ihaveamac/3dsconv).
+This guide is focused on rebuilding contents that were already extracted from a CIA. If you're rebuilding based off a CCI (.3ds/.cci), at the moment it would be easier to convert it to CIA using a tool like [3dsconv](https://github.com/ihaveamac/3dsconv) first.
 
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
