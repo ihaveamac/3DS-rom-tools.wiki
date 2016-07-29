@@ -1,9 +1,9 @@
-### Codenames
+## Codenames
 * **CTR** - Development codename for Nintendo 3DS
 * **SNAKE/KTR** - Development codename for New Nintendo 3DS
 
-### File types
-* **CXI** - CTR Executable Image
+## File types
+* **CXI** - CTR Executable Image  
   Contains:
   * NCCH header
   * Extended Header
@@ -25,11 +25,11 @@
   * Title metadata
   * Contents
   * Meta region (optional)
-* **RSF** - ROM Spec File
+* **RSF** - ROM Spec File  
   Used when rebuilding CCI, CIA & NCCH containers.
 
-### NCCH regions
-* **NCCH header**
+## NCCH regions
+* **NCCH header**  
   Contains information such as title ID, product code, encryption method, etc.
 * **ExHeader** - [Extended Header](https://3dbrew.org/wiki/NCCH/Extended_Header)  
   Contains information about accessible services, system modules, etc.
