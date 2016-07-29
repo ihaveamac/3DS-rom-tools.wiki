@@ -26,7 +26,7 @@
   * Contents
   * Meta region (optional)
 * **RSF** - ROM Spec File  
-  Used when rebuilding CCI, CIA & NCCH containers.
+  Used when [re]building CCI, CIA & NCCH containers.
 
 ## NCCH regions
 * **NCCH header**  
