@@ -39,5 +39,5 @@
   Contains information about the SDK version and other tools used.
 * **ExeFS** - Executable Filesystem  
   Contains the code, banner, and icon. On titles for versions below 5.0.0-11, the Logo is also included.
-* **RomFS** - Read-Only Filesystem
+* **RomFS** - Read-Only Filesystem  
   Contains an application's assets (textures, models, scripts, etc.)
