@@ -135,7 +135,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
   * `--exefs` - File to save the ExeFS to
   * `--exh` or `--extendedheader` - File to save the Extended Header to
   * `--exefs-xor` - XORpad for ExeFS
-  * `--exefs-top-xor` - XORpad for ExeFS (Extra NCCH encryption e.g. 7.x/9.3/9.6)
+  * `--exefs-top-xor` - XORpad for ExeFS (7.x/9.3/9.6)
   * `--romfs-xor` - XORpad for RomFS
   * `--exh-xor` or `--extendedheader-xor` - XORpad for Extended Header
   * `--header` - File to save the NCCH header to
@@ -145,7 +145,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
   Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
   * `.Main.exheader.xorpad` - Game Executable ExHeader
   * `.Main.exefs_norm.xorpad` - Game Executable ExeFS
-  * `.Main.exefs_7x.xorpad`- Game Executable ExeFS (Extra NCCH encryption e.g. 7.x/9.3/9.6)
+  * `.Main.exefs_7x.xorpad`- Game Executable ExeFS (7.x/9.3/9.6)
   * `.Main.romfs.xorpad` - Game Executable RomFS
   * `.Manual.romfs.xorpad` - Manual RomFS
   * `.DownloadPlay.romfs.xorpad` - Download Play Child container RomFS

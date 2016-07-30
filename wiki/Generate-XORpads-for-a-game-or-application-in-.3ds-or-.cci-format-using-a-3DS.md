@@ -31,7 +31,7 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 * Possible XORpads (all beginning with `000400000XXXXX00`), assuming `ncchinfo_gen` from this repository was used:
   * `.Main.exheader.xorpad` - Game Executable ExHeader
   * `.Main.exefs_norm.xorpad` - Game Executable ExeFS
-  * `.Main.exefs_7x.xorpad`- Game Executable Exefs (7.x NCCH)
+  * `.Main.exefs_7x.xorpad`- Game Executable Exefs (7.x/9.3/9.6)
   * `.Main.romfs.xorpad` - Game Executable RomFS
   * `.Manual.romfs.xorpad` - Manual RomFS
   * `.DownloadPlay.romfs.xorpad` - Download Play Child container RomFS
