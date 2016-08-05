@@ -40,8 +40,8 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 
 ## Setting up
 1. Get the latest release of Decrypt9WIP.
-2. Make two folders at the root of the SD card: `D9Game` and `Decrypt9`
-3. Get these keys and place them at the root or `/Decrypt9` (you can find them online):
+2. Make a folder at the root of the SD card named `files9`
+3. Get these keys and place them at the root or `/files9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
     * MD5: `817fd1bffba60f79cf8cdf19caf28923`
@@ -64,12 +64,12 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
   python2 ncchinfo_gen_exh.py *.3ds
   ```
 
-3. Place `ncchinfo.bin` in `/Decrypt9` on your 3DS SD card.
+3. Place `ncchinfo.bin` in `/files9` on your 3DS SD card.
 4. Enter Decrypt9 using one of the various entry points.
 5. Choose "XORpad Generator Options".
 6. Choose "NCCH Padgen".
 7. Wait for the process to finish.
-8. Your XORpads will now be in `/Decrypt9` and are usable on a computer.
+8. Your XORpads will now be in `/files9` and are usable on a computer.
 
 ## Common Errors
 `/Decrypt9/Decrypt9.log` can contain errors that might have happened generating.

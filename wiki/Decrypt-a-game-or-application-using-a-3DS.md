@@ -10,8 +10,8 @@ This guide explains how you can decrypt a game's contents so you can extract its
 
 ## Setting up
 1. Get the latest release of Decrypt9WIP.
-2. Make two folders at the root of the SD card: `D9Game` and `Decrypt9`
-3. Get these keys and place them at the root or `/Decrypt9` (you can find them online):
+2. Make two folders on the SD card named `/files9` and `/files9/D9Game`
+3. Get these keys and place them at the root or `/files9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
     * MD5: `817fd1bffba60f79cf8cdf19caf28923`
@@ -27,19 +27,25 @@ This guide explains how you can decrypt a game's contents so you can extract its
     * [List of games and title IDs that use seed crypto](https://github.com/ihaveamac/3DS-rom-tools/wiki/SeedDB-list)
 
 ## Decrypting
-1. Place your games and applications (.3ds, .cci, .app, .cxi, .cfa, .cia) in `/D9Game`.
+1. Place your games and applications (.3ds, .cci, .app, .cxi, .cfa, .cia) in `/files9/D9Game`.
 2. Enter Decrypt9 using one of the various entry points.
 3. Choose "Content Decryptor Options".
 4. Choose the option that fits what you need:
-  * NCCH/NCSD Decryptor (.3ds, .cci, .app, .cxi, .cfa) - decrypt NCCH containers and partitions
-  * CIA Decryptor (shallow) - decrypt CIA contents, don't decrypt NCCH containers
-  * CIA Decryptor (deep) - decrypt CIA contents and NCCH containers. This is usually what most users want; pick this if you're unsure.
-  * CIA Decryptor (CXI only) - decrypt CIA contents and first NCCH contianer for compatibility with Gateway 3DS
+  * NCCH/NCSD File Options...
+    * **NCCH/NCSD Decryptor**  
+      Decrypt NCCH containers and partitions (.3ds, .cci, .app, .cxi, .cfa)
+  * CIA File Options...
+    * **CIA Decryptor (shallow)**  
+      Decrypt CIA contents, don't decrypt NCCH containers
+    * **CIA Decryptor (deep)**  
+      Decrypt CIA contents and NCCH containers. This is usually what most users want; pick this if you're unsure.
+    * **CIA Decryptor (CXI only)**  
+      Decrypt CIA contents and first NCCH container for compatibility with Gateway 3DS
 5. Wait for the process to finish.
 6. Your games should now be decrypted and usable on a computer.
 
 ## Common Errors
-`/Decrypt9/Decrypt9.log` can contain errors that might have happened decrypting games.
+`/files9/Decrypt9.log` can contain errors that might have happened decrypting games.
 * "7.x crypto will fail on O3DS < 7.x or A9LH"  
   "Secure3 crypto will fail"  
   "Secure4 crypto will fail"

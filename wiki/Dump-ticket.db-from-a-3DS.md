@@ -9,11 +9,11 @@ This guide explains how you can dump `ticket.db` from a 3DS console.
 
 ## Dumping
 1. Get the latest release of Decrypt9WIP.
-2. Make a folder at the root called `Decrypt9`.
+2. Make a folder at the root of the SD card named `files9`
 3. Enter Decrypt9 using one of the various entry points.
 4. Choose "SysNAND Options" or "EmuNAND Options", depending on which NAND you want to dump from.
 5. Choose "File Dump..." then "Dump ticket.db".
 6. Choose the filename you want (e.g. `ticket_emu.db`, `emuticket.db`, `ticket.db`).
-7. Press A, and the file will be dumped to `/Decrypt9`.
+7. Press A, and the file will be dumped to `/files9`.
 
 Now you can use `ticket.db` with other programs such as [[FunkyCIA2 or CDN-FX|List of useful tools]].

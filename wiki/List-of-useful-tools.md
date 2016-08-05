@@ -15,9 +15,9 @@ To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-
   Export and import SaveData and ExtData
 
 ## Downloading
-* [**FunkyCIA2**](https://gbatemp.net/threads/release-funkycia2-build-cias-from-your-eshop-content-super-easy-and-fast-2-1-fix.376941/) by cearp  
+* [**FunkyCIA**](https://github.com/llakssz/FunkyCIA) by cearp  
   Download games and applications from Nintendo eShop servers with a dumped ticket.db
-* [**FunKeyCIA**](https://gbatemp.net/threads/release-funkeycia-make-good-cias-from-eshop-content-no-tickets-needed.423025/) by cearp  
+* [**FunKeyCIA**](https://github.com/llakssz/FunKeyCIA) by cearp  
   Download games and applications from Nintendo eShop servers with a title ID and encrypted titlekey
 
 ## Extraction & Creation

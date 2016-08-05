@@ -28,7 +28,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
   1 | Manual | [[CFA|Glossary]]
   2 | Download Play Child container | [[CFA|Glossary]]
 
-* *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/D9Game`, then go to "Game Decryptor Options" and "CIA Encryptor (NCCH)".
+* *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/files9`, then go to "Game Decryptor Options", "CIA File Options..." and "CIA Encryptor (NCCH)".
 
 ## Rebuilding
 **Warning**: This is currently not fully tested.
