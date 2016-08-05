@@ -23,7 +23,7 @@ Each unique ID is three bytes long and stored in little-endian, so the bytes are
 2. Find the unique ID in two locations:
   * `0x109`
   * `0x119`
-3. Edit the three locations with your new unique ID.
+3. Edit the two locations with your new unique ID.
 
 <img src="ncchheader.png" width="501">
 
