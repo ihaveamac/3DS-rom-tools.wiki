@@ -39,7 +39,7 @@ Only Nintendo 3DS (CTRCARD) games can be dumped, not Nintendo DS/DSi (NTRCARD).
     Dump game card decrypted without padding-data (trimmed)  
     This might be preferred for converting to CIA, extracting, or for use in an emulator like Citra.
   * **Dump Cart to CIA**  
-    Dump game card decrypted to CIA format
+    Dump game card decrypted to CIA format  
     This might be preferred if you want to modify the CIA and easily rebuild it.
   * **Dump Private Header**  
     Dump private header from game card, for use with flash carts in particular
