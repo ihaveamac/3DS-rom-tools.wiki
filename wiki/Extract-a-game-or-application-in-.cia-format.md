@@ -30,6 +30,7 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
   * `--tmd=tmd` - File to save the [TMD](https://3dbrew.org/wiki/Title_metadata) to
   * `--contents=file` - File to save the Contents to
   * `--meta=file` - File to save the [Meta](https://3dbrew.org/wiki/CIA#Meta) region to
+    * This feature is broken on the latest ctrtool release (0.15), it extracts "Contents" instead. If possible, build ctrtool from source, since the bug was fixed since then.
 
   This will create files with names like `contents.0000.xxxxxxxx`.
 
