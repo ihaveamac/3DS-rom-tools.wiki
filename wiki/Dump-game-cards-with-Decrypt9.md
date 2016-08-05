@@ -1,6 +1,6 @@
 This guide explains how you can dump game cards to a CTR Cart Image (.3ds/.cci) using a 3DS.
 
-Only Nintendo 3DS (CTRCARD) games can be dumped, not Nintendo DS/DSi (NTRCARD).
+Only Nintendo 3DS (CTRCARD) games can be dumped with Decrypt9, not Nintendo DS/DSi (NTRCARD). See "[Wooddumper 3DS](https://gbatemp.net/threads/436998/)" for these cards.
 
 ## Requirements
 * A 3DS system with one of the following:
@@ -47,4 +47,8 @@ Only Nintendo 3DS (CTRCARD) games can be dumped, not Nintendo DS/DSi (NTRCARD).
 6. Your game/private header should now be dumped in `/files9/D9Game`
 
 ## Common Errors
+* "Error reaching cart NCCH header"
+  * Make sure the game icon appears at the Home Menu. This may need region-free patches for Home Menu.
+  * Nintendo DS/DSi game cards can't be dumped with this method. See "[Wooddumper 3DS](https://gbatemp.net/threads/436998/)".
+  * If it's a Nintendo 3DS game, some cards can't be dumped for some unknown reason. Leave a post about it on Decrypt9's [GBAtemp thread](https://gbatemp.net/threads/388831/), or [check GitHub issues](https://github.com/d0k3/Decrypt9WIP/issues).
 *Work in progress*
