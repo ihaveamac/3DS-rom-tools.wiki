@@ -27,13 +27,13 @@ This guide explains how you can decrypt a game's contents so you can extract its
     * [List of games and title IDs that use seed crypto](https://github.com/ihaveamac/3DS-rom-tools/wiki/SeedDB-list)
 
 ## Decrypting
-1. Place your games and applications (.3ds, .cci, .app, .cxi, .cfa, .cia) in `/files9/D9Game`.
+1. Place your games and applications (.3ds, .cci, .app, .cxi, .cfa, .ncch, .cia) in `/files9/D9Game`.
 2. Enter Decrypt9 using one of the various entry points.
 3. Choose "Content Decryptor Options".
 4. Choose the option that fits what you need:
   * NCCH/NCSD File Options...
     * **NCCH/NCSD Decryptor**  
-      Decrypt NCCH containers and partitions (.3ds, .cci, .app, .cxi, .cfa)
+      Decrypt NCCH containers and partitions (.3ds, .cci, .app, .cxi, .cfa, .ncch)
   * CIA File Options...
     * **CIA Decryptor (shallow)**  
       Decrypt CIA contents, don't decrypt NCCH containers

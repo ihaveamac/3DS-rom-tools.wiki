@@ -1,6 +1,6 @@
 This guide explains how you can extract the contents out of a decrypted CTR Executable Image (CXI) or CTR File Archive (CFA), both NCCH containers.
 
-If this CXI/CFA was extracted from another file, you should follow the respective guide instead.
+If this NCCH container was extracted from another file, you should follow the respective guide instead.
 * [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]]
 * [[Extract .cia|Extract a game or application in .cia format]]
 
@@ -14,8 +14,8 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 * Basic knowledge of the Terminal/Command Line
 
 ## Method 1: ctrtool
-1. Put your CXI/CFA in its own folder.
-2. Extract the contents of the CXI/CFA. For example, to extract the ExeFS and RomFS:
+1. Put your NCCH in its own folder.
+2. Extract the contents of the NCCH. For example, to extract the ExeFS and RomFS:
 
   ```bash
   ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin game.cxi
@@ -45,8 +45,8 @@ If this CXI/CFA was extracted from another file, you should follow the respectiv
 You must also extract the ExeFS contents or you might get a segfault.
 
 ## Method 2: 3dstool
-1. Put your CXI/CFA in its own folder.
-2. Extract the contents the CXI/CFA. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
+1. Put your NCCH in its own folder.
+2. Extract the contents the NCCH. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
   ```bash
   3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
