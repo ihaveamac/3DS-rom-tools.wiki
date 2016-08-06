@@ -41,15 +41,15 @@ Generally [[decrypting the game directly|Decrypt a game or application using a 3
 ## Setting up
 1. Get the latest release of Decrypt9WIP.
 2. Make a folder at the root of the SD card named `files9`
-3. Get these keys and place them at the root or `/files9` (you can find them online):
+3. Get these slot keys (or an `aeskeydb.bin` with them) and place them at the root or `/files9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
     * MD5: `817fd1bffba60f79cf8cdf19caf28923`
   * `slot0x18KeyX.bin` - New3DS 9.3 NCCH
-    * Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS or arm9loaderhax
+    * Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS without arm9loaderhax
     * MD5: `32ae55444f3feca802a6ed251a619bc7`
   * `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
-    * Needed for decrypting Secure4 for some New3DS exclusive titles in all cases
+    * Needed for decrypting Secure4 for some New3DS exclusive titles in every environment
     * MD5: `79cd40405d0f5417ae73a064318cbf0d`
 
 ## Generating

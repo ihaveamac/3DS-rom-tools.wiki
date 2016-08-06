@@ -10,16 +10,16 @@ This guide explains how you can decrypt a game's contents so you can extract its
 
 ## Setting up
 1. Get the latest release of Decrypt9WIP.
-2. Make two folders on the SD card named `/files9` and `/files9/D9Game`
-3. Get these keys and place them at the root or `/files9` (you can find them online):
+2. Make two folders on the SD card named `files9` and `/files9/D9Game`
+3. Get these slot keys and place them at the root or `/files9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
     * MD5: `817fd1bffba60f79cf8cdf19caf28923`
   * `slot0x18KeyX.bin` - New3DS 9.3 NCCH
-    * Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS or arm9loaderhax
+    * Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS without arm9loaderhax
     * MD5: `32ae55444f3feca802a6ed251a619bc7`
   * `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
-    * Needed for decrypting Secure4 for some New3DS exclusive titles in all cases
+    * Needed for decrypting Secure4 for some New3DS exclusive titles in every environment
     * MD5: `79cd40405d0f5417ae73a064318cbf0d`
   * [`seeddb.bin`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) - 9.6 digital game/application encryption
     * Needed for digital/CIA games
