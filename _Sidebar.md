@@ -14,7 +14,7 @@ Decryption
 Extraction
 * [[CCI (.3ds/.cci)|Extract a game or application in .3ds or .cci format]]
 * [[CIA|Extract a game or application in .cia format]]
-* [[CXI/CFA|Extract a game or application in .cxi or .cfa format]]
+* [[CXI/CFA/NCCH|Extract a game or application in .cxi, .cfa or .ncch format]]
 * [[CXI (braindump)|Extract a game or application dumped from braindump in .cxi format]]
 * [[ExeFS/RomFS|Extract ExeFS and RomFS]]
 
