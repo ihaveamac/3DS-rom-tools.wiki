@@ -11,7 +11,7 @@ This guide explains how you can decrypt a game's contents so you can extract its
 ## Setting up
 1. Get the latest release of Decrypt9WIP.
 2. Make two folders on the SD card named `files9` and `/files9/D9Game`
-3. Get these slot keys and place them at the root or `/files9` (you can find them online):
+3. Get these slot keys (or an `aeskeydb.bin` with them) and place them at the root or `/files9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
     * MD5: `817fd1bffba60f79cf8cdf19caf28923`
