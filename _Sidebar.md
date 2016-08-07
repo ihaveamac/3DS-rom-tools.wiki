@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [Glossary](Glossary)
+* [[Glossary|Glossary]]
 
 Dumping
 * [[Games (braindump)|Dump games and applications with braindump]]
