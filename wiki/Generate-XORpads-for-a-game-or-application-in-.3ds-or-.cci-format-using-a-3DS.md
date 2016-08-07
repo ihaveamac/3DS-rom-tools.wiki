@@ -1,6 +1,6 @@
 This guide explains how you can generate XORpads for a CTR Cart Image (.3ds/.cci) so you can extract its files on a computer.
 
-Generally [[decrypting the game directly|Decrypt-a-game-or-application-using-a-3DS]] is preferred now. If you still need to generate XORpads, or only want access to the ExHeader/ExeFS, XORpads can still be used.
+Generally [decrypting the game directly](https://github.com/ihaveamac/3DS-rom-tools/wiki/Decrypt-a-game-or-application-using-a-3DS) is preferred now. If you still need to generate XORpads, or only want access to the ExHeader/ExeFS, XORpads can still be used.
 
 ## Requirements
 * [Python 2.7](https://www.python.org/downloads/release/python-2711/)
@@ -20,11 +20,11 @@ Generally [[decrypting the game directly|Decrypt-a-game-or-application-using-a-3
 
   Partition | Use | Type
   --- | --- | ---
-  0 | Game Executable | [[CXI|Glossary]]
-  1 | Manual | [[CFA|Glossary]]
-  2 | Download Play Child container | [[CFA|Glossary]]
-  6 | New3DS Update Data | [[CFA|Glossary]]
-  7 | Old3DS Update Data | [[CFA|Glossary]]
+  0 | Game Executable | [CXI](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  1 | Manual | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  2 | Download Play Child container | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  6 | New3DS Update Data | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  7 | Old3DS Update Data | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
 
   3, 4, and 5 do exist and can be extracted, but don't usually contain anything.
 

@@ -4,7 +4,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
 
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
-**The RSF methods are currently not good methods for newer games (9.0+?), update data or system titles. If possible use the "[[extracted NCCH header|Rebuilding-a-game-or-application-in-.cia-format]]" method.**
+**The RSF methods are currently not good methods for newer games (9.0+?), update data or system titles. If possible use the "[extracted NCCH header](https://github.com/ihaveamac/3DS-rom-tools/wiki/Rebuilding-a-game-or-application-in-.cia-format)" method.**
 
 ## Requirements
 * *Work in progress*
@@ -30,22 +30,22 @@ This guide is focused on rebuilding contents that were already extracted from a 
 
   Partition | Use | Type
   --- | --- | ---
-  0 | Game Executable | [[CXI|Glossary]]
-  1 | Manual | [[CFA|Glossary]]
-  2 | Download Play Child container | [[CFA|Glossary]]
-  6 | New3DS Update Data | [[CFA|Glossary]]
-  7 | Old3DS Update Data | [[CFA|Glossary]]
+  0 | Game Executable | [CXI](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  1 | Manual | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  2 | Download Play Child container | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  6 | New3DS Update Data | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  7 | Old3DS Update Data | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
 
   3, 4, and 5 do exist, but don't usually contain anything.
 
 * Content Indexes for a CIA (i.e. `XXXX` in `contents.XXXX.00000000`)  
-  Downloadable Content (including Themes) do not follow this format. Some system titles also only use a [[CFA|Glossary]] as the first index.
+  Downloadable Content (including Themes) do not follow this format. Some system titles also only use a [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) as the first index.
 
   Index | Use | Type
   --- | --- | ---
-  0 | Game Executable | [[CXI|Glossary]]
-  1 | Manual | [[CFA|Glossary]]
-  2 | Download Play Child container | [[CFA|Glossary]]
+  0 | Game Executable | [CXI](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  1 | Manual | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  2 | Download Play Child container | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
 
 * *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/files9`, then go to "Game Decryptor Options", "CIA File Options..." and "CIA Encryptor (NCCH)".
 
@@ -66,7 +66,7 @@ Explanation of possible arguments for this situation:
 
 You should make sure the RSF doesn't display garbage data. If it does, your CIA might not be fully decrypted.
 If you get "`CIA is probably encrypted (NCCH magic not found)`", your CIA might be encrypted.
-* [[Decrypt a game/app on a 3DS|Decrypt-a-game-or-application-using-a-3DS]]
+* [Decrypt a game/app on a 3DS](https://github.com/ihaveamac/3DS-rom-tools/wiki/Decrypt-a-game-or-application-using-a-3DS)
 
 If you are sure it's fully decrypted, the NCCH magic offset might be at an unknown location. Please create a [new issue](https://github.com/ihaveamac/3DS-rom-tools/issues) if this is the case.
 
@@ -78,7 +78,7 @@ If you are sure it's fully decrypted, the NCCH magic offset might be at an unkno
 * the ExHeader, ExeFS and RomFS have been extracted from the first content (Game Executable),
 * the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
 
-See [[Extract .cia|Extract-a-game-or-application-in-.cia-format]] for details on extracting.
+See [Extract .cia](https://github.com/ihaveamac/3DS-rom-tools/wiki/Extract-a-game-or-application-in-.cia-format) for details on extracting.
 
 4. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
 
@@ -95,7 +95,7 @@ makerom -f cxi -o game.cxi -rsf game.rsf -code exefs/code.bin -icon exefs/icon.b
 Explanation of possible arguments for this situation:
 * `-f` - Format to save as
 * `-o` - File to save to
-* `-rsf` - [[RSF|Glossary]] to use
+* `-rsf` - [RSF](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to use
 * `-code` - Code to use
 * `-icon` - Icon/SMDH to use
   * An SMDH generated with smdhtool will probably not work out of the box. You should use [bannertool](https://github.com/Steveice10/bannertool)'s "makesmdh".
@@ -103,8 +103,8 @@ Explanation of possible arguments for this situation:
 * `-exheader` - Extended Header to use
 * `-romfs` - RomFS to use
 * `-exefslogo` Include Logo in ExeFS, required if the CIA will be used on <5.0.0-11
-* `-logo` - [[Logo|Glossary]] file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
-* `-plainrgn` - [[Plain region|Glossary]] file to use, generally not needed
+* `-logo` - [Logo](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
+* `-plainrgn` - [Plain region](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) file to use, generally not needed
 
 6. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
 
@@ -133,7 +133,7 @@ Explanation of possible arguments for this situation:
 ## Rebuilding based on a CCI (.3ds/.cci), using RSF
 **Warning**: This is currently not fully tested.
 
-1. Extract the ExHeader from the CCI. See [[Extract .3ds/.cci|Extract-a-game-or-application-in-.3ds-or-.cci-format]] for details.
+1. Extract the ExHeader from the CCI. See [Extract .3ds/.cci](https://github.com/ihaveamac/3DS-rom-tools/wiki/Extract-a-game-or-application-in-.3ds-or-.cci-format) for details.
 
 2. Use `rsfgen.py` on the CCI and a copy of the dummy RSF:
 
@@ -150,8 +150,8 @@ Explanation of possible arguments for this situation:
 
 You should make sure the RSF doesn't display garbage data. If it does, your ExHeader might not be decrypted.
 If the CCI is encrypted, you need to decrypt it, or generate XORpads and use the ExHeader XORpad to decrypt & extract it.
-* [[Decrypt a game/app on a 3DS|Decrypt-a-game-or-application-using-a-3DS]]
-* [[Generate XORpads for .3ds/.cci|Generate-XORpads-for-a-game-or-application-in-.3ds-or-.cci-format-using-a-3DS]]
+* [Decrypt a game/app on a 3DS](https://github.com/ihaveamac/3DS-rom-tools/wiki/Decrypt-a-game-or-application-using-a-3DS)
+* [Generate XORpads for .3ds/.cci](https://github.com/ihaveamac/3DS-rom-tools/wiki/Generate-XORpads-for-a-game-or-application-in-.3ds-or-.cci-format-using-a-3DS)
 
 3. Modify the RSF file as needed (for instance, changing the UniqueId, Category, etc.).
 
@@ -161,7 +161,7 @@ If the CCI is encrypted, you need to decrypt it, or generate XORpads and use the
 * the ExHeader, ExeFS, and RomFS have been extracted from the first content (Game Executable),
 * the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
 
-See [[Extract .3ds/.cci|Extract-a-game-or-application-in-.3ds-or-.cci-format]] for details on extracting.
+See [Extract .3ds/.cci](https://github.com/ihaveamac/3DS-rom-tools/wiki/Extract-a-game-or-application-in-.3ds-or-.cci-format) for details on extracting.
 
 5. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
 
@@ -178,16 +178,16 @@ makerom -f cxi -o game.cxi -rsf game.rsf -code exefs/code.bin -icon exefs/icon.b
 Explanation of possible arguments for this situation:
 * `-f` - Format to save as
 * `-o` - File to save to
-* `-rsf` - [[RSF|Glossary]] to use
+* `-rsf` - [RSF](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to use
 * `-code` - Code to use
 * `-icon` - Icon/SMDH to use
   * An SMDH generated with smdhtool will probably not work out of the box. You should use [bannertool](https://github.com/Steveice10/bannertool)'s "makesmdh".
 * `-banner` - Banner to use
 * `-exheader` - Extended Header to use
 * `-romfs` - RomFS to use
-* `-exefslogo` Include [[Logo|Glossary]] in ExeFS, required if the CIA will be used on pre-5.0.0-11
-* `-logo` - [[Logo|Glossary]] file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
-* `-plainrgn` - [[Plain region|Glossary]] file to use, generally not needed
+* `-exefslogo` Include [Logo](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) in ExeFS, required if the CIA will be used on pre-5.0.0-11
+* `-logo` - [Logo](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) file to use (overrides "BasicInfo/Logo" in RSF), generally not needed
+* `-plainrgn` - [Plain region](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) file to use, generally not needed
 
 7. Use makerom to rebuild the CIA with the contents. Include any others you might want, with the appropriate index.
 

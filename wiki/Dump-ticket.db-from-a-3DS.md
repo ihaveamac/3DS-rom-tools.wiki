@@ -16,4 +16,4 @@ This guide explains how you can dump `ticket.db` from a 3DS console.
 6. Choose the filename you want (e.g. `ticket_emu.db`, `emuticket.db`, `ticket.db`).
 7. Press A, and the file will be dumped to `/files9`.
 
-Now you can use `ticket.db` with other programs such as [[FunkyCIA2|List-of-useful-tools]].
+Now you can use `ticket.db` with other programs such as [FunkyCIA2](https://github.com/ihaveamac/3DS-rom-tools/wiki/List-of-useful-tools).

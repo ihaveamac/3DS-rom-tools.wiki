@@ -20,13 +20,13 @@ This guide is focused on rebuilding contents that were already extracted from a 
 
 ## Useful notes
 * Content Indexes for a CIA (i.e. `XXXX` in `contents.XXXX.00000000`)  
-  Downloadable Content (including Themes) do not follow this format. Some system titles also only use a [[CFA|Glossary]] as the first index.
+  Downloadable Content (including Themes) do not follow this format. Some system titles also only use a [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) as the first index.
 
   Index | Use | Type
   --- | --- | ---
-  0 | Game Executable | [[CXI|Glossary]]
-  1 | Manual | [[CFA|Glossary]]
-  2 | Download Play Child container | [[CFA|Glossary]]
+  0 | Game Executable | [CXI](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  1 | Manual | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  2 | Download Play Child container | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
 
 * *Small note*: If you are rebuilding a title to be installed to NAND, you must encrypt NCCH first with Decrypt9. Place your CIA in `/files9`, then go to "Game Decryptor Options", "CIA File Options..." and "CIA Encryptor (NCCH)".
 
@@ -40,10 +40,10 @@ This guide is focused on rebuilding contents that were already extracted from a 
     * Note that the Logo region is inside the ExeFS for pre-5.0.0-11 applications.
   * the ExeFS header extracted (if the ExeFS contents were extracted at all),
 
-  See [[Extract .cia|Extract-a-game-or-application-in-.cia-format]] for details on extracting.
+  See [Extract .cia](https://github.com/ihaveamac/3DS-rom-tools/wiki/Extract-a-game-or-application-in-.cia-format) for details on extracting.
 
 2. If you want to edit the title ID, it needs to be edited in the NCCH header and ExHeader. For other contents (CFAs) besides Game Executable, the CFA can be edited directly instead.
-  * [[Edit title ID with extracted NCCH header and ExHeader|Edit-title-ID-with-extracted-NCCH-header-and-ExHeader]]
+  * [Edit title ID with extracted NCCH header and ExHeader](https://github.com/ihaveamac/3DS-rom-tools/wiki/Edit-title-ID-with-extracted-NCCH-header-and-ExHeader)
 
 3. If the ExeFS needs to be rebuilt, use 3dstool to rebuild:
 
@@ -70,8 +70,8 @@ This guide is focused on rebuilding contents that were already extracted from a 
   * `-f` or `--file` - required, Target file
   * `--header` - NCCH header to use
   * `--exh` or `--extendedheader` - Extended Header to use
-  * `--logo` or `--logoregion` - [[Logo|Glossary]] to use (only for 5.0.0-11+ applications)
-  * `--plain` or `--plainregion` - [[Plain region|Glossary]] to use
+  * `--logo` or `--logoregion` - [Logo](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to use (only for 5.0.0-11+ applications)
+  * `--plain` or `--plainregion` - [Plain region](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to use
   * `--romfs` - RomFS to use
   * `--exefs` - ExeFS to use
 
