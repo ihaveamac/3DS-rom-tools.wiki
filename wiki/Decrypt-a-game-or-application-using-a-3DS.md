@@ -24,7 +24,7 @@ This guide explains how you can decrypt a game's contents so you can extract its
   * [`seeddb.bin`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) - 9.6 digital game/application encryption
     * Needed for digital/CIA games
     * Contains game-specific seeds
-    * [List of games and title IDs that use seed crypto](https://github.com/ihaveamac/3DS-rom-tools/wiki/SeedDB-list)
+    * [[List of games and title IDs that use seed crypto|SeedDB-list]]
 
 ## Decrypting
 1. Place your games and applications (.3ds, .cci, .app, .cxi, .cfa, .ncch, .cia) in `/files9/D9Game`.

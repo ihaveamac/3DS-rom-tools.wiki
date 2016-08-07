@@ -20,4 +20,4 @@ If you have a 3DS system with <=9.2.0-X or arm9loaderhax, you are able to get mo
 * If braindump starts, wait for the ExeFS/RomFS to finish dumping.
 * A .cxi file will be created at the root of the SD card.
 
-You can now use the file in [Citra, a Nintendo 3DS emulator](https://citra-emu.org), or [extract it further](https://github.com/ihaveamac/3DS-rom-tools/wiki/Extract-a-game-or-application-dumped-from-braindump-in-.cxi-format).
+You can now use the file in [Citra, a Nintendo 3DS emulator](https://citra-emu.org), or [[extract it further|Extract-a-game-or-application-dumped-from-braindump-in-.cxi-format]].

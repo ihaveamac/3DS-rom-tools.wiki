@@ -4,9 +4,9 @@ Welcome to the Nintendo 3DS ROM tools wiki!
 
 With this wiki, you will be able to decrypt, extract, and rebuild Nintendo 3DS games and applications.
 
-There is also a [list of useful tools](https://github.com/ihaveamac/3DS-rom-tools/wiki/List-of-useful-tools) for editing files inside games.
+There is also a [[list of useful tools|List-of-useful-tools]] for editing files inside games.
 
-Be sure to check the [glossary](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) as well.
+Be sure to check the [[glossary|Glossary]] as well.
 
 You can create a new issue if you would like to add a correction or anything.
 

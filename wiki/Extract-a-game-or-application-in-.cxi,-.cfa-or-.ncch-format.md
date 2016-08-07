@@ -1,8 +1,8 @@
 This guide explains how you can extract the contents out of a decrypted CTR Executable Image (CXI) or CTR File Archive (CFA), both NCCH containers.
 
 If this NCCH container was extracted from another file, you should follow the respective guide instead.
-* [Extract .3ds/.cci](https://github.com/ihaveamac/3DS-rom-tools/wiki/Extract-a-game-or-application-in-.3ds-or-.cci-format)
-* [Extract .cia](https://github.com/ihaveamac/3DS-rom-tools/wiki/Extract-a-game-or-application-in-.cia-format)
+* [[Extract .3ds/.cci|Extract-a-game-or-application-in-.3ds-or-.cci-format]]
+* [[Extract .cia|Extract-a-game-or-application-in-.cia-format]]
 
 **This page is still a work in progress.**
 
@@ -23,8 +23,8 @@ If this NCCH container was extracted from another file, you should follow the re
 
   Explanation of possible arguments for this situation:
   * `--exheader=file` - File to save the Extended Header to (does not exist for CFAs)
-  * `--logo=file` - File to save the [Logo](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to (does not exist for CFAs)
-  * `--plainrgn=file` - File to save the [Plain region](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to (does not exist for CFAs)
+  * `--logo=file` - File to save the [[Logo|Glossary]] to (does not exist for CFAs)
+  * `--plainrgn=file` - File to save the [[Plain region|Glossary]] to (does not exist for CFAs)
   * `--exefs=file` - File to save the ExeFS to
   * `--exefsdir=dir` - Directory to save the ExeFS contents to
   * `--romfs=file` - File to save the RomFS to
@@ -61,8 +61,8 @@ You must also extract the ExeFS contents or you might get a segfault.
   * `--exefs` - File to save the ExeFS to
   * `--exh` or `--extendedheader` - File to save the Extended Header to (does not exist for CFAs)
   * `--header` - File to save the NCCH header to
-  * `--logo` or `--logoregion` - File to save the [Logo](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to (does not exist for CFAs)
-  * `--plain` or `--plainregion` - File to save the [Plain region](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to (does not exist for CFAs)
+  * `--logo` or `--logoregion` - File to save the [[Logo|Glossary]] to (does not exist for CFAs)
+  * `--plain` or `--plainregion` - File to save the [[Plain region|Glossary]] to (does not exist for CFAs)
 
 3. Extract the contents of the ExeFS and RomFS.
 

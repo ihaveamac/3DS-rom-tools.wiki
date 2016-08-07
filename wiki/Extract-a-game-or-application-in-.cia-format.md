@@ -8,13 +8,13 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
 
 ## Useful notes
 * Content Indexes for a CIA (i.e. `XXXX` in `contents.XXXX.00000000`)  
-  Downloadable Content (including Themes) do not follow this format.  Some system titles also only use a [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) as the first index.
+  Downloadable Content (including Themes) do not follow this format.  Some system titles also only use a [[CFA|Glossary]] as the first index.
 
   Index | Use | Type
   --- | --- | ---
-  0 | Game Executable | [CXI](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
-  1 | Manual | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
-  2 | Download Play Child container | [CFA](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary)
+  0 | Game Executable | [[CXI|Glossary]]
+  1 | Manual | [[CFA|Glossary]]
+  2 | Download Play Child container | [[CFA|Glossary]]
 
 ## Extracting
 1. Put your CIA in its own folder.
@@ -47,8 +47,8 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
 
   Explanation of possible arguments for this situation:
   * `--exheader=file` - File to save the Extended Header to
-  * `--logo=file` - File to save the [Logo](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to
-  * `--plainrgn=file` - File to save the [Plain region](https://github.com/ihaveamac/3DS-rom-tools/wiki/Glossary) to
+  * `--logo=file` - File to save the [[Logo|Glossary]] to
+  * `--plainrgn=file` - File to save the [[Plain region|Glossary]] to
   * `--exefs=file` - File to save the ExeFS to
   * `--exefsdir=dir` - Directory to save the ExeFS contents to
   * `--romfs=file` - File to save the RomFS to
