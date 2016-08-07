@@ -1,8 +1,8 @@
 This guide explains how you can extract the contents out of a decrypted CTR Executable Image (CXI) or CTR File Archive (CFA), both NCCH containers.
 
 If this NCCH container was extracted from another file, you should follow the respective guide instead.
-* [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]]
-* [[Extract .cia|Extract a game or application in .cia format]]
+* [[Extract .3ds/.cci|Extract-a-game-or-application-in-.3ds-or-.cci-format]]
+* [[Extract .cia|Extract-a-game-or-application-in-.cia-format]]
 
 **This page is still a work in progress.**
 

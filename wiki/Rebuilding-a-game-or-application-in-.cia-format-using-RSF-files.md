@@ -4,7 +4,7 @@ This guide is focused on rebuilding contents that were already extracted from a 
 
 **This page is still a work in progress, and not everything on it has been fully tested.**
 
-**The RSF methods are currently not good methods for newer games (9.0+?), update data or system titles. If possible use the "[[extracted NCCH header|Rebuilding a game or application in .cia format]]" method.**
+**The RSF methods are currently not good methods for newer games (9.0+?), update data or system titles. If possible use the "[[extracted NCCH header|Rebuilding-a-game-or-application-in-.cia-format]]" method.**
 
 ## Requirements
 * *Work in progress*
@@ -66,7 +66,7 @@ Explanation of possible arguments for this situation:
 
 You should make sure the RSF doesn't display garbage data. If it does, your CIA might not be fully decrypted.
 If you get "`CIA is probably encrypted (NCCH magic not found)`", your CIA might be encrypted.
-* [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
+* [[Decrypt a game/app on a 3DS|Decrypt-a-game-or-application-using-a-3DS]]
 
 If you are sure it's fully decrypted, the NCCH magic offset might be at an unknown location. Please create a [new issue](https://github.com/ihaveamac/3DS-rom-tools/issues) if this is the case.
 
@@ -78,7 +78,7 @@ If you are sure it's fully decrypted, the NCCH magic offset might be at an unkno
 * the ExHeader, ExeFS and RomFS have been extracted from the first content (Game Executable),
 * the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
 
-See [[Extract .cia|Extract a game or application in .cia format]] for details on extracting.
+See [[Extract .cia|Extract-a-game-or-application-in-.cia-format]] for details on extracting.
 
 4. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
 
@@ -133,7 +133,7 @@ Explanation of possible arguments for this situation:
 ## Rebuilding based on a CCI (.3ds/.cci), using RSF
 **Warning**: This is currently not fully tested.
 
-1. Extract the ExHeader from the CCI. See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details.
+1. Extract the ExHeader from the CCI. See [[Extract .3ds/.cci|Extract-a-game-or-application-in-.3ds-or-.cci-format]] for details.
 
 2. Use `rsfgen.py` on the CCI and a copy of the dummy RSF:
 
@@ -150,8 +150,8 @@ Explanation of possible arguments for this situation:
 
 You should make sure the RSF doesn't display garbage data. If it does, your ExHeader might not be decrypted.
 If the CCI is encrypted, you need to decrypt it, or generate XORpads and use the ExHeader XORpad to decrypt & extract it.
-* [[Decrypt a game/app on a 3DS|Decrypt a game or application using a 3DS]]
-* [[Generate XORpads for .3ds/.cci|Generate XORpads for a game or application in .3ds or .cci format using a 3DS]]
+* [[Decrypt a game/app on a 3DS|Decrypt-a-game-or-application-using-a-3DS]]
+* [[Generate XORpads for .3ds/.cci|Generate-XORpads-for-a-game-or-application-in-.3ds-or-.cci-format-using-a-3DS]]
 
 3. Modify the RSF file as needed (for instance, changing the UniqueId, Category, etc.).
 
@@ -161,7 +161,7 @@ If the CCI is encrypted, you need to decrypt it, or generate XORpads and use the
 * the ExHeader, ExeFS, and RomFS have been extracted from the first content (Game Executable),
 * the decompressed code/icon/banner have been extracted from the ExeFS of the first content.
 
-See [[Extract .3ds/.cci|Extract a game or application in .3ds or .cci format]] for details on extracting.
+See [[Extract .3ds/.cci|Extract-a-game-or-application-in-.3ds-or-.cci-format]] for details on extracting.
 
 5. If the RomFS needs to be rebuilt, use 3dstool to rebuild:
 

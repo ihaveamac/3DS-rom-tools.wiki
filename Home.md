@@ -4,7 +4,7 @@ Welcome to the Nintendo 3DS ROM tools wiki!
 
 With this wiki, you will be able to decrypt, extract, and rebuild Nintendo 3DS games and applications.
 
-There is also a [[list of useful tools|List of useful tools]] for editing files inside games.
+There is also a [[list of useful tools|List-of-useful-tools]] for editing files inside games.
 
 Be sure to check the [[glossary|Glossary]] as well.
 

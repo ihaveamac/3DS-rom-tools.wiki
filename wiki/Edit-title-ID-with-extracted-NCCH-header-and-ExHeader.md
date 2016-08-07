@@ -6,7 +6,7 @@ Note this might break Download Play, unless the CIA inside the Download Play chi
 
 ## Requirements
 * An extracted NCCH header and ExHeader  
-  See [[Extract .cia|Extract a game or application in .cia format]] on details for extracting. Use 3dstool to extract the NCCH header, or manually save the first 0x200 bytes of the contents.
+  See [[Extract .cia|Extract-a-game-or-application-in-.cia-format]] on details for extracting. Use 3dstool to extract the NCCH header, or manually save the first 0x200 bytes of the contents.
 * A hex editor  
   Any should be fine. Suggested ones:
   * Windows: [HxD](https://mh-nexus.de/en/hxd/)

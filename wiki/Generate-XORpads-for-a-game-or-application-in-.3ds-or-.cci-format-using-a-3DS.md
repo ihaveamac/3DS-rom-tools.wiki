@@ -1,6 +1,6 @@
 This guide explains how you can generate XORpads for a CTR Cart Image (.3ds/.cci) so you can extract its files on a computer.
 
-Generally [[decrypting the game directly|Decrypt a game or application using a 3DS]] is preferred now. If you still need to generate XORpads, or only want access to the ExHeader/ExeFS, XORpads can still be used.
+Generally [[decrypting the game directly|Decrypt-a-game-or-application-using-a-3DS]] is preferred now. If you still need to generate XORpads, or only want access to the ExHeader/ExeFS, XORpads can still be used.
 
 ## Requirements
 * [Python 2.7](https://www.python.org/downloads/release/python-2711/)
