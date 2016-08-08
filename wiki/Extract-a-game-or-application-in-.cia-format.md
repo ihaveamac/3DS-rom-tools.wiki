@@ -46,7 +46,7 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
   ```
 
   If you get "Unknown file", your CIA might not be decrypted.
-  * [[Extract CIA|Extract-a-game-or-application-in-.cia-format]]
+  * [[Decrypt content on 3DS|Decrypt-a-game-or-application-using-a-3DS]]
 
   Explanation of possible arguments for this situation:
   * `--exheader=file` - File to save the Extended Header to
