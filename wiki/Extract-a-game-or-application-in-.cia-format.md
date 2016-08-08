@@ -45,6 +45,9 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
   ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin contents.0000.xxxxxxxx
   ```
 
+  If you get "Unknown file", your CIA might not be decrypted.
+  * [[Extract CIA|Extract-a-game-or-application-in-.cia-format]]
+
   Explanation of possible arguments for this situation:
   * `--exheader=file` - File to save the Extended Header to
   * `--logo=file` - File to save the [[Logo|Glossary]] to
