@@ -47,7 +47,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
 2. Extract the CXI/CFAs of the CCI. For example, to extract the Game Executable and Manual:
 
   ```bash
-  3dstool -xvt012f cci game.cxi manual.cfa dlpchild.cfa game.3ds
+  3dstool -xvtf cci game.3ds -0 game.cxi -1 manual.cfa -2 dlpchild.cfa
   ```
 
   Explanation of possible arguments for this situation:
