@@ -1,6 +1,6 @@
 ## Codenames
 * **CTR** - Development codename for Nintendo 3DS
-* **SNAKE/KTR** - Development codename for New Nintendo 3DS
+* **SNAKE** - Development codename for New Nintendo 3DS
 
 ## File types
 * **CXI** - CTR Executable Image  
@@ -34,7 +34,7 @@
 * **ExHeader** - [Extended Header](https://3dbrew.org/wiki/NCCH/Extended_Header)  
   Contains information about accessible services, system modules, etc.
 * **Logo** - Logo region  
-  Contains the "Nintendo 3DS" logo animation when launching an application.
+  Contains the "Nintendo 3DS" logo animation when launching an application. On titles for versions below 5.0.0-11, this is inside the ExeFS.
 * **Plain region** - Plain region  
   Contains information about the SDK version and other tools used.
 * **ExeFS** - Executable Filesystem  
