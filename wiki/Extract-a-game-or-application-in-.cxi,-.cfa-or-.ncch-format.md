@@ -18,7 +18,7 @@ If this NCCH container was extracted from another file, you should follow the re
 2. Extract the contents of the NCCH. For example, to extract the ExeFS and RomFS:
 
   ```bash
-  ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin game.cxi
+  ctrtool --exheader=exheader.bin --exefsdir=exefs --romfsdir=romfs --logo=logo.bcma.lz --plainrgn=plain.bin game.cxi
   ```
 
   Explanation of possible arguments for this situation:
@@ -49,7 +49,7 @@ You must also extract the ExeFS contents or you might get a segfault.
 2. Extract the contents the NCCH. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
   ```bash
-  3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
+  3dstool -xvtf cxi game.cxi --header ncchheader.bin --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --logo logo.bcma.lz --plain plain.bin
   ```
 
   Explanation of possible arguments for this situation:

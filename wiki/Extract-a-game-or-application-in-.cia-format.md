@@ -28,7 +28,7 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
   * `--certs=file` - File to save the [Certificate chain](https://3dbrew.org/wiki/CIA#Certificate_Chain) to
   * `--tik=file` - File to save the [Ticket](https://3dbrew.org/wiki/Ticket) to
   * `--tmd=tmd` - File to save the [TMD](https://3dbrew.org/wiki/Title_metadata) to
-  * `--contents=file` - File to save the Contents to
+  * `--contents=file` - File to save the Contents to - in most cases this is all you need
   * `--meta=file` - File to save the [Meta](https://3dbrew.org/wiki/CIA#Meta) region to
     * This feature is broken on the latest ctrtool release (0.15), it extracts "Contents" instead. If possible, build ctrtool from source, since the bug was fixed since then.
 
@@ -42,7 +42,7 @@ This guide explains how you can extract the contents out of a decrypted CTR Impo
 3. Extract the contents of the CXI. For example, to extract the ExeFS and RomFS from the Game Executable:
 
   ```bash
-  ctrtool --exefsdir=exefs --romfsdir=romfs --exheader=exheader.bin contents.0000.xxxxxxxx
+  ctrtool --exheader=exheader.bin --exefsdir=exefs --romfsdir=romfs --logo=logo.bcma.lz --plainrgn=plain.bin contents.0000.xxxxxxxx
   ```
 
   If you get "Unknown file", your CIA might not be decrypted.

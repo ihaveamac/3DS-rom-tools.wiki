@@ -47,7 +47,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
 2. Extract the CXI/CFAs of the CCI. For example, to extract the Game Executable and Manual:
 
   ```bash
-  3dstool -xvtf cci game.3ds -0 game.cxi -1 manual.cfa -2 dlpchild.cfa
+  3dstool -xvtf cci game.3ds --header ncsdheader.bin -0 game.cxi -1 manual.cfa -2 dlpchild.cfa
   ```
 
   Explanation of possible arguments for this situation:
@@ -65,7 +65,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
 3. Extract the contents the CXI. For example, to extract the ExHeader, ExeFS and RomFS from the Game Executable:
 
   ```bash
-  3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin
+  3dstool -xvtf cxi game.cxi --header ncchheader.bin --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --logo logo.bcma.lz --plain plain.bin
   ```
 
   Explanation of possible arguments for this situation:
@@ -117,7 +117,7 @@ This guide explains how you can extract the contents out of a CTR Cart Image (.3
    If you have one ExeFS XORpad (`000400000XXXXX00.Main.exefs_norm.xorpad`):
 
   ```bash
-  3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
+  3dstool -xvtf cxi game.cxi --exh exheader.bin --exefs exefs.bin --romfs romfs.bin --logo logo.bcma.lz --plain plain.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
   ```
 
   If you have two ExeFS XORpads (`000400000XXXXX00.Main.exefs_norm.xorpad` and `000400000XXXXX00.Main.exefs_7x.xorpad`):
