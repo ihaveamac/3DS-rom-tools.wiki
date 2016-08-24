@@ -39,10 +39,6 @@ This guide explains how you can dump game cards to a CTR Cart Image (.3ds/.cci) 
   * **Dump Cart to CIA**  
     Dump game card decrypted to CIA format
     * This might be preferred if you want to modify the CIA and easily rebuild it.
-  * **Dump NTR Cart (full)**  
-    Dump a Nintendo DS game with padding data
-  * **Dump NTR Cart (trim)**  
-    Dump a Nintendo DS game without padding data (trimmed)
   * **Dump Private Header**  
     Dump private header from game card, for use with flash carts in particular
 5. Wait for the process to finish.

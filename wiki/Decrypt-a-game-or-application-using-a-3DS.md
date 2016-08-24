@@ -38,7 +38,8 @@ This guide explains how you can decrypt a game's contents so you can extract its
     * **CIA Decryptor (shallow)**  
       Decrypt CIA contents, don't decrypt NCCH containers
     * **CIA Decryptor (deep)**  
-      Decrypt CIA contents and NCCH containers. This is usually what most users want; pick this if you're unsure.
+      Decrypt CIA contents and NCCH containers
+      * This is usually what most users want for CIAs.
     * **CIA Decryptor (CXI only)**  
       Decrypt CIA contents and first NCCH container for compatibility with Gateway 3DS
 5. Wait for the process to finish.
