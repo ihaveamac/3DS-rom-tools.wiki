@@ -1,5 +1,5 @@
 ```
-3dstool 1.0.10 by dnasdw
+3dstool 1.0.17 by dnasdw
 
 usage: 3dstool [option...] [option]...
 
@@ -20,7 +20,7 @@ action:
   -h, --help    show this help
 
 common:
-  -t, --type    [[card|cci|3ds]|[nand|exec|cxi]|[data|cfa]|exefs|romfs|banner]
+  -t, --type    [[card|cci|3ds]|[exec|cxi]|[data|cfa]|exefs|romfs|banner]
 		the type of the file, optional
   -f, --file    the target file, required
   -v, --verbose show the info
@@ -38,7 +38,7 @@ common:
 		the alignment of the compressed filesize
   uncompress:
       --compress-type
-                [blz|lz(ex)]
+                [blz|lz(ex)|h4|h8|rl|yaz0]
 		the type of the compress
       --compress-out
                 the output file of uncompressed or compressed
@@ -94,6 +94,8 @@ cxi:
                 the xor data file used by encrypt the extendedheader of the cxi file
       --exefs-top-xor
                 the xor data file used by encrypt the top section of the exefs of the cxi file
+      --exefs-top-auto-key
+                use the known key to encrypt the top section of the exefs of the cxi file
  cfa:
   create:
       --not-update-exefs-hash
@@ -108,6 +110,8 @@ cxi:
                 the xor data file used by encrypt the exefs of the cxi/cfa file
       --romfs-xor
                 the xor data file used by encrypt the romfs of the cxi/cfa file
+      --romfs-auto-key
+                use the known key to encrypt the romfs of the cxi/cfa file
 
 exefs:
  extract/create:

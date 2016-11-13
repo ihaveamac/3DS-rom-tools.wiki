@@ -15,6 +15,9 @@ sample:
 # extract cxi with 7.x xor encryption
 3dstool -xvtf cxi 0.cxi --header ncchheader.bin --exh exh.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-xor 000400000XXXXX00.Main.exefs_7x.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
 
+# extract cxi with 7.x auto encryption
+3dstool -xvtf cxi 0.cxi --header ncchheader.bin --exh exh.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-auto-key --romfs-auto-key
+
 # extract cfa without encryption
 3dstool -xvtf cfa 1.cfa --header ncchheader.bin --romfs romfs.bin
 
@@ -53,6 +56,9 @@ sample:
 
 # create cxi with 7.x xor encryption and calculate hash
 3dstool -cvtf cxi 0.cxi --header ncchheader.bin --exh exh.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-xor 000400000XXXXX00.Main.exefs_7x.xorpad --romfs-xor 000400000XXXXX00.Main.romfs.xorpad
+
+# create cxi with 7.x auto encryption and calculate hash
+3dstool -cvtf cxi 0.cxi --header ncchheader.bin --exh exh.bin --logo logo.bcma.lz --plain plain.bin --exefs exefs.bin --romfs romfs.bin --exh-xor 000400000XXXXX00.Main.exheader.xorpad --exefs-xor 000400000XXXXX00.Main.exefs_norm.xorpad --exefs-top-auto-key --romfs-auto-key
 
 # create cfa without encryption and calculate hash
 3dstool -cvtf cfa 1.cfa --header ncchheader.bin --romfs romfs.bin --not-update-romfs-hash
@@ -101,6 +107,30 @@ sample:
 
 # compress file with LZ77Ex, standalone
 3dstool -zvf logo.bcma --compress-type lzex --compress-out logo.bcma.lz
+
+# uncompress file with Huffman 4bits, standalone
+3dstool -uvf input.bin --compress-type h4 --compress-out output.bin
+
+# compress file with Huffman 4bits, standalone
+3dstool -zvf input.bin --compress-type h4 --compress-out output.bin
+
+# uncompress file with Huffman 8bits, standalone
+3dstool -uvf input.bin --compress-type h8 --compress-out output.bin
+
+# compress file with Huffman 8bits, standalone
+3dstool -zvf input.bin --compress-type h8 --compress-out output.bin
+
+# uncompress file with RunLength, standalone
+3dstool -uvf input.bin --compress-type rl --compress-out output.bin
+
+# compress file with RunLength, standalone
+3dstool -zvf input.bin --compress-type rl --compress-out output.bin
+
+# uncompress file with Yaz0, standalone
+3dstool -uvf input.szs --compress-type yaz0 --compress-out output.sarc
+
+# compress file with Yaz0, standalone
+3dstool -zvf input.sarc --compress-type yaz0 --compress-out output.szs
 
 # trim cci without pad
 3dstool --trim -vtf cci input.3ds
