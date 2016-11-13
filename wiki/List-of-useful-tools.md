@@ -5,8 +5,6 @@ To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-
 ## Dumping & Decryption
 * [**Decrypt9WIP**](https://github.com/d0k3/Decrypt9WIP) by d0k3  
   Multipurpose content dumper and decryptor for Nintendo 3DS
-* [**Decrypt9UI**](https://github.com/Shadowtrance/Decrypt9) by Shadowtrance  
-  Decrypt9 with a themed graphical user interface (not always up to date)
 * [**GodMode9**](https://github.com/d0k3/GodMode9) by d0k3  
   Full access file browser (NAND & SD)
 * [**braindump**](https://github.com/neobrain/braindump) by neobrain  
@@ -33,10 +31,10 @@ To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-
   3D Model Editor
 
 ## Save Editing
-* [**ACNL Editor**](http://usuaris.tinet.cat/mark/acnl_editor/) by marc_max  
-  Browser-based Animal Crossing: New Leaf save editor
+* [**ACNL Editor**](http://www.marcrobledo.com/apps/acnl-editor/) by marc_max  
+  Browser-based Animal Crossing: New Leaf save editor - supports original + "Welcome amiibo" update
 * [**NLSE**](https://github.com/kwsch/NLSE) by Kaphotics  
-  Animal Crossing: New Leaf save editor
+  Animal Crossing: New Leaf save editor - does not support "Welcome amiibo" update
 * [**FEAST**](https://github.com/SciresM/FEAST) by SciresM  
   Fire Emblem Awakening save [de]compression
 * [**Fire Editor**](https://gbatemp.net/threads/wip-fireeditor-fe-a-save-editor.397493/) by Olmectron  
@@ -44,12 +42,12 @@ To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-
 * [**FEFTwiddler**](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/) by Soaprman  
   Fire Emblem Fates save editor
 * [**Fire-Emblem-Fates-Convoy-Editor**](https://github.com/RainThunder/Fire-Emblem-Fates-Convoy-Editor) by RainThunder  
-  Fire Embelm Fates convoy editor
+  Fire Emblem Fates convoy editor
 * [**Bravely Default Village Save Editor**](https://gbatemp.net/threads/release-bravely-default-village-save-editor.381061/) by Oswarlan  
   Bravely Default save editor
 * [**PCHex++**](https://gbatemp.net/threads/wip-pchex-pchex-with-its-own-gui.405302/) by Slashcash & Stracker  
   On-console Pokémon Generation VI (X/Y/Omega Ruby/Alpha Sapphire) save editor
 * [**PKHeX**](https://projectpokemon.org/forums/showthread.php?36986-PKHeX-(Gen-6-SAV-PKX-Editor)) by Kaphotics  
-  Pokémon Generation III, IV, V, VI save editor for PC  
+  Pokémon Generation III, IV, V, VI, VII save editor for PC  
 * [**Rhydon**](https://github.com/SciresM/Rhydon) by SciresM  
   Generation 1 save editor

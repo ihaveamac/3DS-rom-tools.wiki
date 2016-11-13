@@ -37,7 +37,7 @@
   Contains the "Nintendo 3DS" logo animation when launching an application. On titles for versions below 5.0.0-11, this is inside the ExeFS.
 * **Plain region** - Plain region  
   Contains information about the SDK version and other tools used.
-* **ExeFS** - Executable Filesystem  
+* **ExeFS** - [Executable Filesystem](http://www.3dbrew.org/wiki/ExeFS)  
   Contains the code, banner, and icon. On titles for versions below 5.0.0-11, the Logo is also included.
-* **RomFS** - Read-Only Filesystem  
+* **RomFS** - [Read-Only Filesystem](https://www.3dbrew.org/wiki/RomFS)  
   Contains an application's assets (textures, models, scripts, etc.)
