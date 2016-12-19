@@ -11,13 +11,15 @@
   * Plain region (optional)
   * ExeFS (optional)
   * RomFS (optional)
-* **CCI** - CTR Cart Image  
-  Used on game cards. Usually ends in .3ds for game card dumps, .cci for development images, or .csu for updating titles on developer units.
 * **CFA** - CTR File Archive  
   Contains:
   * NCCH header
   * ExeFS (optional, no ARM11 code)
   * RomFS (optional)
+* **CCI** - CTR Cart Image  
+  Used on game cards. Usually ends in .3ds for game card dumps, .cci for development images, or .csu for updating titles on developer units.
+* **CSU** - CTR System Update
+  Used for updating developer units. Same format as CCI.
 * **CIA** - CTR Importable Archive  
   Can be installed on a developer unit or retail console with signature patches (e.g. via Custom/Modified Firmware). Contains:
   * Certificate chain
