@@ -1,5 +1,5 @@
 ```
-3dstool 1.0.17 by dnasdw
+3dstool 1.0.19 by dnasdw
 
 usage: 3dstool [option...] [option]...
 
@@ -35,13 +35,17 @@ common:
  compress:
       --compress-align
                 [1|4|8|16|32]
-		the alignment of the compressed filesize
+		the alignment of the compressed filesize, optional
   uncompress:
       --compress-type
                 [blz|lz(ex)|h4|h8|rl|yaz0]
 		the type of the compress
       --compress-out
                 the output file of uncompressed or compressed
+  yaz0:
+      --yaz0-align
+                [0|128]
+		the alignment property of the yaz0 compressed file, optional
  diff:
       --old     the old file
       --new     the new file

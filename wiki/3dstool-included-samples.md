@@ -102,6 +102,9 @@ sample:
 # compress file with LZ77, standalone
 3dstool -zvf input.bin --compress-type lz --compress-out output.lz
 
+# compress file with LZ77 and align to 4 bytes, standalone
+3dstool -zvf input.bin --compress-type lz --compress-out output.lz --compress-align 4
+
 # uncompress file with LZ77Ex, standalone
 3dstool -uvf logo.bcma.lz --compress-type lzex --compress-out logo.bcma
 
@@ -131,6 +134,9 @@ sample:
 
 # compress file with Yaz0, standalone
 3dstool -zvf input.sarc --compress-type yaz0 --compress-out output.szs
+
+# compress file with Yaz0 and set the alignment property, standalone
+3dstool -zvf input.sarc --compress-type yaz0 --compress-out output.szs --yaz0-align 128
 
 # trim cci without pad
 3dstool --trim -vtf cci input.3ds
