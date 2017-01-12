@@ -4,8 +4,8 @@ For decrypting or browsing currently installed titles, read "[[Dump or browse in
 
 ## Requirements
 * A 3DS system with one of the following:
-  * Firmware version <=11.2.0-X, and access to homebrew
   * arm9loaderhax installed (recommended)
+  * Firmware version <=11.2.0-X, and access to homebrew
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * Some patience with huge games
