@@ -1,17 +1,19 @@
 This guide explains how you can decrypt a game's contents so you can extract its files on a computer.
 
+For decrypting or browsing currently installed titles, read "[[Dump or browse installed digital titles|Dump-or-browse-installed-digital-titles]]".
+
 ## Requirements
 * A 3DS system with one of the following:
-  * Firmware version <=9.2.0-X, and access to homebrew
-  * arm9loaderhax installed
+  * Firmware version <=11.2.0-X, and access to homebrew
+  * arm9loaderhax installed (recommended)
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * Some patience with huge games
 
 ## Setting up
 1. Get the latest release of Decrypt9WIP.
-2. Make two folders on the SD card named `files9` and `/files9/D9Game`
-3. Get these slot keys (or an `aeskeydb.bin` with them) and place them at the root or `/files9` (you can find them online):
+2. Make two folders on the SD card named `files9` and `/files9/D9Game`.
+3. Get these slot keys (or an `aeskeydb.bin` with them, provided by [Plailect's Guide](https://3ds.guide/)) and place them at the root or `/files9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
     * MD5: `817fd1bffba60f79cf8cdf19caf28923`
@@ -21,10 +23,10 @@ This guide explains how you can decrypt a game's contents so you can extract its
   * `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
     * Needed for decrypting Secure4 for some New3DS exclusive titles in every environment
     * MD5: `79cd40405d0f5417ae73a064318cbf0d`
-  * [`seeddb.bin`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) - 9.6 digital game/application encryption
-    * Needed for digital/CIA games
-    * Contains game-specific seeds
-    * [[List of games and title IDs that use seed crypto|SeedDB-list]]
+4. Get [`seeddb.bin`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) for titles using 9.6 (seed) encryption.
+  * Needed for digital/CIA games
+  * Contains game-specific seeds
+  * [[List of games and title IDs that use seed crypto|SeedDB-list]]
 
 ## Decrypting
 1. Place your games and applications (.3ds, .cci, .app, .cxi, .cfa, .ncch, .cia) in `/files9/D9Game`.

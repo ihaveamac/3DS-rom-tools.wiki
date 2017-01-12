@@ -1,17 +1,19 @@
 This guide explains how you can dump game cards to a CTR Cart Image (.3ds/.cci) using a 3DS.
 
+This also works with Hourglass9, an a9lh-only tool set up with [Plailect's Guide](https://3ds.guide/).
+
 ## Requirements
 * A 3DS system with one of the following:
-  * Firmware version <=9.2.0-X, and access to homebrew
-  * arm9loaderhax installed
+  * Firmware version <=11.2.0-X, and access to homebrew
+  * arm9loaderhax installed (recommended)
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * Some patience with huge games
 
 ## Setting up
 1. Get the latest release of Decrypt9WIP.
-2. Make two folders on the SD card named `files9` and `files9/D9Game`
-3. If you are dumping + decrypting, get these slot keys (or an `aeskeydb.bin` with them) and place them at the root or `/files9` (you can find them online):
+2. Make two folders on the SD card named `files9` and `files9/D9Game`.
+3. If you are dumping + decrypting, get these slot keys (or an `aeskeydb.bin` with them, provided by [Plailect's Guide](https://3ds.guide/)) and place them at the root or `/files9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
     * MD5: `817fd1bffba60f79cf8cdf19caf28923`

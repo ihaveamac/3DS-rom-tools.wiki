@@ -5,8 +5,8 @@ Generally [[decrypting the game directly|Decrypt-a-game-or-application-using-a-3
 ## Requirements
 * [Python 2.7](https://www.python.org/downloads/release/python-2711/)
 * A 3DS system with one of the following:
-  * Firmware version <=9.2.0-X, and access to homebrew
-  * arm9loaderhax
+  * Firmware version <=11.2.0-X, and access to homebrew
+  * arm9loaderhax (recommended)
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * One of the Python scripts for NCCHInfo generation:
