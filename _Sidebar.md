@@ -8,7 +8,7 @@
 
 ### Decrypt
 * [[Decrypt content on 3DS|Decrypt-a-game-or-application-using-a-3DS]]
-* [[Dump/browse installed titles|Dump-or-browse-installed-digital-titles]]
+* [[Dump/browse installed titles|Dump-or-browse-installed-digital-titles]] (WIP)
 * [[Gen XORpads for CCI|Generate-XORpads-for-a-game-or-application-in-.3ds-or-.cci-format-using-a-3DS]]
 * [[SeedDB list|SeedDB-list]]
 
