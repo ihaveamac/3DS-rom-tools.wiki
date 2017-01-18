@@ -16,13 +16,13 @@ For decrypting or browsing currently installed titles, read "[[Dump or browse in
 3. Get these slot keys (or an `aeskeydb.bin` with them, provided by [Plailect's Guide](https://3ds.guide/)) and place them at the root or `/files9` (you can find them online):
   * `slot0x25KeyX.bin` - 7.x NCCH
     * Needed for decrypting Secure2 on Old3DS <7.0 or arm9loaderhax
-    * MD5: `817fd1bffba60f79cf8cdf19caf28923`
+    * SHA256: `7e878dde92938e4c717dd53d1ea35a75633f5130d8cfd7c76c8f4a8fb87050cd`
   * `slot0x18KeyX.bin` - New3DS 9.3 NCCH
     * Needed for decrypting Secure3 for some New3DS exclusive titles on Old3DS without arm9loaderhax
-    * MD5: `32ae55444f3feca802a6ed251a619bc7`
+    * SHA256: `76c76b655db85219c5d35d517ffaf7a43ebad66e31fbdd5743925937a893ccfc`
   * `slot0x1BKeyX.bin` - New3DS 9.6 NCCH
     * Needed for decrypting Secure4 for some New3DS exclusive titles in every environment
-    * MD5: `79cd40405d0f5417ae73a064318cbf0d`
+    * SHA256: `9a201e7c3737f3722e5b578d11837f197ca65bf52625b2690693e4165352c6bb`
 4. Get [`seeddb.bin`](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin) for titles using 9.6 (seed) encryption.
   * Needed for digital/CIA games
   * Contains game-specific seeds
