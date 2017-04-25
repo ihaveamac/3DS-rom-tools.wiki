@@ -17,7 +17,7 @@
   * ExeFS (optional, no ARM11 code)
   * RomFS (optional)
 * **CCI** - CTR Cart Image  
-  Used on game cards. Usually ends in .3ds for game card dumps, .cci for development images, or .csu for updating titles on developer units.
+  Used on game cards. Usually ends in `.3ds` for game card dumps, `.cci` for development images, or `.csu` for updating titles on developer units.
 * **CSU** - CTR System Update
   Used for updating developer units. Same format as CCI.
 * **CIA** - CTR Importable Archive  
