@@ -1,5 +1,5 @@
 ```
-3dstool 1.0.19 by dnasdw
+3dstool 1.0.22 by dnasdw
 
 usage: 3dstool [option...] [option]...
 
