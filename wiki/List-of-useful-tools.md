@@ -3,10 +3,10 @@ This is a list of useful tools for use with ROM Hacking, save editing, and other
 To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-tools/issues).
 
 ## Dumping & Decryption
-* [**Decrypt9WIP**](https://github.com/d0k3/Decrypt9WIP) by d0k3  
-  Multipurpose content dumper and decryptor for Nintendo 3DS
 * [**GodMode9**](https://github.com/d0k3/GodMode9) by d0k3  
   Full access file browser (NAND & SD)
+* [**Decrypt9WIP**](https://github.com/d0k3/Decrypt9WIP) by d0k3  
+  Multipurpose content dumper and decryptor for Nintendo 3DS
 * [**braindump**](https://github.com/neobrain/braindump) by neobrain  
   Userland game dumper for \*hax 2.5+
 * [**JKSM**](https://github.com/J-D-K/JKSM) by JK_  
