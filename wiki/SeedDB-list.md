@@ -1280,10 +1280,10 @@ Tank Troopers | EUR | `000400000017cd00`
 Mini Golf Resort | EUR | `000400000017ff00`
 
 ## Unknown titles
-Seeds for these exist, but info about the title ID is a mystery.
+Seeds for these exist, but info about the title ID is a mystery. Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
 
-Title ID |
---- |
-0004000000176500 |
-000400000019b000 |
-000400000019b100 |
+Title ID | Name
+--- | ---
+0004000000176500 | The Legend of Zelda<br>May 22 2015 11 14 28
+000400000019b000 | Yo-kai Watch 2 Bony Spirits
+000400000019b100 | Yo-kai Watch 2 Fleshy Souls
