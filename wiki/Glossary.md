@@ -4,7 +4,7 @@
 
 ## File types
 * **CXI** - CTR Executable Image  
-  Contains:
+  A file that typically contains a game's code and assets. Regions:
   * NCCH header
   * Extended Header
   * Logo region (optional)
@@ -12,16 +12,19 @@
   * ExeFS (optional)
   * RomFS (optional)
 * **CFA** - CTR File Archive  
-  Contains:
+  A file that typically contains a game's manual, Download Play child CIA, gamecard system update files, or DLC contents. Regions:
   * NCCH header
   * ExeFS (optional, no ARM11 code)
   * RomFS (optional)
 * **CCI** - CTR Cart Image  
-  Used on game cards. Usually ends in `.3ds` for game card dumps, `.cci` for development images, or `.csu` for updating titles on developer units.
+  Used on game cards. Usually ends in three extensions:
+  * `.3ds` for gamecard dumps
+  * `.cci` for development images
+  * `.csu` for updating titles on developer units.
 * **CSU** - CTR System Update
   Used for updating developer units. Same format as CCI.
 * **CIA** - CTR Importable Archive  
-  Can be installed on a developer unit or retail console with signature patches (e.g. via Custom/Modified Firmware). Contains:
+  Can be installed on a developer unit or retail console with signature patches (e.g. via Custom/Modified Firmware). Regions:
   * Certificate chain
   * Ticket
   * Title metadata
@@ -43,3 +46,7 @@
   Contains the code, banner, and icon. On titles for versions below 5.0.0-11, the Logo is also included.
 * **RomFS** - [Read-Only Filesystem](https://www.3dbrew.org/wiki/RomFS)  
   Contains an application's assets (textures, models, scripts, etc.)
+
+## Others/unsorted
+* **NCSD**
+  Container format for the 3DS NAND and gamecard images (CCI).
