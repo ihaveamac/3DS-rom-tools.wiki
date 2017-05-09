@@ -1,11 +1,12 @@
+**This page will be updated with GodMode9 instructions soon!**
+
 This guide explains how you can decrypt a game's contents so you can extract its files on a computer.
 
 For decrypting or browsing currently installed titles, read "[[Dump or browse installed digital titles|Dump-or-browse-installed-digital-titles]]".
 
 ## Requirements
-* A 3DS system with one of the following:
-  * arm9loaderhax installed (recommended)
-  * Firmware version <=11.3.0-X, and access to homebrew
+* A 3DS system with arm9loaderhax
+  * arm9loaderhax is not technically required, but is the simplest and most popular setup on 3DS systems. Other setups are not covered in these guides.
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * Some patience with huge games
