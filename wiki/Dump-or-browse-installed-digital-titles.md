@@ -3,7 +3,7 @@ This guide explains how to decrypt or browse the contents of a game or applicati
 ## Requirements
 * A 3DS system with one of the following:
   * arm9loaderhax installed (recommended)
-  * Firmware version <=11.2.0-X, and access to homebrew
+  * Firmware version <=11.3.0-X, and access to homebrew
 * [GodMode9 or SafeMode9](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3 (recommended)  
   See its [README](https://github.com/d0k3/GodMode9#how-to-run-this--entry-points) on how to set it up.  
   * SafeMode9 is an alternative version that does not allow writing to critical areas of SysNAND. Otherwise it is functionally identical.
