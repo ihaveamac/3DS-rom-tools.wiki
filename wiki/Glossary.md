@@ -21,7 +21,7 @@
   * `.3ds` for gamecard dumps
   * `.cci` for development images
   * `.csu` for updating titles on developer units.
-* **CTR System Update** (CSU)  
+* **CTR System Utility/Update** (CSU)  
   Used for updating developer units. Same format as CCI.
 * **CTR Importable Archive** (CIA)  
   Can be installed on a developer unit or retail console with signature patches (e.g. via Custom/Modified Firmware). Regions:
