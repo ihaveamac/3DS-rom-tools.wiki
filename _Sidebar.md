@@ -5,7 +5,7 @@
 * [[Games (braindump)|Dump-games-and-applications-with-braindump]]
 * [[Game cards|Dump-or-browse-game-cards]]
 * [[Installed titles|Dump-or-browse-installed-digital-titles]] (WIP)
-* [[ticket.db|Dump-ticket.db-from-a-3DS]]
+* [[Tickets and titlekeys|Dump tickets and titlekeys from a 3DS]]
 
 ### Decrypt
 * [[Decrypt content on 3DS|Decrypt-a-game-or-application-using-a-3DS]]
