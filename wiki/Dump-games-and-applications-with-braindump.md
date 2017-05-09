@@ -1,13 +1,12 @@
-**This page needs some updating. In the mean time, if you are not using custom firmware, go set it up using [Plailect's Guide](https://3ds.guide/).**
+**This page needs some updating. In the mean time, if you are not using custom firmware, go set it up using [Plailect's 3DS Guide](https://3ds.guide/).**
 
 This guide explains how you can dump a game's Executable Filesystem (ExeFS) and Read-Only Filesystem (RomFS) using braindump, a userland homebrew program that works on the latest 3DS firmware version.
 
-If you have a 3DS system with <=11.2.0-X or arm9loaderhax, you are able to get more complete dumps if you use [Decrypt9](https://github.com/ihaveamac/3DS-rom-tools/wiki/Dump-game-cards-with-Decrypt9) for game cards, or [other tools](https://github.com/ihaveamac/3DS-rom-tools/wiki/List-of-useful-tools) (like FunKeyCIA/FunkyCIA2) to generate CIAs.
+If you have a 3DS system with arm9loaderhax, you are able to get more complete dumps if you use [[GodMode9 or Decrypt9WIP|Dump-game-cards]] for game cards, or [[other tools|List-of-useful-tools]] (like FunKeyCIA/FunkyCIA2) to generate CIAs. If you do not have arm9loaderhax and your system is on or below 11.3.0-X, check out [Plailect's 3DS Guide](https://3ds.guide/).
 
 ## Limitations
 * You can only get a game or application's ExeFS and RomFS.
-* This does not work for titles that are using 9.6 digital game encryption.
-  * If a [custom mmap](https://github.com/ihaveamac/9.6-dbgen-xmls) is used for these games, the game's code can't be dumped, but the RomFS can.
+* This does not fully work for titles that are using 9.6 digital game encryption. The game's code cannot be dumped, but the RomFS can.
 * The dumps cannot be used alone to build CCI(.3ds/.cci)/CIA files.
 
 ## Requirements

@@ -1,0 +1,1 @@
+Moved to "**[[Dump tickets and titlekeys from a 3DS|Dump-tickets-and-titlekeys-from-a-3DS]]**", since GodMode9 has the ability to mount the database and dump individual contents from it. Dumping the raw file is still possible.

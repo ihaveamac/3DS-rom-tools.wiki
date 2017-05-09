@@ -3,10 +3,9 @@ This guide explains how you can generate XORpads for a CTR Cart Image (.3ds/.cci
 Generally [[decrypting the game directly|Decrypt-a-game-or-application-using-a-3DS]] is preferred now. If you still need to generate XORpads, or only want access to the ExHeader/ExeFS, XORpads can still be used.
 
 ## Requirements
-* [Python 2.7](https://www.python.org/downloads/release/python-2711/)
-* A 3DS system with one of the following:
-  * arm9loaderhax (recommended)
-  * Firmware version <=11.3.0-X, and access to homebrew
+* [Python 2.7](https://www.python.org/downloads/release/python-2713/)
+* A 3DS system with arm9loaderhax
+  * arm9loaderhax is not technically required, but is the simplest and most popular setup on 3DS systems. Other setups are not covered in these guides.
 * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) by d0k3  
   See its [README](https://github.com/d0k3/Decrypt9WIP#how-to-run-this--entry-points) on how to set it up.
 * One of the Python scripts for NCCHInfo generation:
