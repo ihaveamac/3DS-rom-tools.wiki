@@ -46,7 +46,7 @@ This will allow you to decrypt a game using GodMode9, for use on a PC.
     * **Decrypt file (0:/gm9out)**
       Decrypt and copy/"dump" the raw gamecard image to `gm9out` on the SD card.
     * **Build CIA from file**
-      Create a CIA from the gamecard. Saved to `gm9out` on the SD card.
+      Create a decrypted CIA from the gamecard. Saved to `gm9out` on the SD card.
   * **Copy to 0:/gm9out**
     Copy/"dump" the raw gamecard image to `gm9out` on the SD card.
 6. Wait for the process to finish.

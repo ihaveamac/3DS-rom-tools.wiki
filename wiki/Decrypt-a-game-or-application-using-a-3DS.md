@@ -1,5 +1,7 @@
 **This page will be updated with GodMode9 instructions soon!**
 
+**This will be outdated soon with an update to ctrtool which has the boot9 keys.**
+
 This guide explains how you can decrypt a game's contents so you can extract its files on a computer.
 
 For decrypting or browsing currently installed titles, read "[[Dump or browse installed digital titles|Dump-or-browse-installed-digital-titles]]".
