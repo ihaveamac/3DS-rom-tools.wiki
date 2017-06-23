@@ -5,10 +5,6 @@ To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-
 ## Dumping & Decryption
 * [**GodMode9**](https://github.com/d0k3/GodMode9) by d0k3  
   Full access file browser (NAND & SD)
-* [**Decrypt9WIP**](https://github.com/d0k3/Decrypt9WIP) by d0k3  
-  Multipurpose content dumper and decryptor for Nintendo 3DS
-* [**braindump**](https://github.com/neobrain/braindump) by neobrain  
-  Userland game dumper for \*hax 2.5+
 * [**JKSM**](https://github.com/J-D-K/JKSM) by JK_  
   Export and import SaveData and ExtData
 
@@ -51,3 +47,9 @@ To suggest new tools, [create a new issue](https://github.com/ihaveamac/3DS-rom-
   Pokémon Generation III, IV, V, VI, VII save editor for PC  
 * [**Rhydon**](https://github.com/SciresM/Rhydon) by SciresM  
   Generation 1 save editor
+
+## Old/outdated
+* [**Decrypt9WIP**](https://github.com/d0k3/Decrypt9WIP) by d0k3  
+  Multipurpose content dumper and decryptor for Nintendo 3DS, replaced by GodMode9
+* [**braindump**](https://github.com/neobrain/braindump) by neobrain  
+  Userland game dumper for \*hax 2.5+, mostly replaced with GodMode9
