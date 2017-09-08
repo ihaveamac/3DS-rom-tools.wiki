@@ -1,10 +1,10 @@
-This was last updated 8 May 2017.
+This was last updated 7 September 2017.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1349 seeds of known titles.
+This contains 1416 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -151,6 +151,7 @@ Dragon Fantasy: <br>The Black Tome of Ice | USA | `0004000000163e00`
 Dragon Fantasy: The Volumes of Westeria | USA | `0004000000163f00`
 Sonic Boom™: Fire & Ice | EUR | `0004000000164700`
 Pokémon™ Sun | ALL | `0004000000164800`
+Ever Oasis<br>精霊とタネビトの蜃気楼 | JPN | `0004000000164a00`
 グルメドリーム | JPN | `0004000000164d00`
 怪盗ジョーカー<br>時を超える怪盗と失われた宝石 | JPN | `0004000000164e00`
 鉄道にっぽん!路線たび<br>近江鉄道編 | JPN | `0004000000164f00`
@@ -753,6 +754,7 @@ Digger Dan DX | EUR | `0004000000198800`
 Shift DX | EUR | `0004000000198900`
 巡界のクレイシア | JPN | `0004000000198a00`
 ミニスポ魂 | JPN | `0004000000198b00`
+ドラゴンクエストXI　過ぎ去りし時を求めて | JPN | `0004000000199200`
 カルドセプト® リボルト<br>スタートダッシュVer. | JPN | `0004000000199300`
 Ice Station Z | EUR | `0004000000199700`
 ［カタルヒト］ ファタモルガーナの館<br>\(Novectacle\) | JPN | `0004000000199800`
@@ -839,6 +841,7 @@ Collide-a-Ball | USA | `00040000001a1800`
 NINJA SMASHER! | USA | `00040000001a1900`
 Ninja Usagimaru -<br>The Mysterious Karakuri Castle | EUR | `00040000001a1a00`
 Ambition of the Slimes | EUR | `00040000001a1b00`
+SmileBASIC | EUR | `00040000001a1c00`
 Disney 2-Pack <br>\(Frozen-Big Hero 6 Combo\) | USA | `00040000001a1d00`
 クターの取り放題 | JPN | `00040000001a1e00`
 クターのナワトビ | JPN | `00040000001a1f00`
@@ -919,6 +922,7 @@ SubaraCity | EUR | `00040000001a7200`
 うごくまんが デジコロ ケシカスくん<br>Vol.008 ショッピングモールでやりたい放題！ | JPN | `00040000001a7900`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.004 おみくじをひくのじゃっっ!! | JPN | `00040000001a7a00`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.003 じーさんがケータイ電話じゃっっ!! | JPN | `00040000001a7b00`
+Chicken Wiggle | USA | `00040000001a7f00`
 SubaraCity | USA | `00040000001a8100`
 Punch Club | USA | `00040000001a8200`
 Inazuma Eleven The Movie | EUR | `00040000001a8300`
@@ -933,6 +937,7 @@ CTR-N-AJ7A | ALL | `00040000001a8a00`
 マーセナリーズサーガ3 | JPN | `00040000001a8e00`
 Plantera | USA | `00040000001a8f00`
 Unlucky Mage | EUR | `00040000001a9000`
+Hey! ピクミン | JPN | `00040000001a9200`
 Legna Tactica | USA | `00040000001a9500`
 Unlucky Mage | USA | `00040000001a9700`
 PixelMaker | EUR | `00040000001a9800`
@@ -985,6 +990,7 @@ Epic Word Search<br>Holiday Special | USA | `00040000001ad100`
 TOUCH BATTLE TANK - TAG COMBAT - | EUR | `00040000001ad200`
 さよなら！ ハコボーイ！ | JPN | `00040000001ad300`
 PICROSS e7 | EUR | `00040000001ad600`
+Chicken Wiggle | EUR | `00040000001ad700`
 Elliot Quest | USA | `00040000001ad800`
 Elliot Quest | EUR | `00040000001ad900`
 PICROSS e7 | USA | `00040000001adb00`
@@ -994,9 +1000,11 @@ Touch Battle Tank<br>- Tag Combat - | USA | `00040000001adc00`
 にょきにょき たびだち編 | JPN | `00040000001adf00`
 鉄道にっぽん!路線たび<br>会津鉄道編 | JPN | `00040000001ae000`
 進撃の巨人　死地からの脱出 | JPN | `00040000001ae100`
+大逆転裁判２ -成歩堂龍ノ介の覺悟- | JPN | `00040000001ae200`
 ドラえもん のび太の南極カチコチ大冒険 | JPN | `00040000001ae300`
 照橋心美のΨ難 いっぱいおっふ | JPN | `00040000001ae400`
 ピカピカナース物語 小児科はいつも大騒ぎ | JPN | `00040000001ae500`
+100%パスカル先生 完璧ペイントボンバーズ | JPN | `00040000001ae600`
 Parascientific Escape<br> - Gear Detective | USA | `00040000001ae700`
 SKYPEACE | EUR | `00040000001ae800`
 Japanese Rail Sim 3D<br><br>Monorail Trip to Okinawa | EUR | `00040000001ae900`
@@ -1014,6 +1022,7 @@ Collide-a-Ball | EUR | `00040000001aec00`
 お宝ディフェンダー ～ファラオの秘宝～ | JPN | `00040000001af700`
 Hey! Pikmin™ | EUR | `00040000001af800`
 Drancia Saga | EUR | `00040000001af900`
+Hey! Pikmin | USA | `00040000001afa00`
 おそ松さん 松まつり！ | JPN | `00040000001afb00`
 Drancia Saga | USA | `00040000001afc00`
 Dangerous Road | USA | `00040000001afe00`
@@ -1042,6 +1051,7 @@ Shin Chan Vol. 5 | EUR | `00040000001b1500`
 Shin Chan Vol. 5 | EUR | `00040000001b1600`
 好きなMiiで見る Miitopia<br>\(ミートピア\) 予告編 | JPN | `00040000001b1700`
 ［カタルヒト］ WORLD END ECONOMiCA<br>Episode.3 \(Spicy Tails\) | JPN | `00040000001b1800`
+Chou2トーク | JPN | `00040000001b1900`
 Mercenaries Saga 3 | EUR | `00040000001b1a00`
 Mercenaries Saga 3 | USA | `00040000001b1c00`
 Word Search 10K | EUR | `00040000001b1e00`
@@ -1049,6 +1059,7 @@ Sudoku Party | EUR | `00040000001b1f00`
 Sudoku Party | USA | `00040000001b2000`
 Word Search 10K | USA | `00040000001b2200`
 電車運転指令！ 東京湾編 | JPN | `00040000001b2300`
+世界樹と不思議のダンジョン2 | JPN | `00040000001b2500`
 쿠니오군 열혈 컴플리트 패미컴 편 | KOR | `00040000001b2600`
 Parascientific Escape <br><br> - Gear Detective | EUR | `00040000001b2b00`
 Terraria | KOR | `00040000001b3200`
@@ -1058,6 +1069,7 @@ Quiet, Please! | USA | `00040000001b3500`
 アニメ 蒼き雷霆ガンヴォルト | JPN | `00040000001b3600`
 こねこのいえ2<br>ヒミツの箱から飛び出た夢 | JPN | `00040000001b3700`
 ぐるみん3D | JPN | `00040000001b3800`
+シンフォニーオブエタニティ | JPN | `00040000001b3900`
 仮面ライダーあつめ | JPN | `00040000001b3b00`
 エルミナージュ Original<br>～闇の巫女と神々の指輪～ | JPN | `00040000001b3c00`
 うごくまんが デジコロ ケシカスくん<br>Vol.009 寒さを消す、あったカイロ！ | JPN | `00040000001b3d00`
@@ -1074,9 +1086,11 @@ SEVERED-セヴァード- | JPN | `00040000001b4800`
 ゼルダの伝説 オーケストラ収録映像<br>ゼルダの伝説 メインテーマ | JPN | `00040000001b4b00`
 ゼルダの伝説 オーケストラ収録映像<br>女神の詩 | JPN | `00040000001b4c00`
 ゼルダの伝説 オーケストラ収録映像<br>大妖精のテーマ | JPN | `00040000001b4d00`
+Miitopia™ | USA | `00040000001b4e00`
 Miitopia™ | EUR | `00040000001b4f00`
 BYE-BYE BOXBOY!™ | USA | `00040000001b5300`
 BYE-BYE BOXBOY!™ | EUR | `00040000001b5400`
+Story of Seasons:<br>Trio of Towns | EUR | `00040000001b5500`
 パワーディスクスラム | JPN | `00040000001b5600`
 ブラスターマスター ゼロ | JPN | `00040000001b5700`
 The Legend of Zelda<br>Ballad of The Goddess | USA | `00040000001b5800`
@@ -1090,6 +1104,7 @@ Candy, Please! | USA | `00040000001b5e00`
 うごくまんが デジコロ ケシカスくん<br>Vol.010 爆走!ラジコンレース | JPN | `00040000001b6200`
 かわいいペットとくらそう！　わんニャン＆ミニミニアニマル | JPN | `00040000001b6300`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.010 カルタであそぶのじゃっっ!! | JPN | `00040000001b6400`
+インチワームアニメーション２：BUTTERFLY | JPN | `00040000001b6500`
 ねむネコ パズルでも寝ています | JPN | `00040000001b6700`
 Mini Sports Collection | EUR | `00040000001b6b00`
 Mini Sports Collection | USA | `00040000001b6e00`
@@ -1101,13 +1116,16 @@ Farming Simulator 18 | EUR | `00040000001b7500`
 Azure Striker Gunvolt:<br><br>The Anime | USA | `00040000001b7600`
 Pic-a-Pix Color | USA | `00040000001b7800`
 Farming Simulator 18 | USA | `00040000001b7900`
+Symphony of Eternity | EUR | `00040000001b7a00`
 Dragon Sinker | EUR | `00040000001b7b00`
 Frontier Days<br><br>Founding Pioneers | EUR | `00040000001b7c00`
+公益財団法人 日本漢字能力検定協会<br>漢検トレーニング２ | JPN | `00040000001b8000`
 MONSTER HUNTER XX™ \(日文版\) | TWN | `00040000001b8100`
 대개척시대 도시를 만들자 | KOR | `00040000001b8200`
 モンスターハンターダブルクロス<br>特別体験版 | JPN | `00040000001b8300`
 干物妹！うまるちゃん だらっとパズル | JPN | `00040000001b8600`
 Dragon Sinker | USA | `00040000001b8800`
+Symphony of Eternity | USA | `00040000001b8900`
 Miitopia™: Casting Call | USA | `00040000001b8c00`
 Miitopia: Casting Call | EUR | `00040000001b8d00`
 Bit Dungeon Plus | USA | `00040000001b9200`
@@ -1146,14 +1164,18 @@ Go! Go! Kokopolo 3D | EUR | `00040000001bb700`
 プロ野球 ファミスタ レトロ | JPN | `00040000001bbb00`
 1000m ゾンビエスケープ！ | JPN | `00040000001bbc00`
 Blaster Master Zero | EUR | `00040000001bc300`
+Monster Hunter Stories™ | EUR | `00040000001bc600`
 FIRE EMBLEM Echoes 另一位英雄王 \(中日版\) | TWN | `00040000001bc900`
+Culdcept Revolt | EUR | `00040000001bca00`
 Drone Fight | EUR | `00040000001bcb00`
 おそ松さん ニート脱出スパイラル!! | JPN | `00040000001bcf00`
 Blaster Master Zero | USA | `00040000001bd000`
 Bingo Collection | USA | `00040000001bd100`
+Mononoke Forest | USA | `00040000001bd300`
 RPG Maker Player | USA | `00040000001bd400`
 RPG Maker Fes | USA | `00040000001bd500`
 Kung Fu FIGHT! | USA | `00040000001bdc00`
+ファーミングシミュレーター18<br>ポケット農園4 | JPN | `00040000001bde00`
 BLASTING AGENT ULTIMATE EDITION | JPN | `00040000001bdf00`
 エルミナージュⅡ<br>～双生の女神と運命の大地～ | JPN | `00040000001be000`
 PICTLOGICA FINAL FANTASY ≒ | JPN | `00040000001be100`
@@ -1161,21 +1183,27 @@ Kung Fu FIGHT! | EUR | `00040000001be200`
 River City: Knights of Justice | EUR | `00040000001be300`
 Kid Icarus 3D Anime:<br>Medusa’s Revenge | USA | `00040000001be400`
 Kid Icarus 3D Anime: <br>Palutena’s Revolting Dinner | USA | `00040000001be500`
+クリスタレイノ | JPN | `00040000001be700`
 ねこねこ日本史　歴史発見パズル！ | JPN | `00040000001be800`
 ドウクツジマ | JPN | `00040000001be900`
 Ice Station Z | JPN | `00040000001bea00`
+モンスターハンターダブルクロス データ移行アプリ | JPN | `00040000001beb00`
 Culdcept Revolt | USA | `00040000001bec00`
 Japanese Rail Sim 3D<br>Journey in suburbs #2 | USA | `00040000001bed00`
 Anime Workshop | USA | `00040000001bef00`
 Cursed Castilla | USA | `00040000001bf000`
 Cursed Castilla | EUR | `00040000001bf100`
 ドットアーティスト | JPN | `00040000001bf300`
+探偵 神宮寺三郎 GHOST OF THE DUSK | JPN | `00040000001bf400`
 少年アシベ　GO!GO!ゴマちゃん　キュ～トなゴマちゃんいっぱいパズル | JPN | `00040000001bf500`
 Kid Icarus 3D Anime: <br>Thanatos Rising | USA | `00040000001bf600`
 I am an air traffic controller <br><br>AIRPORT HERO HAWAII | EUR | `00040000001bf700`
 사막의 서생결단! | KOR | `00040000001bf800`
 I am an air traffic controller <br><br>AIRPORT HERO NARITA | EUR | `00040000001bfa00`
+Metroid™: Samus Returns | EUR | `00040000001bfb00`
+すみっコぐらし　ここ、どこなんです？ | JPN | `00040000001bfd00`
 Ping Pong Trick Shot 2 | USA | `00040000001bfe00`
+Elminage Original | USA | `00040000001bff00`
 Drone Fight | USA | `00040000001c0000`
 Brave Dungeon | USA | `00040000001c0100`
 Mononoke Forest | EUR | `00040000001c0300`
@@ -1183,17 +1211,26 @@ Mononoke Forest | EUR | `00040000001c0300`
 Mysterious Stars 3D:<br><br>A Fairy Tale | USA | `00040000001c0800`
 Mysterious Stars 3D: Road To Idol | USA | `00040000001c0900`
 River City: Knights of Justice | USA | `00040000001c0d00`
+探偵 神宮寺三郎 横浜港連続殺人事件 | JPN | `00040000001c0e00`
 アライアンス・アライブ 体験版 | JPN | `00040000001c0f00`
 ゲキヤバランナーハバネロ | JPN | `00040000001c1000`
 マル合格！宅建士試験　平成29年度版 | JPN | `00040000001c1300`
+マル合格！社会福祉士試験　平成29年度版 | JPN | `00040000001c1400`
 マル合格！介護福祉士試験 平成29年度版 | JPN | `00040000001c1600`
 Of Mice And Sand | EUR | `00040000001c1700`
+スナックワールド トレジャラーズ | JPN | `00040000001c1800`
+レイトン ミステリージャーニー<br>カトリーエイルと大富豪の陰謀 | JPN | `00040000001c1900`
 Of Mice And Sand | USA | `00040000001c1a00`
 I am an air traffic controller <br><br>AIRPORT HERO OSAKA-KIX | EUR | `00040000001c1f00`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.012 ゴミひろいでキレイキレイじゃっっ!! | JPN | `00040000001c2800`
 アスディバインクロス | JPN | `00040000001c2900`
 アルケミックダンジョンズ | JPN | `00040000001c3200`
+マル合格！ケアマネジャー試験　平成29年度版 | JPN | `00040000001c3400`
 みんなでナンプレ | JPN | `00040000001c3500`
+ドラゴンクエスト | JPN | `00040000001c3700`
+ドラゴンクエストⅡ 悪霊の神々 | JPN | `00040000001c3800`
+ドラゴンクエストⅢ そして伝説へ… | JPN | `00040000001c3900`
+ドラゴンクエスト（無料版） | JPN | `00040000001c3a00`
 Mysterious Stars 3D: Road To Idol | EUR | `00040000001c3d00`
 Mysterious Stars 3D:<br><br>A Fairy Tale | EUR | `00040000001c3e00`
 I am an air traffic controller<br>AIRPORT HERO OSAKA-KIX | USA | `00040000001c3f00`
@@ -1205,11 +1242,28 @@ Asdivine Cross | USA | `00040000001c5000`
 エルミナージュⅢ<br>～暗黒の使徒と太陽の宮殿～ | JPN | `00040000001c5200`
 ラジアントヒストリア パーフェクトクロノロジー<br>特別体験版 | JPN | `00040000001c6100`
 Alchemic Dungeons | EUR | `00040000001c6400`
+Crystareino | EUR | `00040000001c6500`
+Pokémon Anti-Cheat | ALL | `00040000001c6700`
+파이어 엠블렘 Echoes<br>또 하나의 영웅왕 | KOR | `00040000001c6800`
 マイティガンヴォルト バースト | JPN | `00040000001c6900`
+Alchemic Dungeons | USA | `00040000001c6b00`
+Crystareino | USA | `00040000001c6c00`
+VoxelMaker | USA | `00040000001c6e00`
 うごくまんが デジコロ でんぢゃらすじーさん邪 Vol.013 じーさんの大発明じゃっっ!! | JPN | `00040000001c7200`
+うごくまんが デジコロ ケシカスくん Vol.013 オトナの遊びに挑戦! | JPN | `00040000001c7300`
 Metroid™: Samus Returns<br>Announcement Trailer | USA | `00040000001c7400`
 MIGHTY GUNVOLT BURST | EUR | `00040000001c7600`
 MIGHTY GUNVOLT BURST | USA | `00040000001c7700`
+Kid Tripp | USA | `00040000001c7b00`
+Parascientific Escape - Crossing at the Farthest Horizon | USA | `00040000001c7d00`
+Parascientific Escape Crossing<br><br>at the Farthest Horizon | EUR | `00040000001c7e00`
+Kid Tripp | EUR | `00040000001c8200`
+VoxelMaker | EUR | `00040000001c8300`
+お絵かきパズル Pic-a-Pix | JPN | `00040000001c9900`
+キッドトリップ RUN! | JPN | `00040000001c9b00`
+Little Adventure on the Prairie | EUR | `00040000001c9f00`
+MONSTER HUNTER STORIES™<br>Demo | USA | `00040000001cb800`
+Monster Hunter Stories™ Demo | EUR | `00040000001cb900`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1278,7 +1332,9 @@ Final Fight 2™ | USA | `000400000f704c00`
 Final Fight 3™ | USA | `000400000f704e00`
 ロマンシング サ・ガ | JPN | `000400000f705100`
 タクティクスオウガ | JPN | `000400000f705200`
+ブレス オブ ファイア 竜の戦士 | JPN | `000400000f705300`
 BREATH OF FIRE | USA | `000400000f705400`
+ブレス オブ ファイアⅡ 使命の子 | JPN | `000400000f705500`
 Breath of Fire II | USA | `000400000f705600`
 Pop'nツインビー | JPN | `000400000f705700`
 ドラゴンファング | JPN | `000400000f705900`
@@ -1289,6 +1345,7 @@ Futuridium EP Deluxe | EUR | `000400000f705e00`
 スーパーファミコンウォーズ | JPN | `000400000f706400`
 マリオのスーパーピクロス | JPN | `000400000f706500`
 Mario’s Super Picross™ | EUR | `000400000f706600`
+デモンズブレイゾン 魔界村 紋章編 | JPN | `000400000f706700`
 DEMON'S CREST™ | USA | `000400000f706800`
 Lifespeed | USA | `000400000f706900`
 Lifespeed | EUR | `000400000f706a00`
@@ -1297,10 +1354,19 @@ BlockForm | USA | `000400000f707000`
 BlockForm | EUR | `000400000f707100`
 BRICK RACE | USA | `000400000f707200`
 BRICK RACE | EUR | `000400000f707300`
+がんばれゴエモン2<br>奇天烈将軍マッギネス | JPN | `000400000f707400`
+ファイナルファンタジーIV | JPN | `000400000f707500`
+ファイナルファンタジーV | JPN | `000400000f707600`
+ファイナルファンタジーVI | JPN | `000400000f707700`
 Pixel Hunter | USA | `000400000f707800`
+ロマンシング サ・ガ2 | JPN | `000400000f707900`
+がんばれゴエモン3<br>獅子重禄兵衛のからくり卍固め | JPN | `000400000f707a00`
+悪魔城ドラキュラXX | JPN | `000400000f707b00`
 Castlevania Dracula X | USA | `000400000f707d00`
 Hyperlight EX | USA | `000400000f707f00`
 Hyperlight EX | EUR | `000400000f708100`
+ファミコン探偵倶楽部 PARTⅡ<br>うしろに立つ少女 | JPN | `000400000f708200`
+伝説のオウガバトル | JPN | `000400000f708300`
 Scoop'n Birds | USA | `000400000f708400`
 Pirate Pop Plus | EUR | `000400000f708500`
 Pirate Pop Plus | USA | `000400000f708600`
@@ -1345,6 +1411,7 @@ Breakout Defense | EUR | `000400000f70b200`
 Breakout Defense | USA | `000400000f70b300`
 Pinball Breakout | USA | `000400000f70b400`
 Infinite Golf | USA | `000400000f70b500`
+Infinite Golf | EUR | `000400000f70b600`
 FIFTEEN | USA | `000400000f70b900`
 Triple Breakout | EUR | `000400000f70ba00`
 DodgeBox | USA | `000400000f70bb00`
