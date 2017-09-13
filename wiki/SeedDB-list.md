@@ -1436,9 +1436,6 @@ GUIDE THE GHOST | EUR | `000400000f70d200`
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
 
-## Unknown titles
-Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
-
 Title ID | Name
 --- | ---
 000400000f70b600 | ???
