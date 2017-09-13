@@ -1,10 +1,10 @@
-This was last updated 7 September 2017.
+This was last updated 13 September 2017.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1416 seeds of known titles.
+This contains 1424 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -464,6 +464,7 @@ Family Fishing | EUR | `000400000017f600`
 ハコボーイ！　もうひとハコ | JPN | `000400000017f800`
 LEGO® Star Wars™: The Force Awakens | USA | `000400000017f900`
 Mini Golf Resort | USA | `000400000017fa00`
+Minecraft: New Nintendo 3DS Edition | JPN | `000400000017fd00`
 Angry Video Game<br>Nerd Adventures | EUR | `000400000017fe00`
 Mini Golf Resort | EUR | `000400000017ff00`
 Gunslugs 2 | EUR | `0004000000180000`
@@ -1061,6 +1062,7 @@ Word Search 10K | USA | `00040000001b2200`
 電車運転指令！ 東京湾編 | JPN | `00040000001b2300`
 世界樹と不思議のダンジョン2 | JPN | `00040000001b2500`
 쿠니오군 열혈 컴플리트 패미컴 편 | KOR | `00040000001b2600`
+YO-KAI WATCH® 2:<br><br>Psychic Specters | EUR | `00040000001b2900`
 Parascientific Escape <br><br> - Gear Detective | EUR | `00040000001b2b00`
 Terraria | KOR | `00040000001b3200`
 포치와! 요시 울리 월드 | KOR | `00040000001b3300`
@@ -1124,6 +1126,7 @@ MONSTER HUNTER XX™ \(日文版\) | TWN | `00040000001b8100`
 대개척시대 도시를 만들자 | KOR | `00040000001b8200`
 モンスターハンターダブルクロス<br>特別体験版 | JPN | `00040000001b8300`
 干物妹！うまるちゃん だらっとパズル | JPN | `00040000001b8600`
+Minecraft:<br>New Nintendo 3DS Edition | USA | `00040000001b8700`
 Dragon Sinker | USA | `00040000001b8800`
 Symphony of Eternity | USA | `00040000001b8900`
 Miitopia™: Casting Call | USA | `00040000001b8c00`
@@ -1164,6 +1167,7 @@ Go! Go! Kokopolo 3D | EUR | `00040000001bb700`
 プロ野球 ファミスタ レトロ | JPN | `00040000001bbb00`
 1000m ゾンビエスケープ！ | JPN | `00040000001bbc00`
 Blaster Master Zero | EUR | `00040000001bc300`
+Monster Hunter Stories™ | USA | `00040000001bc500`
 Monster Hunter Stories™ | EUR | `00040000001bc600`
 FIRE EMBLEM Echoes 另一位英雄王 \(中日版\) | TWN | `00040000001bc900`
 Culdcept Revolt | EUR | `00040000001bca00`
@@ -1214,6 +1218,7 @@ River City: Knights of Justice | USA | `00040000001c0d00`
 探偵 神宮寺三郎 横浜港連続殺人事件 | JPN | `00040000001c0e00`
 アライアンス・アライブ 体験版 | JPN | `00040000001c0f00`
 ゲキヤバランナーハバネロ | JPN | `00040000001c1000`
+マル合格！行政書士試験　平成29年度版 | JPN | `00040000001c1100`
 マル合格！宅建士試験　平成29年度版 | JPN | `00040000001c1300`
 マル合格！社会福祉士試験　平成29年度版 | JPN | `00040000001c1400`
 マル合格！介護福祉士試験 平成29年度版 | JPN | `00040000001c1600`
@@ -1240,6 +1245,7 @@ Asdivine Cross | EUR | `00040000001c4000`
 Crollors Game Pack | USA | `00040000001c4a00`
 Asdivine Cross | USA | `00040000001c5000`
 エルミナージュⅢ<br>～暗黒の使徒と太陽の宮殿～ | JPN | `00040000001c5200`
+Etrian Odyssey V: <br><br>Beyond the Myth | EUR | `00040000001c5300`
 ラジアントヒストリア パーフェクトクロノロジー<br>特別体験版 | JPN | `00040000001c6100`
 Alchemic Dungeons | EUR | `00040000001c6400`
 Crystareino | EUR | `00040000001c6500`
@@ -1322,6 +1328,7 @@ Street Fighter™ II Turbo:<br>Hyper Fighting | USA | `000400000f704100`
 Street Fighter™ Alpha 2 | USA | `000400000f704300`
 ひよこまみれ | JPN | `000400000f704400`
 Wind-up Knight 2 | EUR | `000400000f704500`
+Percy's Predicament Deluxe | USA | `000400000f704600`
 パネルでポン | JPN | `000400000f704700`
 ファイアーエムブレム 聖戦の系譜 | JPN | `000400000f704800`
 ロックマンX3 | JPN | `000400000f704900`
@@ -1424,6 +1431,10 @@ SWIPE | EUR | `000400000f70c300`
 TABLE TENNIS INFINITY | USA | `000400000f70c400`
 TABLE TENNIS INFINITY | EUR | `000400000f70c500`
 ママにゲーム隠された | JPN | `000400000f70c700`
+GUIDE THE GHOST | EUR | `000400000f70d200`
+
+## Unknown titles
+Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
