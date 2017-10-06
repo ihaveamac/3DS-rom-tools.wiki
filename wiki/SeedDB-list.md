@@ -4,7 +4,7 @@ This was last updated 13 September 2017.
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1424 seeds of known titles.
+This contains 1458 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -323,6 +323,20 @@ Pokémon™ Versione Gialla | ALL | `0004000000171e00`
 Gotcha Racing™ | EUR | `0004000000171f00`
 Xeodrifter | EUR | `0004000000172000`
 LEGO®ジュラシック･ワールド | JPN | `0004000000172200`
+ポケットモンスター 金 | ALL | `0004000000172300`
+ポケットモンスター 銀 | ALL | `0004000000172400`
+Pokémon™ Gold Version<br>\(English Version\) | ALL | `0004000000172600`
+Pokémon™ Silver Version<br>\(English Version\) | ALL | `0004000000172700`
+Pokémon™ Goldene Edition | ALL | `0004000000172900`
+Pokémon™ Silberne Edition | ALL | `0004000000172a00`
+Pokémon™ Gold Version<br>\(French Version\) | ALL | `0004000000172c00`
+Pokémon™ Silver Version<br>\(French Version\) | ALL | `0004000000172d00`
+Pokémon™ Gold Version<br>\(Spanish Version\) | ALL | `0004000000172f00`
+Pokémon™ Silver Version<br>\(Spanish Version\) | ALL | `0004000000173000`
+Pokémon™ Versione Oro | ALL | `0004000000173200`
+Pokémon™ Versione Argento | ALL | `0004000000173300`
+포켓몬스터 금 | ALL | `0004000000173500`
+포켓몬스터 은 | ALL | `0004000000173600`
 Stella Glow | USA | `0004000000173700`
 SAMURAI WARRIORS:<br>Chronicles 3 | EUR | `0004000000173b00`
 アドベンチャー・タイム<br>ネームレス王国の3人のプリンセス | JPN | `0004000000173c00`
@@ -707,6 +721,7 @@ Infinite Dunamis | USA | `0004000000194600`
 Pocket Card Jockey™ | USA | `0004000000194800`
 Pocket Card Jockey™ | EUR | `0004000000194900`
 Pocket Card Jockey | KOR | `0004000000194a00`
+マリオ＆ルイージRPG1 DX | JPN | `0004000000194b00`
 マジックハンマー | JPN | `0004000000194c00`
 くにおくん熱血コンプリート<br>ファミコン編 | JPN | `0004000000194e00`
 電車運転指令！ 東海道編 | JPN | `0004000000194f00`
@@ -1062,6 +1077,7 @@ Word Search 10K | USA | `00040000001b2200`
 電車運転指令！ 東京湾編 | JPN | `00040000001b2300`
 世界樹と不思議のダンジョン2 | JPN | `00040000001b2500`
 쿠니오군 열혈 컴플리트 패미컴 편 | KOR | `00040000001b2600`
+YO-KAI WATCH™ 2:<br><br>Psychic Specters | USA | `00040000001b2700`
 YO-KAI WATCH® 2:<br><br>Psychic Specters | EUR | `00040000001b2900`
 Parascientific Escape <br><br> - Gear Detective | EUR | `00040000001b2b00`
 Terraria | KOR | `00040000001b3200`
@@ -1131,6 +1147,8 @@ Dragon Sinker | USA | `00040000001b8800`
 Symphony of Eternity | USA | `00040000001b8900`
 Miitopia™: Casting Call | USA | `00040000001b8c00`
 Miitopia: Casting Call | EUR | `00040000001b8d00`
+Mario and Luigi™: Superstar Saga<br>+ Bowser’s Minions | USA | `00040000001b8f00`
+Mario & Luigi™: Superstar<br><br>Saga + Bowser's Minions | EUR | `00040000001b9000`
 Bit Dungeon Plus | USA | `00040000001b9200`
 Azure Striker Gunvolt:<br><br>The Anime | EUR | `00040000001b9400`
 Cooking Mama: Sweet Shop | EUR | `00040000001b9500`
@@ -1160,6 +1178,7 @@ Geronimo Stilton Vol. 5 | EUR | `00040000001bad00`
 RPG Maker Player | EUR | `00040000001bae00`
 うごくまんが デジコロ ケシカスくん<br>Vol.011 VS修正液 卓球対決 | JPN | `00040000001baf00`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.011 赤ちゃんはカワイイのじゃっっ!! | JPN | `00040000001bb000`
+Metroid™: Samus Returns | USA | `00040000001bb200`
 요괴워치 2 특별체험판 | KOR | `00040000001bb500`
 Go! Go! Kokopolo 3D | EUR | `00040000001bb700`
 ねこあつめ | JPN | `00040000001bb900`
@@ -1205,6 +1224,7 @@ I am an air traffic controller <br><br>AIRPORT HERO HAWAII | EUR | `00040000001b
 사막의 서생결단! | KOR | `00040000001bf800`
 I am an air traffic controller <br><br>AIRPORT HERO NARITA | EUR | `00040000001bfa00`
 Metroid™: Samus Returns | EUR | `00040000001bfb00`
+メトロイド サムスリターンズ | JPN | `00040000001bfc00`
 すみっコぐらし　ここ、どこなんです？ | JPN | `00040000001bfd00`
 Ping Pong Trick Shot 2 | USA | `00040000001bfe00`
 Elminage Original | USA | `00040000001bff00`
@@ -1244,6 +1264,7 @@ Asdivine Cross | EUR | `00040000001c4000`
 マルディタカスティーラ ドン・ラミロと呪われた大地 | JPN | `00040000001c4800`
 Crollors Game Pack | USA | `00040000001c4a00`
 Asdivine Cross | USA | `00040000001c5000`
+Etrian Odyssey V:<br>Beyond the Myth | USA | `00040000001c5100`
 エルミナージュⅢ<br>～暗黒の使徒と太陽の宮殿～ | JPN | `00040000001c5200`
 Etrian Odyssey V: <br><br>Beyond the Myth | EUR | `00040000001c5300`
 ラジアントヒストリア パーフェクトクロノロジー<br>特別体験版 | JPN | `00040000001c6100`
@@ -1260,14 +1281,18 @@ VoxelMaker | USA | `00040000001c6e00`
 Metroid™: Samus Returns<br>Announcement Trailer | USA | `00040000001c7400`
 MIGHTY GUNVOLT BURST | EUR | `00040000001c7600`
 MIGHTY GUNVOLT BURST | USA | `00040000001c7700`
+레이튼 미스터리 저니 : 일곱 대부호의 음모 | KOR | `00040000001c7900`
 Kid Tripp | USA | `00040000001c7b00`
 Parascientific Escape - Crossing at the Farthest Horizon | USA | `00040000001c7d00`
 Parascientific Escape Crossing<br><br>at the Farthest Horizon | EUR | `00040000001c7e00`
 Kid Tripp | EUR | `00040000001c8200`
 VoxelMaker | EUR | `00040000001c8300`
+Little Adventure on the Prairie | USA | `00040000001c9200`
 お絵かきパズル Pic-a-Pix | JPN | `00040000001c9900`
 キッドトリップ RUN! | JPN | `00040000001c9b00`
 Little Adventure on the Prairie | EUR | `00040000001c9f00`
+Layton's Mystery Journey™ | EUR | `00040000001ca800`
+LAYTON'S MYSTERY JOURNEY™<br>Katrielle and the Millionaires' Conspiracy | USA | `00040000001cb400`
 MONSTER HUNTER STORIES™<br>Demo | USA | `00040000001cb800`
 Monster Hunter Stories™ Demo | EUR | `00040000001cb900`
 Xenoblade \(영어\) | KOR | `000400000f700400`
@@ -1426,12 +1451,21 @@ Ascent of Kings | USA | `000400000f70bc00`
 Triple Breakout | USA | `000400000f70be00`
 Ascent of Kings | EUR | `000400000f70bf00`
 Stack 'em High | USA | `000400000f70c000`
+ファイアーエムブレム無双 | JPN | `000400000f70c100`
 SWIPE | USA | `000400000f70c200`
 SWIPE | EUR | `000400000f70c300`
 TABLE TENNIS INFINITY | USA | `000400000f70c400`
 TABLE TENNIS INFINITY | EUR | `000400000f70c500`
 ママにゲーム隠された | JPN | `000400000f70c700`
+Frutakia 2 | USA | `000400000f70c800`
 GUIDE THE GHOST | EUR | `000400000f70d200`
+GUIDE THE GHOST | USA | `000400000f70d400`
+36 Fragments of Midnight | USA | `000400000f70e300`
+密着対戦2048 | JPN | `000400000f70e600`
+密着対戦スピード | JPN | `000400000f70e700`
+Physical contact: 2048 | EUR | `000400000f70ec00`
+Physical Contact: Picture Place | EUR | `000400000f70ed00`
+36 Fragments of Midnight | EUR | `000400000f70f000`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
@@ -1443,3 +1477,4 @@ Title ID | Name
 00040000001c8200 | ???
 000400000019b000 | Yo-kai Watch 2 Bony Spirits
 000400000019b100 | Yo-kai Watch 2 Fleshy Souls
+00040000001b2800 | YO-KAI WATCH 2:<br>PSYCHIC SPECTERS
