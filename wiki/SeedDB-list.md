@@ -1,10 +1,10 @@
-This was last updated 6 October 2017.
+This was last updated 16 November 2017.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1458 seeds of known titles.
+This contains 1503 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -565,6 +565,8 @@ PET HOSPITAL | USA | `0004000000186f00`
 Monster Hunter Generations™ | USA | `0004000000187000`
 Johnny Dynamite | EUR | `0004000000187100`
 MY PETS | USA | `0004000000187200`
+Worcle Worlds | EUR | `0004000000187300`
+Worcle Worlds | USA | `0004000000187400`
 CREEPING TERROR | JPN | `0004000000187500`
 -CHASE- 未解決事件捜査課<br>～遠い記憶～ | JPN | `0004000000187600`
 ナゾのミニゲーム ちょいがえ | JPN | `0004000000187700`
@@ -830,6 +832,7 @@ Blasting Agent:<br>Ultimate Edition | USA | `000400000019f200`
 Polara | EUR | `000400000019f300`
 Polara | USA | `000400000019f400`
 STORY OF SEASONS:<br>Trio of Towns | USA | `000400000019f500`
+Girls Mode 4<br>スター☆スタイリスト | JPN | `000400000019f600`
 Professor Layton and the<br><br>Eternal Diva | EUR | `000400000019f900`
 Professor Layton und die<br><br>ewige Diva | EUR | `000400000019fb00`
 Professeur Layton et la<br>Diva éternelle | EUR | `000400000019fc00`
@@ -1075,6 +1078,7 @@ Sudoku Party | EUR | `00040000001b1f00`
 Sudoku Party | USA | `00040000001b2000`
 Word Search 10K | USA | `00040000001b2200`
 電車運転指令！ 東京湾編 | JPN | `00040000001b2300`
+真・女神転生 DEEP STRANGE JOURNEY | JPN | `00040000001b2400`
 世界樹と不思議のダンジョン2 | JPN | `00040000001b2500`
 쿠니오군 열혈 컴플리트 패미컴 편 | KOR | `00040000001b2600`
 YO-KAI WATCH™ 2:<br><br>Psychic Specters | USA | `00040000001b2700`
@@ -1106,6 +1110,8 @@ SEVERED-セヴァード- | JPN | `00040000001b4800`
 ゼルダの伝説 オーケストラ収録映像<br>大妖精のテーマ | JPN | `00040000001b4d00`
 Miitopia™ | USA | `00040000001b4e00`
 Miitopia™ | EUR | `00040000001b4f00`
+Pokémon Ultra Sun | ALL | `00040000001b5000`
+Pokémon Ultra Moon | ALL | `00040000001b5100`
 BYE-BYE BOXBOY!™ | USA | `00040000001b5300`
 BYE-BYE BOXBOY!™ | EUR | `00040000001b5400`
 Story of Seasons:<br>Trio of Towns | EUR | `00040000001b5500`
@@ -1194,6 +1200,7 @@ Drone Fight | EUR | `00040000001bcb00`
 おそ松さん ニート脱出スパイラル!! | JPN | `00040000001bcf00`
 Blaster Master Zero | USA | `00040000001bd000`
 Bingo Collection | USA | `00040000001bd100`
+Apollo Justice: Ace Attorney | USA | `00040000001bd200`
 Mononoke Forest | USA | `00040000001bd300`
 RPG Maker Player | USA | `00040000001bd400`
 RPG Maker Fes | USA | `00040000001bd500`
@@ -1247,8 +1254,13 @@ Of Mice And Sand | EUR | `00040000001c1700`
 レイトン ミステリージャーニー<br>カトリーエイルと大富豪の陰謀 | JPN | `00040000001c1900`
 Of Mice And Sand | USA | `00040000001c1a00`
 I am an air traffic controller <br><br>AIRPORT HERO OSAKA-KIX | EUR | `00040000001c1f00`
+Kirby™ Battle Royale | EUR | `00040000001c2100`
+Nintendo presents: <br><br>New Style Boutique™ 3 – Styling Star | EUR | `00040000001c2600`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.012 ゴミひろいでキレイキレイじゃっっ!! | JPN | `00040000001c2800`
 アスディバインクロス | JPN | `00040000001c2900`
+ミラクルちゅーんず！ ゲームでチューンアップ！ だプン！ | JPN | `00040000001c2d00`
+たまごっちのプチプチおみせっち～にんきのおみせあつめました～ | JPN | `00040000001c2e00`
+ケーキ屋さん物語　おいしいスイーツをつくろう！ | JPN | `00040000001c2f00`
 アルケミックダンジョンズ | JPN | `00040000001c3200`
 マル合格！ケアマネジャー試験　平成29年度版 | JPN | `00040000001c3400`
 みんなでナンプレ | JPN | `00040000001c3500`
@@ -1260,9 +1272,11 @@ Mysterious Stars 3D: Road To Idol | EUR | `00040000001c3d00`
 Mysterious Stars 3D:<br><br>A Fairy Tale | EUR | `00040000001c3e00`
 I am an air traffic controller<br>AIRPORT HERO OSAKA-KIX | USA | `00040000001c3f00`
 Asdivine Cross | EUR | `00040000001c4000`
+１２歳。とろけるパズル<br>ふたりのハーモニー | JPN | `00040000001c4600`
 ザ・ゲーム１５　Vol２ | JPN | `00040000001c4700`
 マルディタカスティーラ ドン・ラミロと呪われた大地 | JPN | `00040000001c4800`
 Crollors Game Pack | USA | `00040000001c4a00`
+Mario Party™: The Top 100 | USA | `00040000001c4e00`
 Asdivine Cross | USA | `00040000001c5000`
 Etrian Odyssey V:<br>Beyond the Myth | USA | `00040000001c5100`
 エルミナージュⅢ<br>～暗黒の使徒と太陽の宮殿～ | JPN | `00040000001c5200`
@@ -1288,13 +1302,29 @@ Parascientific Escape Crossing<br><br>at the Farthest Horizon | EUR | `000400000
 Kid Tripp | EUR | `00040000001c8200`
 VoxelMaker | EUR | `00040000001c8300`
 Little Adventure on the Prairie | USA | `00040000001c9200`
+空のフォークロア | JPN | `00040000001c9700`
+ゴー！ゴー！ココポロ3D | JPN | `00040000001c9800`
 お絵かきパズル Pic-a-Pix | JPN | `00040000001c9900`
+アイドルタイムプリパラ　夢オールスターライブ！ | JPN | `00040000001c9a00`
 キッドトリップ RUN! | JPN | `00040000001c9b00`
 Little Adventure on the Prairie | EUR | `00040000001c9f00`
+超人ベースボールスタジアム<br>熱血ストーリー版 | JPN | `00040000001ca100`
 Layton's Mystery Journey™ | EUR | `00040000001ca800`
+Kirby Battle Royale Demo | EUR | `00040000001cac00`
+Creeping Terror | EUR | `00040000001cb300`
 LAYTON'S MYSTERY JOURNEY™<br>Katrielle and the Millionaires' Conspiracy | USA | `00040000001cb400`
+Creeping Terror | USA | `00040000001cb600`
 MONSTER HUNTER STORIES™<br>Demo | USA | `00040000001cb800`
 Monster Hunter Stories™ Demo | EUR | `00040000001cb900`
+プリプリちぃちゃん!! プリプリ デコるーむ！ | JPN | `00040000001cc300`
+River City: Rival Showdown | USA | `00040000001cc600`
+Bonds of the Skies | USA | `00040000001cc700`
+Bonds of the Skies | EUR | `00040000001cc800`
+Hiding Out | USA | `00040000001cc900`
+Phil's Epic Fill-a-Pix Adventure | EUR | `00040000001ccb00`
+Phil's Epic Fill-a-Pix Adventure | USA | `00040000001ccf00`
+River City: Rival Showdown | EUR | `00040000001cd000`
+Hiding Out | EUR | `00040000001cd300`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1458,14 +1488,29 @@ TABLE TENNIS INFINITY | USA | `000400000f70c400`
 TABLE TENNIS INFINITY | EUR | `000400000f70c500`
 ママにゲーム隠された | JPN | `000400000f70c700`
 Frutakia 2 | USA | `000400000f70c800`
+Fire Emblem Warriors | USA | `000400000f70cc00`
+Fire Emblem Warriors™ | EUR | `000400000f70cd00`
+Fire Emblem Warriors \(영어\) | KOR | `000400000f70cf00`
+GALAXY BLASTER CODE RED | EUR | `000400000f70d100`
 GUIDE THE GHOST | EUR | `000400000f70d200`
 GUIDE THE GHOST | USA | `000400000f70d400`
+GALAXY BLASTER CODE RED | USA | `000400000f70d500`
+RTO | USA | `000400000f70d600`
+RTO | EUR | `000400000f70d700`
+Frutakia 2 | EUR | `000400000f70d900`
+Fire Emblem Warriors \(일본어\) | KOR | `000400000f70de00`
 36 Fragments of Midnight | USA | `000400000f70e300`
+密着対戦ピクプレ | JPN | `000400000f70e500`
 密着対戦2048 | JPN | `000400000f70e600`
 密着対戦スピード | JPN | `000400000f70e700`
+Physical Contact: SPEED | EUR | `000400000f70e800`
+Physical Contact: SPEED | USA | `000400000f70e900`
+Physical contact: 2048 | USA | `000400000f70ea00`
 Physical contact: 2048 | EUR | `000400000f70ec00`
 Physical Contact: Picture Place | EUR | `000400000f70ed00`
 36 Fragments of Midnight | EUR | `000400000f70f000`
+Halloween Night Archery | USA | `000400000f70f400`
+Halloween Night Archery | EUR | `000400000f70f500`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
