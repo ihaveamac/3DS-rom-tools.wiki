@@ -1,10 +1,10 @@
-This was last updated 16 November 2017.
+This was last updated 12 December 2017.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1503 seeds of known titles.
+This contains 1533 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -662,6 +662,7 @@ Dragon Quest® VIII:<br><br>Journey of the Cursed King | EUR | `000400000018f200
 Digger Dan DX | USA | `000400000018f300`
 Phoenix Wright: Ace Attorney<br>– Spirit of Justice | USA | `000400000018f400`
 The Battle Cats POP! | EUR | `000400000018f500`
+80'S OVERDRIVE | USA | `000400000018f600`
 Noitu Love: Devolution | USA | `000400000018f700`
 7th Dragon III Code: VFD | USA | `000400000018f800`
 Phoenix Wright: Ace Attorney - Spirit of Justice | KOR | `000400000018f900`
@@ -669,6 +670,7 @@ Phoenix Wright: Ace Attorney<br><br>Spirit of Justice | EUR | `000400000018fa00`
 Dan McFox: Head Hunter | EUR | `000400000018fb00`
 Dan McFox: Head Hunter | USA | `000400000018fc00`
 ～なりきりキッズ～<br>おしごとテーマパーク2ライト | JPN | `000400000018fd00`
+80'S OVERDRIVE | EUR | `000400000018ff00`
 Shift DX | USA | `0004000000190000`
 モンスターハンタークロス 特別体験版 | JPN | `0004000000190100`
 Ice Station Z | USA | `0004000000190300`
@@ -952,6 +954,7 @@ Plantera | EUR | `00040000001a8700`
 Legna Tactica | EUR | `00040000001a8800`
 CTR-N-AJZA | ALL | `00040000001a8900`
 CTR-N-AJ7A | ALL | `00040000001a8a00`
+カービィ バトルデラックス! | JPN | `00040000001a8b00`
 ニャニャントモリ | JPN | `00040000001a8c00`
 マーセナリーズサーガ3 | JPN | `00040000001a8e00`
 Plantera | USA | `00040000001a8f00`
@@ -963,6 +966,7 @@ PixelMaker | EUR | `00040000001a9800`
 Punch Club | EUR | `00040000001a9900`
 ディズニーアートアカデミー<br>特別体験版 | JPN | `00040000001a9a00`
 プリパラ めざめよ！女神のドレスデザイン | JPN | `00040000001aa100`
+進撃の巨人２～未来の座標～ | JPN | `00040000001aa200`
 セガ3D復刻アーカイブス3 FINAL STAGE | JPN | `00040000001aa300`
 ぐでたま おかわりいかがっすかー | JPN | `00040000001aa400`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.008 忘れ物に気をつけるのじゃっっ!! | JPN | `00040000001aa500`
@@ -1099,6 +1103,7 @@ Quiet, Please! | USA | `00040000001b3500`
 プロ野球 ファミスタ クライマックス | JPN | `00040000001b3f00`
 Fire Emblem™ Echoes:<br>Shadows of Valentia | USA | `00040000001b4000`
 Fire Emblem™ Echoes:<br><br>Shadows of Valentia | EUR | `00040000001b4100`
+Battleminerz | USA | `00040000001b4200`
 ドラゴンボールヒーローズ<br>アルティメットミッションＸ | JPN | `00040000001b4300`
 Butterfly<br><br>Inchworm Animation II | EUR | `00040000001b4400`
 アライアンス・アライブ | JPN | `00040000001b4500`
@@ -1166,6 +1171,7 @@ Geronimo Stilton Vol. 5 | EUR | `00040000001b9a00`
 Brave Dungeon | EUR | `00040000001b9b00`
 Cooking Mama: Sweet Shop | USA | `00040000001b9c00`
 RPG Maker Fes | EUR | `00040000001b9d00`
+逆転裁判4 | JPN | `00040000001b9e00`
 Geronimo Stilton Vol. 1 | EUR | `00040000001b9f00`
 Geronimo Stilton Vol. 2 | EUR | `00040000001ba000`
 Geronimo Stilton Vol. 3 | EUR | `00040000001ba100`
@@ -1191,6 +1197,9 @@ Go! Go! Kokopolo 3D | EUR | `00040000001bb700`
 ザ・ゲーム１５ | JPN | `00040000001bba00`
 プロ野球 ファミスタ レトロ | JPN | `00040000001bbb00`
 1000m ゾンビエスケープ！ | JPN | `00040000001bbc00`
+Apollo Justice: Ace Attorney | EUR | `00040000001bbd00`
+역전재판®4 / Apollo Justice™<br>Ace Attorney® | KOR | `00040000001bc100`
+逆轉裁判®4 / Apollo Justice® <br>Ace Attorney® \(日英版\) | TWN | `00040000001bc200`
 Blaster Master Zero | EUR | `00040000001bc300`
 Monster Hunter Stories™ | USA | `00040000001bc500`
 Monster Hunter Stories™ | EUR | `00040000001bc600`
@@ -1258,9 +1267,12 @@ Kirby™ Battle Royale | EUR | `00040000001c2100`
 Nintendo presents: <br><br>New Style Boutique™ 3 – Styling Star | EUR | `00040000001c2600`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.012 ゴミひろいでキレイキレイじゃっっ!! | JPN | `00040000001c2800`
 アスディバインクロス | JPN | `00040000001c2900`
+クレヨンしんちゃん 激アツ！おでんわ～るど大コン乱！！ | JPN | `00040000001c2c00`
 ミラクルちゅーんず！ ゲームでチューンアップ！ だプン！ | JPN | `00040000001c2d00`
 たまごっちのプチプチおみせっち～にんきのおみせあつめました～ | JPN | `00040000001c2e00`
 ケーキ屋さん物語　おいしいスイーツをつくろう！ | JPN | `00040000001c2f00`
+スイキャラ スイーツ学校へようこそ！ | JPN | `00040000001c3000`
+ベイブレードバースト ゴッド | JPN | `00040000001c3100`
 アルケミックダンジョンズ | JPN | `00040000001c3200`
 マル合格！ケアマネジャー試験　平成29年度版 | JPN | `00040000001c3400`
 みんなでナンプレ | JPN | `00040000001c3500`
@@ -1276,11 +1288,14 @@ Asdivine Cross | EUR | `00040000001c4000`
 ザ・ゲーム１５　Vol２ | JPN | `00040000001c4700`
 マルディタカスティーラ ドン・ラミロと呪われた大地 | JPN | `00040000001c4800`
 Crollors Game Pack | USA | `00040000001c4a00`
+Mario Party™: The Top 100 | EUR | `00040000001c4d00`
 Mario Party™: The Top 100 | USA | `00040000001c4e00`
 Asdivine Cross | USA | `00040000001c5000`
 Etrian Odyssey V:<br>Beyond the Myth | USA | `00040000001c5100`
 エルミナージュⅢ<br>～暗黒の使徒と太陽の宮殿～ | JPN | `00040000001c5200`
 Etrian Odyssey V: <br><br>Beyond the Myth | EUR | `00040000001c5300`
+Squareboy vs Bullies:<br><br>Arena Edition | EUR | `00040000001c5500`
+Squareboy vs Bullies:<br><br>Arena Edition | USA | `00040000001c5b00`
 ラジアントヒストリア パーフェクトクロノロジー<br>特別体験版 | JPN | `00040000001c6100`
 Alchemic Dungeons | EUR | `00040000001c6400`
 Crystareino | EUR | `00040000001c6500`
@@ -1316,7 +1331,9 @@ LAYTON'S MYSTERY JOURNEY™<br>Katrielle and the Millionaires' Conspiracy | USA 
 Creeping Terror | USA | `00040000001cb600`
 MONSTER HUNTER STORIES™<br>Demo | USA | `00040000001cb800`
 Monster Hunter Stories™ Demo | EUR | `00040000001cb900`
+Japanese Rail Sim 3D <br><br>Travel of Steam | EUR | `00040000001cbf00`
 プリプリちぃちゃん!! プリプリ デコるーむ！ | JPN | `00040000001cc300`
+Japanese Rail Sim 3D <br>Travel of Steam | USA | `00040000001cc500`
 River City: Rival Showdown | USA | `00040000001cc600`
 Bonds of the Skies | USA | `00040000001cc700`
 Bonds of the Skies | EUR | `00040000001cc800`
@@ -1325,6 +1342,10 @@ Phil's Epic Fill-a-Pix Adventure | EUR | `00040000001ccb00`
 Phil's Epic Fill-a-Pix Adventure | USA | `00040000001ccf00`
 River City: Rival Showdown | EUR | `00040000001cd000`
 Hiding Out | EUR | `00040000001cd300`
+The Legend of Dark Witch 3<br>Wisdom and Lunacy | USA | `00040000001cd600`
+うごくまんが デジコロ ケシカスくん<br>Vol.014 クセになるお宝探し!! | JPN | `00040000001cde00`
+PICROSS e8 | USA | `00040000001cf700`
+モザイクアート Fill-a-Pix | JPN | `00040000001cff00`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1499,6 +1520,8 @@ RTO | USA | `000400000f70d600`
 RTO | EUR | `000400000f70d700`
 Frutakia 2 | EUR | `000400000f70d900`
 Fire Emblem Warriors \(일본어\) | KOR | `000400000f70de00`
+Mom Hid My Game! | USA | `000400000f70e000`
+Mom Hid My Game! | EUR | `000400000f70e100`
 36 Fragments of Midnight | USA | `000400000f70e300`
 密着対戦ピクプレ | JPN | `000400000f70e500`
 密着対戦2048 | JPN | `000400000f70e600`
@@ -1506,11 +1529,18 @@ Fire Emblem Warriors \(일본어\) | KOR | `000400000f70de00`
 Physical Contact: SPEED | EUR | `000400000f70e800`
 Physical Contact: SPEED | USA | `000400000f70e900`
 Physical contact: 2048 | USA | `000400000f70ea00`
+Physical Contact: Picture Place | USA | `000400000f70eb00`
 Physical contact: 2048 | EUR | `000400000f70ec00`
 Physical Contact: Picture Place | EUR | `000400000f70ed00`
 36 Fragments of Midnight | EUR | `000400000f70f000`
 Halloween Night Archery | USA | `000400000f70f400`
 Halloween Night Archery | EUR | `000400000f70f500`
+Christmas Night Archery | EUR | `000400000f70f700`
+BLOK DROP CHAOS | EUR | `000400000f70f800`
+Breakout Defense 2 | EUR | `000400000f70f900`
+Breakout Defense 2 | USA | `000400000f70fa00`
+BLOK DROP CHAOS | USA | `000400000f70fb00`
+Christmas Night Archery | USA | `000400000f70fe00`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
@@ -1523,3 +1553,4 @@ Title ID | Name
 000400000019b000 | Yo-kai Watch 2 Bony Spirits
 000400000019b100 | Yo-kai Watch 2 Fleshy Souls
 00040000001b2800 | YO-KAI WATCH 2:<br>PSYCHIC SPECTERS
+00040000001c9d00 | ???
