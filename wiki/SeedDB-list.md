@@ -4,7 +4,7 @@ This was last updated 12 December 2017.
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1533 seeds of known titles.
+This contains 1557 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1096,6 +1096,7 @@ Quiet, Please! | USA | `00040000001b3500`
 こねこのいえ2<br>ヒミツの箱から飛び出た夢 | JPN | `00040000001b3700`
 ぐるみん3D | JPN | `00040000001b3800`
 シンフォニーオブエタニティ | JPN | `00040000001b3900`
+魔神少女 エピソード3 -勇者と愚者- | JPN | `00040000001b3a00`
 仮面ライダーあつめ | JPN | `00040000001b3b00`
 エルミナージュ Original<br>～闇の巫女と神々の指輪～ | JPN | `00040000001b3c00`
 うごくまんが デジコロ ケシカスくん<br>Vol.009 寒さを消す、あったカイロ！ | JPN | `00040000001b3d00`
@@ -1250,6 +1251,7 @@ Mononoke Forest | EUR | `00040000001c0300`
 うごくまんが デジコロ ケシカスくん Vol.012 ランドセルサバイバル！ | JPN | `00040000001c0700`
 Mysterious Stars 3D:<br><br>A Fairy Tale | USA | `00040000001c0800`
 Mysterious Stars 3D: Road To Idol | USA | `00040000001c0900`
+マリオパーティ100 <br>ミニゲームコレクション | JPN | `00040000001c0a00`
 River City: Knights of Justice | USA | `00040000001c0d00`
 探偵 神宮寺三郎 横浜港連続殺人事件 | JPN | `00040000001c0e00`
 アライアンス・アライブ 体験版 | JPN | `00040000001c0f00`
@@ -1264,9 +1266,12 @@ Of Mice And Sand | EUR | `00040000001c1700`
 Of Mice And Sand | USA | `00040000001c1a00`
 I am an air traffic controller <br><br>AIRPORT HERO OSAKA-KIX | EUR | `00040000001c1f00`
 Kirby™ Battle Royale | EUR | `00040000001c2100`
+Style Savvy: Styling Star | USA | `00040000001c2500`
 Nintendo presents: <br><br>New Style Boutique™ 3 – Styling Star | EUR | `00040000001c2600`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.012 ゴミひろいでキレイキレイじゃっっ!! | JPN | `00040000001c2800`
 アスディバインクロス | JPN | `00040000001c2900`
+メダロット クラシックス　カブトVer. | JPN | `00040000001c2a00`
+メダロット クラシックス　クワガタVer. | JPN | `00040000001c2b00`
 クレヨンしんちゃん 激アツ！おでんわ～るど大コン乱！！ | JPN | `00040000001c2c00`
 ミラクルちゅーんず！ ゲームでチューンアップ！ だプン！ | JPN | `00040000001c2d00`
 たまごっちのプチプチおみせっち～にんきのおみせあつめました～ | JPN | `00040000001c2e00`
@@ -1276,6 +1281,7 @@ Nintendo presents: <br><br>New Style Boutique™ 3 – Styling Star | EUR | `000
 アルケミックダンジョンズ | JPN | `00040000001c3200`
 マル合格！ケアマネジャー試験　平成29年度版 | JPN | `00040000001c3400`
 みんなでナンプレ | JPN | `00040000001c3500`
+Bit Dungeon+ | JPN | `00040000001c3600`
 ドラゴンクエスト | JPN | `00040000001c3700`
 ドラゴンクエストⅡ 悪霊の神々 | JPN | `00040000001c3800`
 ドラゴンクエストⅢ そして伝説へ… | JPN | `00040000001c3900`
@@ -1316,15 +1322,20 @@ Parascientific Escape - Crossing at the Farthest Horizon | USA | `00040000001c7d
 Parascientific Escape Crossing<br><br>at the Farthest Horizon | EUR | `00040000001c7e00`
 Kid Tripp | EUR | `00040000001c8200`
 VoxelMaker | EUR | `00040000001c8300`
+Radiant Historia: <br>Perfect Chronology | USA | `00040000001c8f00`
 Little Adventure on the Prairie | USA | `00040000001c9200`
+妖怪ウォッチバスターズ2 秘宝伝説バンバラヤー ソード | JPN | `00040000001c9400`
 空のフォークロア | JPN | `00040000001c9700`
 ゴー！ゴー！ココポロ3D | JPN | `00040000001c9800`
 お絵かきパズル Pic-a-Pix | JPN | `00040000001c9900`
 アイドルタイムプリパラ　夢オールスターライブ！ | JPN | `00040000001c9a00`
 キッドトリップ RUN! | JPN | `00040000001c9b00`
+妖怪ウォッチバスターズ2 秘宝伝説バンバラヤー マグナム | JPN | `00040000001c9c00`
+Battleminerz | EUR | `00040000001c9d00`
 Little Adventure on the Prairie | EUR | `00040000001c9f00`
 超人ベースボールスタジアム<br>熱血ストーリー版 | JPN | `00040000001ca100`
 Layton's Mystery Journey™ | EUR | `00040000001ca800`
+Kirby™ Battle Royale Demo | USA | `00040000001cab00`
 Kirby Battle Royale Demo | EUR | `00040000001cac00`
 Creeping Terror | EUR | `00040000001cb300`
 LAYTON'S MYSTERY JOURNEY™<br>Katrielle and the Millionaires' Conspiracy | USA | `00040000001cb400`
@@ -1332,7 +1343,9 @@ Creeping Terror | USA | `00040000001cb600`
 MONSTER HUNTER STORIES™<br>Demo | USA | `00040000001cb800`
 Monster Hunter Stories™ Demo | EUR | `00040000001cb900`
 Japanese Rail Sim 3D <br><br>Travel of Steam | EUR | `00040000001cbf00`
+マシンナイト | JPN | `00040000001cc200`
 プリプリちぃちゃん!! プリプリ デコるーむ！ | JPN | `00040000001cc300`
+牧場物語　ふたごの村＋ | JPN | `00040000001cc400`
 Japanese Rail Sim 3D <br>Travel of Steam | USA | `00040000001cc500`
 River City: Rival Showdown | USA | `00040000001cc600`
 Bonds of the Skies | USA | `00040000001cc700`
@@ -1342,10 +1355,18 @@ Phil's Epic Fill-a-Pix Adventure | EUR | `00040000001ccb00`
 Phil's Epic Fill-a-Pix Adventure | USA | `00040000001ccf00`
 River City: Rival Showdown | EUR | `00040000001cd000`
 Hiding Out | EUR | `00040000001cd300`
+The Legend of Dark Witch 3 | EUR | `00040000001cd500`
 The Legend of Dark Witch 3<br>Wisdom and Lunacy | USA | `00040000001cd600`
+うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.014 くりだせ必殺技じゃっっ!! | JPN | `00040000001cdd00`
 うごくまんが デジコロ ケシカスくん<br>Vol.014 クセになるお宝探し!! | JPN | `00040000001cde00`
+PICROSS e8 | EUR | `00040000001ce000`
 PICROSS e8 | USA | `00040000001cf700`
+ピクロスe8 | JPN | `00040000001cfd00`
 モザイクアート Fill-a-Pix | JPN | `00040000001cff00`
+Battleminerz | JPN | `00040000001d0900`
+魔女と勇者Ⅲ | JPN | `00040000001d0c00`
+Link-a-Pix Colour | EUR | `00040000001d0e00`
+Link-a-Pix Color | USA | `00040000001d1300`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1507,8 +1528,10 @@ SWIPE | USA | `000400000f70c200`
 SWIPE | EUR | `000400000f70c300`
 TABLE TENNIS INFINITY | USA | `000400000f70c400`
 TABLE TENNIS INFINITY | EUR | `000400000f70c500`
+Operation COBRA | USA | `000400000f70c600`
 ママにゲーム隠された | JPN | `000400000f70c700`
 Frutakia 2 | USA | `000400000f70c800`
+Raining Coins | USA | `000400000f70cb00`
 Fire Emblem Warriors | USA | `000400000f70cc00`
 Fire Emblem Warriors™ | EUR | `000400000f70cd00`
 Fire Emblem Warriors \(영어\) | KOR | `000400000f70cf00`
@@ -1519,6 +1542,7 @@ GALAXY BLASTER CODE RED | USA | `000400000f70d500`
 RTO | USA | `000400000f70d600`
 RTO | EUR | `000400000f70d700`
 Frutakia 2 | EUR | `000400000f70d900`
+Raining Coins | EUR | `000400000f70db00`
 Fire Emblem Warriors \(일본어\) | KOR | `000400000f70de00`
 Mom Hid My Game! | USA | `000400000f70e000`
 Mom Hid My Game! | EUR | `000400000f70e100`
