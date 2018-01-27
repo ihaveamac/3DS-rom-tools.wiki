@@ -1,10 +1,10 @@
-This was last updated 12 December 2017.
+This was last updated 27 January 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1557 seeds of known titles.
+This contains 1567 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -325,16 +325,22 @@ Xeodrifter | EUR | `0004000000172000`
 LEGO®ジュラシック･ワールド | JPN | `0004000000172200`
 ポケットモンスター 金 | ALL | `0004000000172300`
 ポケットモンスター 銀 | ALL | `0004000000172400`
+ポケットモンスター<br>クリスタルバージョン | ALL | `0004000000172500`
 Pokémon™ Gold Version<br>\(English Version\) | ALL | `0004000000172600`
 Pokémon™ Silver Version<br>\(English Version\) | ALL | `0004000000172700`
+Pokémon™ Crystal Version<br>\(English Version\) | ALL | `0004000000172800`
 Pokémon™ Goldene Edition | ALL | `0004000000172900`
 Pokémon™ Silberne Edition | ALL | `0004000000172a00`
+Pokémon™ - Kristall-Edition | ALL | `0004000000172b00`
 Pokémon™ Gold Version<br>\(French Version\) | ALL | `0004000000172c00`
 Pokémon™ Silver Version<br>\(French Version\) | ALL | `0004000000172d00`
+Pokémon™ Crystal Version<br>\(French Version\) | ALL | `0004000000172e00`
 Pokémon™ Gold Version<br>\(Spanish Version\) | ALL | `0004000000172f00`
 Pokémon™ Silver Version<br>\(Spanish Version\) | ALL | `0004000000173000`
+Pokémon™ Crystal Version<br>\(Spanish Version\) | ALL | `0004000000173100`
 Pokémon™ Versione Oro | ALL | `0004000000173200`
 Pokémon™ Versione Argento | ALL | `0004000000173300`
+Pokémon Versione Cristallo | ALL | `0004000000173400`
 포켓몬스터 금 | ALL | `0004000000173500`
 포켓몬스터 은 | ALL | `0004000000173600`
 Stella Glow | USA | `0004000000173700`
@@ -1265,6 +1271,7 @@ Of Mice And Sand | EUR | `00040000001c1700`
 レイトン ミステリージャーニー<br>カトリーエイルと大富豪の陰謀 | JPN | `00040000001c1900`
 Of Mice And Sand | USA | `00040000001c1a00`
 I am an air traffic controller <br><br>AIRPORT HERO OSAKA-KIX | EUR | `00040000001c1f00`
+Kirby™ Battle Royale | USA | `00040000001c2000`
 Kirby™ Battle Royale | EUR | `00040000001c2100`
 Style Savvy: Styling Star | USA | `00040000001c2500`
 Nintendo presents: <br><br>New Style Boutique™ 3 – Styling Star | EUR | `00040000001c2600`
@@ -1337,6 +1344,7 @@ Little Adventure on the Prairie | EUR | `00040000001c9f00`
 Layton's Mystery Journey™ | EUR | `00040000001ca800`
 Kirby™ Battle Royale Demo | USA | `00040000001cab00`
 Kirby Battle Royale Demo | EUR | `00040000001cac00`
+커비 배틀 디럭스! 체험판 | KOR | `00040000001cad00`
 Creeping Terror | EUR | `00040000001cb300`
 LAYTON'S MYSTERY JOURNEY™<br>Katrielle and the Millionaires' Conspiracy | USA | `00040000001cb400`
 Creeping Terror | USA | `00040000001cb600`
@@ -1565,16 +1573,21 @@ Breakout Defense 2 | EUR | `000400000f70f900`
 Breakout Defense 2 | USA | `000400000f70fa00`
 BLOK DROP CHAOS | USA | `000400000f70fb00`
 Christmas Night Archery | USA | `000400000f70fe00`
+ZIG ZAG GO | EUR | `000400000f710400`
+ZIG ZAG GO | USA | `000400000f710500`
 
 ## Unknown titles
-Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ).
+Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
 
 Title ID | Name
 --- | ---
 000400000f70b600 | ???
 0004000000176500 | The Legend of Zelda<br>May 22 2015 11 14 28
-00040000001c8200 | ???
+00040000001c8200 | Kid Tripp
 000400000019b000 | Yo-kai Watch 2 Bony Spirits
 000400000019b100 | Yo-kai Watch 2 Fleshy Souls
 00040000001b2800 | YO-KAI WATCH 2:<br>PSYCHIC SPECTERS
 00040000001c9d00 | ???
+00040000001bbf00 | ???
+00040000001cd900 | ???
+00040000001ce800 | ???
