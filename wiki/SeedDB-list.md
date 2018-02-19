@@ -1,10 +1,10 @@
-This was last updated 27 January 2018.
+This was last updated 19 February 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1567 seeds of known titles.
+This contains 1578 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1094,6 +1094,7 @@ Word Search 10K | USA | `00040000001b2200`
 YO-KAI WATCH™ 2:<br><br>Psychic Specters | USA | `00040000001b2700`
 YO-KAI WATCH® 2:<br><br>Psychic Specters | EUR | `00040000001b2900`
 Parascientific Escape <br><br> - Gear Detective | EUR | `00040000001b2b00`
+SteamWorld Dig 2 | USA | `00040000001b2d00`
 Terraria | KOR | `00040000001b3200`
 포치와! 요시 울리 월드 | KOR | `00040000001b3300`
 Quiet, Please! | EUR | `00040000001b3400`
@@ -1205,6 +1206,7 @@ Go! Go! Kokopolo 3D | EUR | `00040000001bb700`
 プロ野球 ファミスタ レトロ | JPN | `00040000001bbb00`
 1000m ゾンビエスケープ！ | JPN | `00040000001bbc00`
 Apollo Justice: Ace Attorney | EUR | `00040000001bbd00`
+SteamWorld Dig 2 | EUR | `00040000001bbf00`
 역전재판®4 / Apollo Justice™<br>Ace Attorney® | KOR | `00040000001bc100`
 逆轉裁判®4 / Apollo Justice® <br>Ace Attorney® \(日英版\) | TWN | `00040000001bc200`
 Blaster Master Zero | EUR | `00040000001bc300`
@@ -1342,6 +1344,7 @@ Battleminerz | EUR | `00040000001c9d00`
 Little Adventure on the Prairie | EUR | `00040000001c9f00`
 超人ベースボールスタジアム<br>熱血ストーリー版 | JPN | `00040000001ca100`
 Layton's Mystery Journey™ | EUR | `00040000001ca800`
+カービィ バトルデラックス! 特別体験版 | JPN | `00040000001caa00`
 Kirby™ Battle Royale Demo | USA | `00040000001cab00`
 Kirby Battle Royale Demo | EUR | `00040000001cac00`
 커비 배틀 디럭스! 체험판 | KOR | `00040000001cad00`
@@ -1360,17 +1363,22 @@ Bonds of the Skies | USA | `00040000001cc700`
 Bonds of the Skies | EUR | `00040000001cc800`
 Hiding Out | USA | `00040000001cc900`
 Phil's Epic Fill-a-Pix Adventure | EUR | `00040000001ccb00`
+The Alliance Alive | USA | `00040000001ccd00`
 Phil's Epic Fill-a-Pix Adventure | USA | `00040000001ccf00`
 River City: Rival Showdown | EUR | `00040000001cd000`
 Hiding Out | EUR | `00040000001cd300`
 The Legend of Dark Witch 3 | EUR | `00040000001cd500`
 The Legend of Dark Witch 3<br>Wisdom and Lunacy | USA | `00040000001cd600`
+Radiant Historia:<br><br>Perfect Chronology | EUR | `00040000001cd900`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.014 くりだせ必殺技じゃっっ!! | JPN | `00040000001cdd00`
 うごくまんが デジコロ ケシカスくん<br>Vol.014 クセになるお宝探し!! | JPN | `00040000001cde00`
 PICROSS e8 | EUR | `00040000001ce000`
+Machine Knight | EUR | `00040000001ce800`
 PICROSS e8 | USA | `00040000001cf700`
+Machine Knight | USA | `00040000001cf800`
 ピクロスe8 | JPN | `00040000001cfd00`
 モザイクアート Fill-a-Pix | JPN | `00040000001cff00`
+Fat Dragons | EUR | `00040000001d0300`
 Battleminerz | JPN | `00040000001d0900`
 魔女と勇者Ⅲ | JPN | `00040000001d0c00`
 Link-a-Pix Colour | EUR | `00040000001d0e00`
@@ -1572,7 +1580,10 @@ BLOK DROP CHAOS | EUR | `000400000f70f800`
 Breakout Defense 2 | EUR | `000400000f70f900`
 Breakout Defense 2 | USA | `000400000f70fa00`
 BLOK DROP CHAOS | USA | `000400000f70fb00`
+RTO 2 | EUR | `000400000f70fc00`
+RTO 2 | USA | `000400000f70fd00`
 Christmas Night Archery | USA | `000400000f70fe00`
+Now I know my ABCs 2 | USA | `000400000f710100`
 ZIG ZAG GO | EUR | `000400000f710400`
 ZIG ZAG GO | USA | `000400000f710500`
 
