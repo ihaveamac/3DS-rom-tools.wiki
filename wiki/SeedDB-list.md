@@ -1,10 +1,10 @@
-This was last updated 19 February 2018.
+This was last updated 5 April 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1578 seeds of known titles.
+This contains 1603 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -848,6 +848,7 @@ El profesor Layton y la<br>diva eterna | EUR | `000400000019fd00`
 Il professor Layton e<br>l'eterna Diva | EUR | `000400000019fe00`
 Professor Layton en de<br>eeuwige Diva | EUR | `000400000019ff00`
 みんなで!カービィハンターズＺ | JPN | `00040000001a0000`
+Dodge Club Pocket | USA | `00040000001a0200`
 スーパーマリオメーカー<br>for ニンテンドー3DS | JPN | `00040000001a0300`
 Super Mario Maker™<br>for Nintendo 3DS | USA | `00040000001a0400`
 Super Mario Maker™<br><br>for Nintendo 3DS | EUR | `00040000001a0500`
@@ -1241,6 +1242,7 @@ Japanese Rail Sim 3D<br>Journey in suburbs #2 | USA | `00040000001bed00`
 Anime Workshop | USA | `00040000001bef00`
 Cursed Castilla | USA | `00040000001bf000`
 Cursed Castilla | EUR | `00040000001bf100`
+Anime Workshop | EUR | `00040000001bf200`
 ドットアーティスト | JPN | `00040000001bf300`
 探偵 神宮寺三郎 GHOST OF THE DUSK | JPN | `00040000001bf400`
 少年アシベ　GO!GO!ゴマちゃん　キュ～トなゴマちゃんいっぱいパズル | JPN | `00040000001bf500`
@@ -1272,6 +1274,7 @@ Of Mice And Sand | EUR | `00040000001c1700`
 スナックワールド トレジャラーズ | JPN | `00040000001c1800`
 レイトン ミステリージャーニー<br>カトリーエイルと大富豪の陰謀 | JPN | `00040000001c1900`
 Of Mice And Sand | USA | `00040000001c1a00`
+Detective Pikachu | ALL | `00040000001c1e00`
 I am an air traffic controller <br><br>AIRPORT HERO OSAKA-KIX | EUR | `00040000001c1f00`
 Kirby™ Battle Royale | USA | `00040000001c2000`
 Kirby™ Battle Royale | EUR | `00040000001c2100`
@@ -1334,6 +1337,8 @@ VoxelMaker | EUR | `00040000001c8300`
 Radiant Historia: <br>Perfect Chronology | USA | `00040000001c8f00`
 Little Adventure on the Prairie | USA | `00040000001c9200`
 妖怪ウォッチバスターズ2 秘宝伝説バンバラヤー ソード | JPN | `00040000001c9400`
+美容師デビュー物語　トップスタイリストをめざそう！ | JPN | `00040000001c9500`
+わんニャンどうぶつ病院　ペットのお医者さんになろう！ | JPN | `00040000001c9600`
 空のフォークロア | JPN | `00040000001c9700`
 ゴー！ゴー！ココポロ3D | JPN | `00040000001c9800`
 お絵かきパズル Pic-a-Pix | JPN | `00040000001c9900`
@@ -1342,7 +1347,10 @@ Little Adventure on the Prairie | USA | `00040000001c9200`
 妖怪ウォッチバスターズ2 秘宝伝説バンバラヤー マグナム | JPN | `00040000001c9c00`
 Battleminerz | EUR | `00040000001c9d00`
 Little Adventure on the Prairie | EUR | `00040000001c9f00`
+ドラえもん のび太の宝島 | JPN | `00040000001ca000`
 超人ベースボールスタジアム<br>熱血ストーリー版 | JPN | `00040000001ca100`
+爆釣バーハンター | JPN | `00040000001ca200`
+フューチャーカード バディファイト<br>誕生！オレたちの最強バディ！ | JPN | `00040000001ca400`
 Layton's Mystery Journey™ | EUR | `00040000001ca800`
 カービィ バトルデラックス! 特別体験版 | JPN | `00040000001caa00`
 Kirby™ Battle Royale Demo | USA | `00040000001cab00`
@@ -1374,15 +1382,27 @@ Radiant Historia:<br><br>Perfect Chronology | EUR | `00040000001cd900`
 うごくまんが デジコロ ケシカスくん<br>Vol.014 クセになるお宝探し!! | JPN | `00040000001cde00`
 PICROSS e8 | EUR | `00040000001ce000`
 Machine Knight | EUR | `00040000001ce800`
+The Alliance Alive | EUR | `00040000001cf500`
 PICROSS e8 | USA | `00040000001cf700`
 Machine Knight | USA | `00040000001cf800`
+Fat Dragons | USA | `00040000001cfa00`
 ピクロスe8 | JPN | `00040000001cfd00`
 モザイクアート Fill-a-Pix | JPN | `00040000001cff00`
+ザ・デッドヒートブレイカーズ 体験版 | JPN | `00040000001d0000`
+WAKU WAKU SWEETS:<br><br>Happy Sweets Making | USA | `00040000001d0100`
 Fat Dragons | EUR | `00040000001d0300`
+WAKU WAKU SWEETS:<br><br>Happy Sweets Making | EUR | `00040000001d0400`
 Battleminerz | JPN | `00040000001d0900`
 魔女と勇者Ⅲ | JPN | `00040000001d0c00`
 Link-a-Pix Colour | EUR | `00040000001d0e00`
+かわいいペットとくらそう！　わんニャン＆アイドルアニマル | JPN | `00040000001d0f00`
+Witch & Hero 3 | USA | `00040000001d1100`
 Link-a-Pix Color | USA | `00040000001d1300`
+リンク絵 Link-a-Pix | JPN | `00040000001d1700`
+Witch & Hero 3 | EUR | `00040000001d1d00`
+うごくまんが デジコロ ケシカスくん<br>Vol.015 究極の心理戦！ババァ抜き開始！！ | JPN | `00040000001d2100`
+Detective Pikachu™<br><br>Special Demo | ALL | `00040000001d2900`
+80's OVERDRIVE | JPN | `00040000001d2b00`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1573,6 +1593,7 @@ Physical Contact: Picture Place | USA | `000400000f70eb00`
 Physical contact: 2048 | EUR | `000400000f70ec00`
 Physical Contact: Picture Place | EUR | `000400000f70ed00`
 36 Fragments of Midnight | EUR | `000400000f70f000`
+Alter World | USA | `000400000f70f300`
 Halloween Night Archery | USA | `000400000f70f400`
 Halloween Night Archery | EUR | `000400000f70f500`
 Christmas Night Archery | EUR | `000400000f70f700`
@@ -1584,8 +1605,12 @@ RTO 2 | EUR | `000400000f70fc00`
 RTO 2 | USA | `000400000f70fd00`
 Christmas Night Archery | USA | `000400000f70fe00`
 Now I know my ABCs 2 | USA | `000400000f710100`
+Cycle of Eternity:<br><br>Space Anomaly | EUR | `000400000f710200`
+BRICK THRU | EUR | `000400000f710300`
 ZIG ZAG GO | EUR | `000400000f710400`
 ZIG ZAG GO | USA | `000400000f710500`
+BRICK THRU | USA | `000400000f710600`
+Back in 199564 | JPN | `000400000f710900`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
