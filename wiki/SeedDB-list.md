@@ -1,10 +1,10 @@
-This was last updated 5 April 2018.
+This was last updated 3 June 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1603 seeds of known titles.
+This contains 1628 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1126,6 +1126,7 @@ Miitopia™ | USA | `00040000001b4e00`
 Miitopia™ | EUR | `00040000001b4f00`
 Pokémon Ultra Sun | ALL | `00040000001b5000`
 Pokémon Ultra Moon | ALL | `00040000001b5100`
+Dodge Club Pocket | EUR | `00040000001b5200`
 BYE-BYE BOXBOY!™ | USA | `00040000001b5300`
 BYE-BYE BOXBOY!™ | EUR | `00040000001b5400`
 Story of Seasons:<br>Trio of Towns | EUR | `00040000001b5500`
@@ -1274,6 +1275,7 @@ Of Mice And Sand | EUR | `00040000001c1700`
 スナックワールド トレジャラーズ | JPN | `00040000001c1800`
 レイトン ミステリージャーニー<br>カトリーエイルと大富豪の陰謀 | JPN | `00040000001c1900`
 Of Mice And Sand | USA | `00040000001c1a00`
+Sushi Striker™:<br><br>The Way of Sushido | EUR | `00040000001c1d00`
 Detective Pikachu | ALL | `00040000001c1e00`
 I am an air traffic controller <br><br>AIRPORT HERO OSAKA-KIX | EUR | `00040000001c1f00`
 Kirby™ Battle Royale | USA | `00040000001c2000`
@@ -1305,9 +1307,11 @@ Asdivine Cross | EUR | `00040000001c4000`
 １２歳。とろけるパズル<br>ふたりのハーモニー | JPN | `00040000001c4600`
 ザ・ゲーム１５　Vol２ | JPN | `00040000001c4700`
 マルディタカスティーラ ドン・ラミロと呪われた大地 | JPN | `00040000001c4800`
+ザ・デッドヒートブレイカーズ | JPN | `00040000001c4900`
 Crollors Game Pack | USA | `00040000001c4a00`
 Mario Party™: The Top 100 | EUR | `00040000001c4d00`
 Mario Party™: The Top 100 | USA | `00040000001c4e00`
+마리오&루이지 RPG 1 DX | KOR | `00040000001c4f00`
 Asdivine Cross | USA | `00040000001c5000`
 Etrian Odyssey V:<br>Beyond the Myth | USA | `00040000001c5100`
 エルミナージュⅢ<br>～暗黒の使徒と太陽の宮殿～ | JPN | `00040000001c5200`
@@ -1374,6 +1378,7 @@ Phil's Epic Fill-a-Pix Adventure | EUR | `00040000001ccb00`
 The Alliance Alive | USA | `00040000001ccd00`
 Phil's Epic Fill-a-Pix Adventure | USA | `00040000001ccf00`
 River City: Rival Showdown | EUR | `00040000001cd000`
+Shin Megami Tensei:<br><br>Strange Journey Redux | USA | `00040000001cd200`
 Hiding Out | EUR | `00040000001cd300`
 The Legend of Dark Witch 3 | EUR | `00040000001cd500`
 The Legend of Dark Witch 3<br>Wisdom and Lunacy | USA | `00040000001cd600`
@@ -1381,12 +1386,16 @@ Radiant Historia:<br><br>Perfect Chronology | EUR | `00040000001cd900`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.014 くりだせ必殺技じゃっっ!! | JPN | `00040000001cdd00`
 うごくまんが デジコロ ケシカスくん<br>Vol.014 クセになるお宝探し!! | JPN | `00040000001cde00`
 PICROSS e8 | EUR | `00040000001ce000`
+Shin Megami Tensei: <br><br>Strange Journey Redux | EUR | `00040000001ce100`
 Machine Knight | EUR | `00040000001ce800`
+Dillon’s Dead-Heat Breakers™ | USA | `00040000001cf300`
+Dillon's Dead-Heat Breakers™ | EUR | `00040000001cf400`
 The Alliance Alive | EUR | `00040000001cf500`
 PICROSS e8 | USA | `00040000001cf700`
 Machine Knight | USA | `00040000001cf800`
 Fat Dragons | USA | `00040000001cfa00`
 ピクロスe8 | JPN | `00040000001cfd00`
+たのしく・おもしろく 漢検小学生 | JPN | `00040000001cfe00`
 モザイクアート Fill-a-Pix | JPN | `00040000001cff00`
 ザ・デッドヒートブレイカーズ 体験版 | JPN | `00040000001d0000`
 WAKU WAKU SWEETS:<br><br>Happy Sweets Making | USA | `00040000001d0100`
@@ -1401,8 +1410,19 @@ Link-a-Pix Color | USA | `00040000001d1300`
 リンク絵 Link-a-Pix | JPN | `00040000001d1700`
 Witch & Hero 3 | EUR | `00040000001d1d00`
 うごくまんが デジコロ ケシカスくん<br>Vol.015 究極の心理戦！ババァ抜き開始！！ | JPN | `00040000001d2100`
+ドラゴンラピス | JPN | `00040000001d2300`
 Detective Pikachu™<br><br>Special Demo | ALL | `00040000001d2900`
+サンリオキャラクターズピクロス | JPN | `00040000001d2a00`
 80's OVERDRIVE | JPN | `00040000001d2b00`
+Block-a-Pix Colour | EUR | `00040000001d2c00`
+Dragon Lapis | EUR | `00040000001d2f00`
+Block-a-Pix Color | USA | `00040000001d3000`
+Dragon Lapis | USA | `00040000001d3500`
+Rainbow Snake | EUR | `00040000001d3800`
+Bloodstained: Curse of the Moon | JPN | `00040000001d3a00`
+Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
+Rainbow Snake | USA | `00040000001d3f00`
+Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1579,6 +1599,7 @@ RTO | USA | `000400000f70d600`
 RTO | EUR | `000400000f70d700`
 Frutakia 2 | EUR | `000400000f70d900`
 Raining Coins | EUR | `000400000f70db00`
+Zeus Quests Remastered<br><br>Anagenissis of Gaia | EUR | `000400000f70dc00`
 Fire Emblem Warriors \(일본어\) | KOR | `000400000f70de00`
 Mom Hid My Game! | USA | `000400000f70e000`
 Mom Hid My Game! | EUR | `000400000f70e100`
@@ -1604,6 +1625,7 @@ BLOK DROP CHAOS | USA | `000400000f70fb00`
 RTO 2 | EUR | `000400000f70fc00`
 RTO 2 | USA | `000400000f70fd00`
 Christmas Night Archery | USA | `000400000f70fe00`
+Cycle of Eternity: Space Anomaly | USA | `000400000f710000`
 Now I know my ABCs 2 | USA | `000400000f710100`
 Cycle of Eternity:<br><br>Space Anomaly | EUR | `000400000f710200`
 BRICK THRU | EUR | `000400000f710300`
@@ -1611,6 +1633,9 @@ ZIG ZAG GO | EUR | `000400000f710400`
 ZIG ZAG GO | USA | `000400000f710500`
 BRICK THRU | USA | `000400000f710600`
 Back in 199564 | JPN | `000400000f710900`
+3D Retro Dungeon<br><br>Puzzle Challenge | USA | `000400000f710a00`
+UP UP BOT | USA | `000400000f711000`
+Storm Chaser - Tornado Alley | USA | `000400000f711400`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
