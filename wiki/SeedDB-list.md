@@ -1,10 +1,10 @@
-This was last updated 3 June 2018.
+This was last updated 5 July 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1628 seeds of known titles.
+This contains 1641 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -748,6 +748,7 @@ The Mysterious<br>Murasame Castle | KOR | `0004000000196000`
 Dr. Mario | KOR | `0004000000196100`
 Style Savvy™: Fashion Forward | USA | `0004000000196500`
 WordsUp! Academy | EUR | `0004000000196600`
+超回転 寿司ストライカー <br>The Way of Sushido | JPN | `0004000000196700`
 Infinite Dunamis | EUR | `0004000000196800`
 ショベルナイト | JPN | `0004000000196900`
 Azure Striker GUNVOLT 2 | USA | `0004000000196a00`
@@ -832,6 +833,7 @@ Pixel Paint | USA | `000400000019e400`
 Blasting Agent: Ultimate Edition | EUR | `000400000019e500`
 デンジャーロード | JPN | `000400000019e900`
 燃えろ！！プロ野球2016 | JPN | `000400000019ea00`
+dreeps：アラームプレイングゲーム | JPN | `000400000019eb00`
 RPGツクール フェス プレイヤー | JPN | `000400000019ed00`
 マイティースイッチフォース! 2 | JPN | `000400000019ee00`
 Monster Hunter™ Generations:<br><br>Demo | EUR | `000400000019ef00`
@@ -1275,6 +1277,7 @@ Of Mice And Sand | EUR | `00040000001c1700`
 スナックワールド トレジャラーズ | JPN | `00040000001c1800`
 レイトン ミステリージャーニー<br>カトリーエイルと大富豪の陰謀 | JPN | `00040000001c1900`
 Of Mice And Sand | USA | `00040000001c1a00`
+Sushi Striker™: The Way of Sushido | USA | `00040000001c1c00`
 Sushi Striker™:<br><br>The Way of Sushido | EUR | `00040000001c1d00`
 Detective Pikachu | ALL | `00040000001c1e00`
 I am an air traffic controller <br><br>AIRPORT HERO OSAKA-KIX | EUR | `00040000001c1f00`
@@ -1360,6 +1363,7 @@ Layton's Mystery Journey™ | EUR | `00040000001ca800`
 Kirby™ Battle Royale Demo | USA | `00040000001cab00`
 Kirby Battle Royale Demo | EUR | `00040000001cac00`
 커비 배틀 디럭스! 체험판 | KOR | `00040000001cad00`
+Captain Toad™: <br><br>Treasure Tracker | EUR | `00040000001cb200`
 Creeping Terror | EUR | `00040000001cb300`
 LAYTON'S MYSTERY JOURNEY™<br>Katrielle and the Millionaires' Conspiracy | USA | `00040000001cb400`
 Creeping Terror | USA | `00040000001cb600`
@@ -1401,6 +1405,7 @@ Fat Dragons | USA | `00040000001cfa00`
 WAKU WAKU SWEETS:<br><br>Happy Sweets Making | USA | `00040000001d0100`
 Fat Dragons | EUR | `00040000001d0300`
 WAKU WAKU SWEETS:<br><br>Happy Sweets Making | EUR | `00040000001d0400`
+Thorium Wars:<br><br>Attack of the Skyfighter | EUR | `00040000001d0700`
 Battleminerz | JPN | `00040000001d0900`
 魔女と勇者Ⅲ | JPN | `00040000001d0c00`
 Link-a-Pix Colour | EUR | `00040000001d0e00`
@@ -1417,12 +1422,14 @@ Detective Pikachu™<br><br>Special Demo | ALL | `00040000001d2900`
 Block-a-Pix Colour | EUR | `00040000001d2c00`
 Dragon Lapis | EUR | `00040000001d2f00`
 Block-a-Pix Color | USA | `00040000001d3000`
+Sanrio characters Picross | EUR | `00040000001d3100`
 Dragon Lapis | USA | `00040000001d3500`
 Rainbow Snake | EUR | `00040000001d3800`
 Bloodstained: Curse of the Moon | JPN | `00040000001d3a00`
 Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
 Rainbow Snake | USA | `00040000001d3f00`
 Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
+WarioWare™ Gold Demo | ALL | `00040000001d4500`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1587,6 +1594,7 @@ TABLE TENNIS INFINITY | EUR | `000400000f70c500`
 Operation COBRA | USA | `000400000f70c600`
 ママにゲーム隠された | JPN | `000400000f70c700`
 Frutakia 2 | USA | `000400000f70c800`
+Zeus Quest Remastered | USA | `000400000f70ca00`
 Raining Coins | USA | `000400000f70cb00`
 Fire Emblem Warriors | USA | `000400000f70cc00`
 Fire Emblem Warriors™ | EUR | `000400000f70cd00`
@@ -1634,8 +1642,13 @@ ZIG ZAG GO | USA | `000400000f710500`
 BRICK THRU | USA | `000400000f710600`
 Back in 199564 | JPN | `000400000f710900`
 3D Retro Dungeon<br><br>Puzzle Challenge | USA | `000400000f710a00`
+I.F.O | USA | `000400000f710c00`
+UP UP BOT | EUR | `000400000f710d00`
+I.F.O | EUR | `000400000f710e00`
 UP UP BOT | USA | `000400000f711000`
+Games for Toddlers 2 | USA | `000400000f711300`
 Storm Chaser - Tornado Alley | USA | `000400000f711400`
+PENGUIN HOP | USA | `000400000f711900`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
