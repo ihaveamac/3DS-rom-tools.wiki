@@ -4,7 +4,7 @@ This was last updated 5 July 2018.
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1641 seeds of known titles.
+This contains 1648 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1363,6 +1363,8 @@ Layton's Mystery Journey™ | EUR | `00040000001ca800`
 Kirby™ Battle Royale Demo | USA | `00040000001cab00`
 Kirby Battle Royale Demo | EUR | `00040000001cac00`
 커비 배틀 디럭스! 체험판 | KOR | `00040000001cad00`
+進め！キノピオ隊長 | JPN | `00040000001cb000`
+Captain Toad™: <br><br>Treasure Tracker | USA | `00040000001cb100`
 Captain Toad™: <br><br>Treasure Tracker | EUR | `00040000001cb200`
 Creeping Terror | EUR | `00040000001cb300`
 LAYTON'S MYSTERY JOURNEY™<br>Katrielle and the Millionaires' Conspiracy | USA | `00040000001cb400`
@@ -1405,6 +1407,7 @@ Fat Dragons | USA | `00040000001cfa00`
 WAKU WAKU SWEETS:<br><br>Happy Sweets Making | USA | `00040000001d0100`
 Fat Dragons | EUR | `00040000001d0300`
 WAKU WAKU SWEETS:<br><br>Happy Sweets Making | EUR | `00040000001d0400`
+Smash Bowling 3D | EUR | `00040000001d0500`
 Thorium Wars:<br><br>Attack of the Skyfighter | EUR | `00040000001d0700`
 Battleminerz | JPN | `00040000001d0900`
 魔女と勇者Ⅲ | JPN | `00040000001d0c00`
@@ -1413,6 +1416,7 @@ Link-a-Pix Colour | EUR | `00040000001d0e00`
 Witch & Hero 3 | USA | `00040000001d1100`
 Link-a-Pix Color | USA | `00040000001d1300`
 リンク絵 Link-a-Pix | JPN | `00040000001d1700`
+WarioWare™ Gold | ALL | `00040000001d1c00`
 Witch & Hero 3 | EUR | `00040000001d1d00`
 うごくまんが デジコロ ケシカスくん<br>Vol.015 究極の心理戦！ババァ抜き開始！！ | JPN | `00040000001d2100`
 ドラゴンラピス | JPN | `00040000001d2300`
@@ -1423,6 +1427,7 @@ Block-a-Pix Colour | EUR | `00040000001d2c00`
 Dragon Lapis | EUR | `00040000001d2f00`
 Block-a-Pix Color | USA | `00040000001d3000`
 Sanrio characters Picross | EUR | `00040000001d3100`
+Sanrio characters Picross | USA | `00040000001d3400`
 Dragon Lapis | USA | `00040000001d3500`
 Rainbow Snake | EUR | `00040000001d3800`
 Bloodstained: Curse of the Moon | JPN | `00040000001d3a00`
@@ -1430,6 +1435,7 @@ Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
 Rainbow Snake | USA | `00040000001d3f00`
 Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
 WarioWare™ Gold Demo | ALL | `00040000001d4500`
+イナズマイレブン for ニンテンドー3DS | JPN | `00040000001d5500`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1649,6 +1655,7 @@ UP UP BOT | USA | `000400000f711000`
 Games for Toddlers 2 | USA | `000400000f711300`
 Storm Chaser - Tornado Alley | USA | `000400000f711400`
 PENGUIN HOP | USA | `000400000f711900`
+RTO 3 | USA | `000400000f712000`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
@@ -1665,3 +1672,4 @@ Title ID | Name
 00040000001bbf00 | ???
 00040000001cd900 | ???
 00040000001ce800 | ???
+000400000017ca00 | ???
