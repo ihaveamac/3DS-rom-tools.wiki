@@ -1,10 +1,4 @@
-This was last updated 5 July 2018.
-
-[Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
-
-You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
-
-This contains 1648 seeds of known titles.
+This contains 1659 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1320,6 +1314,7 @@ Etrian Odyssey V:<br>Beyond the Myth | USA | `00040000001c5100`
 エルミナージュⅢ<br>～暗黒の使徒と太陽の宮殿～ | JPN | `00040000001c5200`
 Etrian Odyssey V: <br><br>Beyond the Myth | EUR | `00040000001c5300`
 Squareboy vs Bullies:<br><br>Arena Edition | EUR | `00040000001c5500`
+Hey! PIKMIN\(헤이! 피크민\) | KOR | `00040000001c5600`
 Squareboy vs Bullies:<br><br>Arena Edition | USA | `00040000001c5b00`
 ラジアントヒストリア パーフェクトクロノロジー<br>特別体験版 | JPN | `00040000001c6100`
 Alchemic Dungeons | EUR | `00040000001c6400`
@@ -1357,6 +1352,7 @@ Little Adventure on the Prairie | EUR | `00040000001c9f00`
 ドラえもん のび太の宝島 | JPN | `00040000001ca000`
 超人ベースボールスタジアム<br>熱血ストーリー版 | JPN | `00040000001ca100`
 爆釣バーハンター | JPN | `00040000001ca200`
+世界樹の迷宮X（クロス） | JPN | `00040000001ca300`
 フューチャーカード バディファイト<br>誕生！オレたちの最強バディ！ | JPN | `00040000001ca400`
 Layton's Mystery Journey™ | EUR | `00040000001ca800`
 カービィ バトルデラックス! 特別体験版 | JPN | `00040000001caa00`
@@ -1394,6 +1390,8 @@ Radiant Historia:<br><br>Perfect Chronology | EUR | `00040000001cd900`
 PICROSS e8 | EUR | `00040000001ce000`
 Shin Megami Tensei: <br><br>Strange Journey Redux | EUR | `00040000001ce100`
 Machine Knight | EUR | `00040000001ce800`
+YO-KAI WATCH BLASTERS®:<br><br>Red Cat Corps | EUR | `00040000001cec00`
+YO-KAI WATCH BLASTERS®: <br><br>White Dog Squad | EUR | `00040000001cf000`
 Dillon’s Dead-Heat Breakers™ | USA | `00040000001cf300`
 Dillon's Dead-Heat Breakers™ | EUR | `00040000001cf400`
 The Alliance Alive | EUR | `00040000001cf500`
@@ -1408,6 +1406,7 @@ WAKU WAKU SWEETS:<br><br>Happy Sweets Making | USA | `00040000001d0100`
 Fat Dragons | EUR | `00040000001d0300`
 WAKU WAKU SWEETS:<br><br>Happy Sweets Making | EUR | `00040000001d0400`
 Smash Bowling 3D | EUR | `00040000001d0500`
+Big Bass Arcade: No Limit | EUR | `00040000001d0600`
 Thorium Wars:<br><br>Attack of the Skyfighter | EUR | `00040000001d0700`
 Battleminerz | JPN | `00040000001d0900`
 魔女と勇者Ⅲ | JPN | `00040000001d0c00`
@@ -1420,6 +1419,8 @@ WarioWare™ Gold | ALL | `00040000001d1c00`
 Witch & Hero 3 | EUR | `00040000001d1d00`
 うごくまんが デジコロ ケシカスくん<br>Vol.015 究極の心理戦！ババァ抜き開始！！ | JPN | `00040000001d2100`
 ドラゴンラピス | JPN | `00040000001d2300`
+MH Gen U Save Data<br><br>Transfer App | EUR | `00040000001d2400`
+MONSTER HUNTER GENERATIONS ULTIMATE™ <br><br>Save Data Transfer App | USA | `00040000001d2500`
 Detective Pikachu™<br><br>Special Demo | ALL | `00040000001d2900`
 サンリオキャラクターズピクロス | JPN | `00040000001d2a00`
 80's OVERDRIVE | JPN | `00040000001d2b00`
@@ -1427,6 +1428,7 @@ Block-a-Pix Colour | EUR | `00040000001d2c00`
 Dragon Lapis | EUR | `00040000001d2f00`
 Block-a-Pix Color | USA | `00040000001d3000`
 Sanrio characters Picross | EUR | `00040000001d3100`
+スクエアピクト Block-a-Pix | JPN | `00040000001d3200`
 Sanrio characters Picross | USA | `00040000001d3400`
 Dragon Lapis | USA | `00040000001d3500`
 Rainbow Snake | EUR | `00040000001d3800`
@@ -1435,6 +1437,9 @@ Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
 Rainbow Snake | USA | `00040000001d3f00`
 Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
 WarioWare™ Gold Demo | ALL | `00040000001d4500`
+Double Breakout | EUR | `00040000001d5100`
+ピクロスe9 | JPN | `00040000001d5300`
+Breakout Defense | EUR | `00040000001d5400`
 イナズマイレブン for ニンテンドー3DS | JPN | `00040000001d5500`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
