@@ -4,7 +4,7 @@ This was last updated 26 August 2018.
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1659 seeds of known titles.
+This contains 1675 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -446,6 +446,7 @@ Thomas and Friends <br>Steaming Around Sodor | EUR | `000400000017c300`
 별의 커비 로보보 플래닛 | KOR | `000400000017c600`
 Stella Glow | EUR | `000400000017c700`
 The Legend of Legacy | EUR | `000400000017c800`
+Minecraft: <br><br>New Nintendo 3DS Edition | EUR | `000400000017ca00`
 Tank Troopers（タンクトゥルーパーズ） | JPN | `000400000017cb00`
 Tank Troopers™ | USA | `000400000017cc00`
 Tank Troopers | EUR | `000400000017cd00`
@@ -1164,6 +1165,7 @@ Frontier Days<br><br>Founding Pioneers | EUR | `00040000001b7c00`
 MONSTER HUNTER XX™ \(日文版\) | TWN | `00040000001b8100`
 대개척시대 도시를 만들자 | KOR | `00040000001b8200`
 モンスターハンターダブルクロス<br>特別体験版 | JPN | `00040000001b8300`
+イモムシウォーズ | JPN | `00040000001b8400`
 干物妹！うまるちゃん だらっとパズル | JPN | `00040000001b8600`
 Minecraft:<br>New Nintendo 3DS Edition | USA | `00040000001b8700`
 Dragon Sinker | USA | `00040000001b8800`
@@ -1373,6 +1375,8 @@ LAYTON'S MYSTERY JOURNEY™<br>Katrielle and the Millionaires' Conspiracy | USA 
 Creeping Terror | USA | `00040000001cb600`
 MONSTER HUNTER STORIES™<br>Demo | USA | `00040000001cb800`
 Monster Hunter Stories™ Demo | EUR | `00040000001cb900`
+Jake Hunter Detective Story: <br><br><br>Ghost of the Dusk | USA | `00040000001cbc00`
+Jake Hunter Detective Story:<br><br>Ghost of the Dusk | EUR | `00040000001cbd00`
 Japanese Rail Sim 3D <br><br>Travel of Steam | EUR | `00040000001cbf00`
 マシンナイト | JPN | `00040000001cc200`
 プリプリちぃちゃん!! プリプリ デコるーむ！ | JPN | `00040000001cc300`
@@ -1396,7 +1400,9 @@ Radiant Historia:<br><br>Perfect Chronology | EUR | `00040000001cd900`
 PICROSS e8 | EUR | `00040000001ce000`
 Shin Megami Tensei: <br><br>Strange Journey Redux | EUR | `00040000001ce100`
 Machine Knight | EUR | `00040000001ce800`
+YO-KAI WATCH™ BLASTERS: Red Cat Corps | USA | `00040000001ceb00`
 YO-KAI WATCH BLASTERS®:<br><br>Red Cat Corps | EUR | `00040000001cec00`
+YO-KAI WATCH™ BLASTERS: White Dog Squad | USA | `00040000001cef00`
 YO-KAI WATCH BLASTERS®: <br><br>White Dog Squad | EUR | `00040000001cf000`
 Dillon’s Dead-Heat Breakers™ | USA | `00040000001cf300`
 Dillon's Dead-Heat Breakers™ | EUR | `00040000001cf400`
@@ -1421,12 +1427,14 @@ Link-a-Pix Colour | EUR | `00040000001d0e00`
 Witch & Hero 3 | USA | `00040000001d1100`
 Link-a-Pix Color | USA | `00040000001d1300`
 リンク絵 Link-a-Pix | JPN | `00040000001d1700`
+Luigi’s Mansion™ | USA | `00040000001d1900`
 WarioWare™ Gold | ALL | `00040000001d1c00`
 Witch & Hero 3 | EUR | `00040000001d1d00`
 うごくまんが デジコロ ケシカスくん<br>Vol.015 究極の心理戦！ババァ抜き開始！！ | JPN | `00040000001d2100`
 ドラゴンラピス | JPN | `00040000001d2300`
 MH Gen U Save Data<br><br>Transfer App | EUR | `00040000001d2400`
 MONSTER HUNTER GENERATIONS ULTIMATE™ <br><br>Save Data Transfer App | USA | `00040000001d2500`
+SPACE DEFENDER <br><br><br>BATTLE INFINITY<br> | USA | `00040000001d2700`
 Detective Pikachu™<br><br>Special Demo | ALL | `00040000001d2900`
 サンリオキャラクターズピクロス | JPN | `00040000001d2a00`
 80's OVERDRIVE | JPN | `00040000001d2b00`
@@ -1447,6 +1455,13 @@ Double Breakout | EUR | `00040000001d5100`
 ピクロスe9 | JPN | `00040000001d5300`
 Breakout Defense | EUR | `00040000001d5400`
 イナズマイレブン for ニンテンドー3DS | JPN | `00040000001d5500`
+Pinball Breakout | EUR | `00040000001d5800`
+Petite Zombies | USA | `00040000001d5b00`
+Triple Breakout | EUR | `00040000001d5d00`
+Double Breakout | USA | `00040000001d6500`
+Breakout Defense | USA | `00040000001d6600`
+Pinball Breakout | USA | `00040000001d6f00`
+Triple Breakout | USA | `00040000001d7400`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1666,6 +1681,7 @@ UP UP BOT | USA | `000400000f711000`
 Games for Toddlers 2 | USA | `000400000f711300`
 Storm Chaser - Tornado Alley | USA | `000400000f711400`
 PENGUIN HOP | USA | `000400000f711900`
+RTO 3 | EUR | `000400000f711f00`
 RTO 3 | USA | `000400000f712000`
 
 ## Unknown titles
