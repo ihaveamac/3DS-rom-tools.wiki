@@ -1,4 +1,4 @@
-This was last updated 26 August 2018.
+This was last updated 13 October 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
