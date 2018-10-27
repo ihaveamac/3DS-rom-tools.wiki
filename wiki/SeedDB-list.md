@@ -1,10 +1,10 @@
-This was last updated 13 October 2018.
+This was last updated 27 October 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1675 seeds of known titles.
+This contains 1679 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1428,6 +1428,7 @@ Witch & Hero 3 | USA | `00040000001d1100`
 Link-a-Pix Color | USA | `00040000001d1300`
 リンク絵 Link-a-Pix | JPN | `00040000001d1700`
 Luigi’s Mansion™ | USA | `00040000001d1900`
+Luigi's Mansion™ | EUR | `00040000001d1a00`
 WarioWare™ Gold | ALL | `00040000001d1c00`
 Witch & Hero 3 | EUR | `00040000001d1d00`
 うごくまんが デジコロ ケシカスくん<br>Vol.015 究極の心理戦！ババァ抜き開始！！ | JPN | `00040000001d2100`
@@ -1455,13 +1456,16 @@ Double Breakout | EUR | `00040000001d5100`
 ピクロスe9 | JPN | `00040000001d5300`
 Breakout Defense | EUR | `00040000001d5400`
 イナズマイレブン for ニンテンドー3DS | JPN | `00040000001d5500`
+Insect Planet TD | USA | `00040000001d5600`
 Pinball Breakout | EUR | `00040000001d5800`
+Petite Zombies | EUR | `00040000001d5900`
 Petite Zombies | USA | `00040000001d5b00`
 Triple Breakout | EUR | `00040000001d5d00`
 Double Breakout | USA | `00040000001d6500`
 Breakout Defense | USA | `00040000001d6600`
 Pinball Breakout | USA | `00040000001d6f00`
 Triple Breakout | USA | `00040000001d7400`
+Games to Play on Halloween! | USA | `00040000001d7e00`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
