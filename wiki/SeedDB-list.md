@@ -1,10 +1,10 @@
-This was last updated 27 October 2018.
+This was last updated 24 November 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1679 seeds of known titles.
+This contains 1696 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1342,6 +1342,7 @@ MIGHTY GUNVOLT BURST | USA | `00040000001c7700`
 Kid Tripp | USA | `00040000001c7b00`
 Parascientific Escape - Crossing at the Farthest Horizon | USA | `00040000001c7d00`
 Parascientific Escape Crossing<br><br>at the Farthest Horizon | EUR | `00040000001c7e00`
+Cube Creator DX | USA | `00040000001c7f00`
 Kid Tripp | EUR | `00040000001c8200`
 VoxelMaker | EUR | `00040000001c8300`
 Radiant Historia: <br>Perfect Chronology | USA | `00040000001c8f00`
@@ -1421,12 +1422,14 @@ Smash Bowling 3D | EUR | `00040000001d0500`
 Big Bass Arcade: No Limit | EUR | `00040000001d0600`
 Thorium Wars:<br><br>Attack of the Skyfighter | EUR | `00040000001d0700`
 Battleminerz | JPN | `00040000001d0900`
+ネコ・トモ | JPN | `00040000001d0b00`
 魔女と勇者Ⅲ | JPN | `00040000001d0c00`
 Link-a-Pix Colour | EUR | `00040000001d0e00`
 かわいいペットとくらそう！　わんニャン＆アイドルアニマル | JPN | `00040000001d0f00`
 Witch & Hero 3 | USA | `00040000001d1100`
 Link-a-Pix Color | USA | `00040000001d1300`
 リンク絵 Link-a-Pix | JPN | `00040000001d1700`
+ルイージマンション | JPN | `00040000001d1800`
 Luigi’s Mansion™ | USA | `00040000001d1900`
 Luigi's Mansion™ | EUR | `00040000001d1a00`
 WarioWare™ Gold | ALL | `00040000001d1c00`
@@ -1446,25 +1449,39 @@ Sanrio characters Picross | EUR | `00040000001d3100`
 スクエアピクト Block-a-Pix | JPN | `00040000001d3200`
 Sanrio characters Picross | USA | `00040000001d3400`
 Dragon Lapis | USA | `00040000001d3500`
+Japanese Rail Sim 3D <br><br>5 types of trains | EUR | `00040000001d3700`
 Rainbow Snake | EUR | `00040000001d3800`
+Japanese Rail Sim 3D <br><br>5 types of trains | USA | `00040000001d3900`
 Bloodstained: Curse of the Moon | JPN | `00040000001d3a00`
 Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
 Rainbow Snake | USA | `00040000001d3f00`
 Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
 WarioWare™ Gold Demo | ALL | `00040000001d4500`
+루이지 맨션 | KOR | `00040000001d4f00`
+Pinball Breakout 2 | EUR | `00040000001d5000`
 Double Breakout | EUR | `00040000001d5100`
 ピクロスe9 | JPN | `00040000001d5300`
 Breakout Defense | EUR | `00040000001d5400`
 イナズマイレブン for ニンテンドー3DS | JPN | `00040000001d5500`
 Insect Planet TD | USA | `00040000001d5600`
+Insect Planet TD | EUR | `00040000001d5700`
 Pinball Breakout | EUR | `00040000001d5800`
 Petite Zombies | EUR | `00040000001d5900`
 Petite Zombies | USA | `00040000001d5b00`
 Triple Breakout | EUR | `00040000001d5d00`
+Pinball Breakout 2 | USA | `00040000001d6400`
 Double Breakout | USA | `00040000001d6500`
 Breakout Defense | USA | `00040000001d6600`
+YO-KAI WATCH™ 3 | EUR | `00040000001d6800`
+YO-KAI WATCH™ 3 | EUR | `00040000001d6900`
+YO-KAI WATCH™ 3 | EUR | `00040000001d6a00`
+YO-KAI WATCH™ 3 | EUR | `00040000001d6b00`
+YO-KAI WATCH™ 3 | EUR | `00040000001d6c00`
 Pinball Breakout | USA | `00040000001d6f00`
+RTO 2 | EUR | `00040000001d7200`
 Triple Breakout | USA | `00040000001d7400`
+Breakout Defense 2 | EUR | `00040000001d7800`
+Breakout Defense 2 | USA | `00040000001d7d00`
 Games to Play on Halloween! | USA | `00040000001d7e00`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
