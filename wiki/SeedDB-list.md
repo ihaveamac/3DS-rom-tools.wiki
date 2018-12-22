@@ -1,10 +1,10 @@
-This was last updated 24 November 2018.
+This was last updated 22 December 2018.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1696 seeds of known titles.
+This contains 1701 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1332,6 +1332,7 @@ Pokémon Anti-Cheat | ALL | `00040000001c6700`
 マイティガンヴォルト バースト | JPN | `00040000001c6900`
 Alchemic Dungeons | USA | `00040000001c6b00`
 Crystareino | USA | `00040000001c6c00`
+PixelMaker Studio | USA | `00040000001c6d00`
 VoxelMaker | USA | `00040000001c6e00`
 うごくまんが デジコロ でんぢゃらすじーさん邪 Vol.013 じーさんの大発明じゃっっ!! | JPN | `00040000001c7200`
 うごくまんが デジコロ ケシカスくん Vol.013 オトナの遊びに挑戦! | JPN | `00040000001c7300`
@@ -1363,6 +1364,7 @@ Little Adventure on the Prairie | EUR | `00040000001c9f00`
 爆釣バーハンター | JPN | `00040000001ca200`
 世界樹の迷宮X（クロス） | JPN | `00040000001ca300`
 フューチャーカード バディファイト<br>誕生！オレたちの最強バディ！ | JPN | `00040000001ca400`
+PixelMaker Studio | EUR | `00040000001ca500`
 Layton's Mystery Journey™ | EUR | `00040000001ca800`
 カービィ バトルデラックス! 特別体験版 | JPN | `00040000001caa00`
 Kirby™ Battle Royale Demo | USA | `00040000001cab00`
@@ -1378,6 +1380,7 @@ MONSTER HUNTER STORIES™<br>Demo | USA | `00040000001cb800`
 Monster Hunter Stories™ Demo | EUR | `00040000001cb900`
 Jake Hunter Detective Story: <br><br><br>Ghost of the Dusk | USA | `00040000001cbc00`
 Jake Hunter Detective Story:<br><br>Ghost of the Dusk | EUR | `00040000001cbd00`
+ペルソナQ2　ニュー シネマ ラビリンス | JPN | `00040000001cbe00`
 Japanese Rail Sim 3D <br><br>Travel of Steam | EUR | `00040000001cbf00`
 マシンナイト | JPN | `00040000001cc200`
 プリプリちぃちゃん!! プリプリ デコるーむ！ | JPN | `00040000001cc300`
@@ -1453,6 +1456,7 @@ Japanese Rail Sim 3D <br><br>5 types of trains | EUR | `00040000001d3700`
 Rainbow Snake | EUR | `00040000001d3800`
 Japanese Rail Sim 3D <br><br>5 types of trains | USA | `00040000001d3900`
 Bloodstained: Curse of the Moon | JPN | `00040000001d3a00`
+トコトコネコパズル　シュレディンガーの箱庭 | JPN | `00040000001d3b00`
 Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
 Rainbow Snake | USA | `00040000001d3f00`
 Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
@@ -1479,6 +1483,7 @@ YO-KAI WATCH™ 3 | EUR | `00040000001d6b00`
 YO-KAI WATCH™ 3 | EUR | `00040000001d6c00`
 Pinball Breakout | USA | `00040000001d6f00`
 RTO 2 | EUR | `00040000001d7200`
+RTO 2 | USA | `00040000001d7300`
 Triple Breakout | USA | `00040000001d7400`
 Breakout Defense 2 | EUR | `00040000001d7800`
 Breakout Defense 2 | USA | `00040000001d7d00`
@@ -1710,14 +1715,17 @@ Seeds for these exist, but info about the title ID is a mystery.  Names added fr
 
 Title ID | Name
 --- | ---
-000400000f70b600 | ???
-0004000000176500 | The Legend of Zelda<br>May 22 2015 11 14 28
-00040000001c8200 | Kid Tripp
-000400000019b000 | Yo-kai Watch 2 Bony Spirits
-000400000019b100 | Yo-kai Watch 2 Fleshy Souls
-00040000001b2800 | YO-KAI WATCH 2:<br>PSYCHIC SPECTERS
-00040000001c9d00 | ???
-00040000001bbf00 | ???
-00040000001cd900 | ???
-00040000001ce800 | ???
-000400000017ca00 | ???
+`0004000000176500` | The Legend of Zelda<br>May 22 2015 11 14 28
+`000400000017ca00` | ???
+`000400000019b000` | Yo-kai Watch 2 Bony Spirits
+`000400000019b100` | Yo-kai Watch 2 Fleshy Souls
+`00040000001b2800` | YO-KAI WATCH 2:<br>PSYCHIC SPECTERS
+`00040000001bbf00` | ???
+`00040000001c8200` | Kid Tripp
+`00040000001c9d00` | ???
+`00040000001cd900` | ???
+`00040000001ce800` | ???
+`00040000001d7f00` | ???
+`00040000001d8100` | ???
+`00040000001d8300` | ???
+`000400000f70b600` | ???
