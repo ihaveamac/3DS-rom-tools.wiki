@@ -1,10 +1,10 @@
-This was last updated 22 December 2018.
+This was last updated 19 January 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1701 seeds of known titles.
+This contains 1710 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1366,6 +1366,7 @@ Little Adventure on the Prairie | EUR | `00040000001c9f00`
 フューチャーカード バディファイト<br>誕生！オレたちの最強バディ！ | JPN | `00040000001ca400`
 PixelMaker Studio | EUR | `00040000001ca500`
 Layton's Mystery Journey™ | EUR | `00040000001ca800`
+マリオ＆ルイージRPG3 DX | JPN | `00040000001ca900`
 カービィ バトルデラックス! 特別体験版 | JPN | `00040000001caa00`
 Kirby™ Battle Royale Demo | USA | `00040000001cab00`
 Kirby Battle Royale Demo | EUR | `00040000001cac00`
@@ -1431,6 +1432,7 @@ Link-a-Pix Colour | EUR | `00040000001d0e00`
 かわいいペットとくらそう！　わんニャン＆アイドルアニマル | JPN | `00040000001d0f00`
 Witch & Hero 3 | USA | `00040000001d1100`
 Link-a-Pix Color | USA | `00040000001d1300`
+Mario & Luigi™: Bowser’s <br><br>Inside Story + Bowser<br><br>Jr.’s Journey | USA | `00040000001d1400`
 リンク絵 Link-a-Pix | JPN | `00040000001d1700`
 ルイージマンション | JPN | `00040000001d1800`
 Luigi’s Mansion™ | USA | `00040000001d1900`
@@ -1461,9 +1463,12 @@ Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
 Rainbow Snake | USA | `00040000001d3f00`
 Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
 WarioWare™ Gold Demo | ALL | `00040000001d4500`
+Dragon's Wrath | USA | `00040000001d4c00`
+Etrian Odyssey Nexus | USA | `00040000001d4e00`
 루이지 맨션 | KOR | `00040000001d4f00`
 Pinball Breakout 2 | EUR | `00040000001d5000`
 Double Breakout | EUR | `00040000001d5100`
+Etrian Odyssey Nexus | EUR | `00040000001d5200`
 ピクロスe9 | JPN | `00040000001d5300`
 Breakout Defense | EUR | `00040000001d5400`
 イナズマイレブン for ニンテンドー3DS | JPN | `00040000001d5500`
@@ -1488,6 +1493,9 @@ Triple Breakout | USA | `00040000001d7400`
 Breakout Defense 2 | EUR | `00040000001d7800`
 Breakout Defense 2 | USA | `00040000001d7d00`
 Games to Play on Halloween! | USA | `00040000001d7e00`
+RTO 3 | EUR | `00040000001d7f00`
+RTO 3 | USA | `00040000001d8100`
+Azure Snake | EUR | `00040000001d8300`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1707,6 +1715,7 @@ UP UP BOT | USA | `000400000f711000`
 Games for Toddlers 2 | USA | `000400000f711300`
 Storm Chaser - Tornado Alley | USA | `000400000f711400`
 PENGUIN HOP | USA | `000400000f711900`
+Phasmophobia:<br><br>Hall of Specters 3D | USA | `000400000f711d00`
 RTO 3 | EUR | `000400000f711f00`
 RTO 3 | USA | `000400000f712000`
 
