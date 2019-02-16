@@ -1,10 +1,10 @@
-This was last updated 19 January 2019.
+This was last updated 16 February 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1710 seeds of known titles.
+This contains 1717 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1433,6 +1433,7 @@ Link-a-Pix Colour | EUR | `00040000001d0e00`
 Witch & Hero 3 | USA | `00040000001d1100`
 Link-a-Pix Color | USA | `00040000001d1300`
 Mario & Luigi™: Bowser’s <br><br>Inside Story + Bowser<br><br>Jr.’s Journey | USA | `00040000001d1400`
+Mario & Luigi: Bowser’s Inside <br><br>Story + Bowser Jr.’s Journey | EUR | `00040000001d1500`
 リンク絵 Link-a-Pix | JPN | `00040000001d1700`
 ルイージマンション | JPN | `00040000001d1800`
 Luigi’s Mansion™ | USA | `00040000001d1900`
@@ -1481,6 +1482,7 @@ Triple Breakout | EUR | `00040000001d5d00`
 Pinball Breakout 2 | USA | `00040000001d6400`
 Double Breakout | USA | `00040000001d6500`
 Breakout Defense | USA | `00040000001d6600`
+YO-KAI WATCH ™ 3 | USA | `00040000001d6700`
 YO-KAI WATCH™ 3 | EUR | `00040000001d6800`
 YO-KAI WATCH™ 3 | EUR | `00040000001d6900`
 YO-KAI WATCH™ 3 | EUR | `00040000001d6a00`
@@ -1496,6 +1498,9 @@ Games to Play on Halloween! | USA | `00040000001d7e00`
 RTO 3 | EUR | `00040000001d7f00`
 RTO 3 | USA | `00040000001d8100`
 Azure Snake | EUR | `00040000001d8300`
+Azure Snake | USA | `00040000001d8400`
+Pinball Breaker | EUR | `00040000001d8700`
+Pinball Breaker | USA | `00040000001d8900`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1708,6 +1713,7 @@ ZIG ZAG GO | USA | `000400000f710500`
 BRICK THRU | USA | `000400000f710600`
 Back in 199564 | JPN | `000400000f710900`
 3D Retro Dungeon<br><br>Puzzle Challenge | USA | `000400000f710a00`
+Vera Swings | USA | `000400000f710b00`
 I.F.O | USA | `000400000f710c00`
 UP UP BOT | EUR | `000400000f710d00`
 I.F.O | EUR | `000400000f710e00`
@@ -1718,6 +1724,7 @@ PENGUIN HOP | USA | `000400000f711900`
 Phasmophobia:<br><br>Hall of Specters 3D | USA | `000400000f711d00`
 RTO 3 | EUR | `000400000f711f00`
 RTO 3 | USA | `000400000f712000`
+Love Hero | USA | `000400000f712500`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
