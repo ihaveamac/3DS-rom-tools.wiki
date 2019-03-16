@@ -1,10 +1,10 @@
-This was last updated 16 February 2019.
+This was last updated 16 March 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1717 seeds of known titles.
+This contains 1724 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1371,6 +1371,7 @@ Layton's Mystery Journey™ | EUR | `00040000001ca800`
 Kirby™ Battle Royale Demo | USA | `00040000001cab00`
 Kirby Battle Royale Demo | EUR | `00040000001cac00`
 커비 배틀 디럭스! 체험판 | KOR | `00040000001cad00`
+Kirby: Right Back At Ya! \(Spanish Version\) | USA | `00040000001caf00`
 進め！キノピオ隊長 | JPN | `00040000001cb000`
 Captain Toad™: <br><br>Treasure Tracker | USA | `00040000001cb100`
 Captain Toad™: <br><br>Treasure Tracker | EUR | `00040000001cb200`
@@ -1431,6 +1432,7 @@ Battleminerz | JPN | `00040000001d0900`
 Link-a-Pix Colour | EUR | `00040000001d0e00`
 かわいいペットとくらそう！　わんニャン＆アイドルアニマル | JPN | `00040000001d0f00`
 Witch & Hero 3 | USA | `00040000001d1100`
+毛糸のカービィ プラス | JPN | `00040000001d1200`
 Link-a-Pix Color | USA | `00040000001d1300`
 Mario & Luigi™: Bowser’s <br><br>Inside Story + Bowser<br><br>Jr.’s Journey | USA | `00040000001d1400`
 Mario & Luigi: Bowser’s Inside <br><br>Story + Bowser Jr.’s Journey | EUR | `00040000001d1500`
@@ -1440,6 +1442,8 @@ Luigi’s Mansion™ | USA | `00040000001d1900`
 Luigi's Mansion™ | EUR | `00040000001d1a00`
 WarioWare™ Gold | ALL | `00040000001d1c00`
 Witch & Hero 3 | EUR | `00040000001d1d00`
+Kirby’s Extra Epic Yarn™ | USA | `00040000001d1e00`
+Kirby's Extra Epic Yarn | EUR | `00040000001d1f00`
 うごくまんが デジコロ ケシカスくん<br>Vol.015 究極の心理戦！ババァ抜き開始！！ | JPN | `00040000001d2100`
 ドラゴンラピス | JPN | `00040000001d2300`
 MH Gen U Save Data<br><br>Transfer App | EUR | `00040000001d2400`
@@ -1499,7 +1503,9 @@ RTO 3 | EUR | `00040000001d7f00`
 RTO 3 | USA | `00040000001d8100`
 Azure Snake | EUR | `00040000001d8300`
 Azure Snake | USA | `00040000001d8400`
+Horror Stories | EUR | `00040000001d8500`
 Pinball Breaker | EUR | `00040000001d8700`
+Horror Stories | USA | `00040000001d8800`
 Pinball Breaker | USA | `00040000001d8900`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
@@ -1725,6 +1731,7 @@ Phasmophobia:<br><br>Hall of Specters 3D | USA | `000400000f711d00`
 RTO 3 | EUR | `000400000f711f00`
 RTO 3 | USA | `000400000f712000`
 Love Hero | USA | `000400000f712500`
+Love Hero | EUR | `000400000f712a00`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
