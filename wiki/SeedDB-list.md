@@ -1,10 +1,10 @@
-This was last updated 16 March 2019.
+This was last updated 13 April 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1724 seeds of known titles.
+This contains 1725 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1496,6 +1496,7 @@ Pinball Breakout | USA | `00040000001d6f00`
 RTO 2 | EUR | `00040000001d7200`
 RTO 2 | USA | `00040000001d7300`
 Triple Breakout | USA | `00040000001d7400`
+털실 커비 이야기 플러스 | KOR | `00040000001d7500`
 Breakout Defense 2 | EUR | `00040000001d7800`
 Breakout Defense 2 | USA | `00040000001d7d00`
 Games to Play on Halloween! | USA | `00040000001d7e00`
@@ -1752,3 +1753,4 @@ Title ID | Name
 `00040000001d8100` | ???
 `00040000001d8300` | ???
 `000400000f70b600` | ???
+`000400000f712f00` | ???
