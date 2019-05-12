@@ -1,10 +1,10 @@
-This was last updated 13 April 2019.
+This was last updated 11 May 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1725 seeds of known titles.
+This contains 1728 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1465,6 +1465,7 @@ Japanese Rail Sim 3D <br><br>5 types of trains | USA | `00040000001d3900`
 Bloodstained: Curse of the Moon | JPN | `00040000001d3a00`
 トコトコネコパズル　シュレディンガーの箱庭 | JPN | `00040000001d3b00`
 Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
+SPACE DEFENDER<br><br>BATTLE INFINITY | EUR | `00040000001d3e00`
 Rainbow Snake | USA | `00040000001d3f00`
 Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
 WarioWare™ Gold Demo | ALL | `00040000001d4500`
@@ -1733,6 +1734,8 @@ RTO 3 | EUR | `000400000f711f00`
 RTO 3 | USA | `000400000f712000`
 Love Hero | USA | `000400000f712500`
 Love Hero | EUR | `000400000f712a00`
+ZARA the Fastest Fairy | EUR | `000400000f712e00`
+ZARA the Fastest Fairy | USA | `000400000f712f00`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
@@ -1749,6 +1752,8 @@ Title ID | Name
 `00040000001c9d00` | ???
 `00040000001cd900` | ???
 `00040000001ce800` | ???
+`00040000001d7100` | ???
+`00040000001d7600` | ???
 `00040000001d7f00` | ???
 `00040000001d8100` | ???
 `00040000001d8300` | ???
