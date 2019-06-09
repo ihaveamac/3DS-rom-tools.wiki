@@ -1,10 +1,10 @@
-This was last updated 11 May 2019.
+This was last updated 8 June 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1728 seeds of known titles.
+This contains 1734 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1262,11 +1262,13 @@ Ping Pong Trick Shot 2 | USA | `00040000001bfe00`
 Elminage Original | USA | `00040000001bff00`
 Drone Fight | USA | `00040000001c0000`
 Brave Dungeon | USA | `00040000001c0100`
+Timberman | USA | `00040000001c0200`
 Mononoke Forest | EUR | `00040000001c0300`
 うごくまんが デジコロ ケシカスくん Vol.012 ランドセルサバイバル！ | JPN | `00040000001c0700`
 Mysterious Stars 3D:<br><br>A Fairy Tale | USA | `00040000001c0800`
 Mysterious Stars 3D: Road To Idol | USA | `00040000001c0900`
 マリオパーティ100 <br>ミニゲームコレクション | JPN | `00040000001c0a00`
+Timberman | EUR | `00040000001c0b00`
 River City: Knights of Justice | USA | `00040000001c0d00`
 探偵 神宮寺三郎 横浜港連続殺人事件 | JPN | `00040000001c0e00`
 アライアンス・アライブ 体験版 | JPN | `00040000001c0f00`
@@ -1403,6 +1405,7 @@ The Legend of Dark Witch 3<br>Wisdom and Lunacy | USA | `00040000001cd600`
 Radiant Historia:<br><br>Perfect Chronology | EUR | `00040000001cd900`
 うごくまんが デジコロ でんぢゃらすじーさん邪<br>Vol.014 くりだせ必殺技じゃっっ!! | JPN | `00040000001cdd00`
 うごくまんが デジコロ ケシカスくん<br>Vol.014 クセになるお宝探し!! | JPN | `00040000001cde00`
+大戦略　大東亜興亡史DX<br>～第二次世界大戦～ | JPN | `00040000001cdf00`
 PICROSS e8 | EUR | `00040000001ce000`
 Shin Megami Tensei: <br><br>Strange Journey Redux | EUR | `00040000001ce100`
 Machine Knight | EUR | `00040000001ce800`
@@ -1468,6 +1471,7 @@ Bloodstained:<br><br>Curse of the Moon | EUR | `00040000001d3c00`
 SPACE DEFENDER<br><br>BATTLE INFINITY | EUR | `00040000001d3e00`
 Rainbow Snake | USA | `00040000001d3f00`
 Bloodstained:<br><br>Curse of the Moon | USA | `00040000001d4000`
+PDI Check | USA | `00040000001d4100`
 WarioWare™ Gold Demo | ALL | `00040000001d4500`
 Dragon's Wrath | USA | `00040000001d4c00`
 Etrian Odyssey Nexus | USA | `00040000001d4e00`
@@ -1494,10 +1498,12 @@ YO-KAI WATCH™ 3 | EUR | `00040000001d6a00`
 YO-KAI WATCH™ 3 | EUR | `00040000001d6b00`
 YO-KAI WATCH™ 3 | EUR | `00040000001d6c00`
 Pinball Breakout | USA | `00040000001d6f00`
+Persona Q2: New Cinema Labyrinth | USA | `00040000001d7100`
 RTO 2 | EUR | `00040000001d7200`
 RTO 2 | USA | `00040000001d7300`
 Triple Breakout | USA | `00040000001d7400`
 털실 커비 이야기 플러스 | KOR | `00040000001d7500`
+Persona Q2: New Cinema Labyrinth | EUR | `00040000001d7600`
 Breakout Defense 2 | EUR | `00040000001d7800`
 Breakout Defense 2 | USA | `00040000001d7d00`
 Games to Play on Halloween! | USA | `00040000001d7e00`
@@ -1757,5 +1763,6 @@ Title ID | Name
 `00040000001d7f00` | ???
 `00040000001d8100` | ???
 `00040000001d8300` | ???
+`00040000001d9b00` | ???
 `000400000f70b600` | ???
 `000400000f712f00` | ???
