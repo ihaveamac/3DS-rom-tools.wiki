@@ -1,10 +1,10 @@
-This was last updated 8 June 2019.
+This was last updated 6 July 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1734 seeds of known titles.
+This contains 1737 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1515,6 +1515,9 @@ Horror Stories | EUR | `00040000001d8500`
 Pinball Breaker | EUR | `00040000001d8700`
 Horror Stories | USA | `00040000001d8800`
 Pinball Breaker | USA | `00040000001d8900`
+Pinball Breaker 2 | EUR | `00040000001d9700`
+Pinball Breaker 2 | USA | `00040000001d9b00`
+Pinball Breaker 3 | USA | `00040000001da000`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
