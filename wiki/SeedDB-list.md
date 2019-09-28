@@ -1,10 +1,10 @@
-This was last updated 31 August 2019.
+This was last updated 28 September 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1747 seeds of known titles.
+This contains 1756 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -971,6 +971,7 @@ Plantera | USA | `00040000001a8f00`
 Unlucky Mage | EUR | `00040000001a9000`
 Hey! ピクミン | JPN | `00040000001a9200`
 Legna Tactica | USA | `00040000001a9500`
+Shakedown: Hawaii | USA | `00040000001a9600`
 Unlucky Mage | USA | `00040000001a9700`
 PixelMaker | EUR | `00040000001a9800`
 Punch Club | EUR | `00040000001a9900`
@@ -1487,6 +1488,7 @@ Insect Planet TD | USA | `00040000001d5600`
 Insect Planet TD | EUR | `00040000001d5700`
 Pinball Breakout | EUR | `00040000001d5800`
 Petite Zombies | EUR | `00040000001d5900`
+Quarters, Please! | USA | `00040000001d5a00`
 Petite Zombies | USA | `00040000001d5b00`
 Triple Breakout | EUR | `00040000001d5d00`
 Pinball Breakout 2 | USA | `00040000001d6400`
@@ -1517,14 +1519,21 @@ Pinball Breaker | EUR | `00040000001d8700`
 Horror Stories | USA | `00040000001d8800`
 Pinball Breaker | USA | `00040000001d8900`
 Pinball Breaker 2 | EUR | `00040000001d9700`
+Shakedown: Hawaii | EUR | `00040000001d9a00`
 Pinball Breaker 2 | USA | `00040000001d9b00`
+Squarcat | EUR | `00040000001d9c00`
 Squarcat | USA | `00040000001d9d00`
 Pinball Breaker 3 | EUR | `00040000001d9e00`
 Pinball Breakout 3 | USA | `00040000001d9f00`
 Pinball Breaker 3 | USA | `00040000001da000`
 Pinball Breakout 3 | EUR | `00040000001da100`
+Breakout Defender | EUR | `00040000001da700`
+Space Intervention | EUR | `00040000001da900`
+Pinball Breaker 4 | EUR | `00040000001daa00`
 Breakout Defender | USA | `00040000001db000`
+Space Intervention | USA | `00040000001db200`
 Pinball Breaker 4 | USA | `00040000001db300`
+Mountain Peak Battle Mess | USA | `00040000001db400`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
