@@ -1,10 +1,10 @@
-This was last updated 26 October 2019.
+This was last updated 23 November 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1766 seeds of known titles.
+This contains 1771 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1528,6 +1528,9 @@ Pinball Breaker 3 | EUR | `00040000001d9e00`
 Pinball Breakout 3 | USA | `00040000001d9f00`
 Pinball Breaker 3 | USA | `00040000001da000`
 Pinball Breakout 3 | EUR | `00040000001da100`
+Turkey, Please! | USA | `00040000001da400`
+Turkey, Please! | EUR | `00040000001da500`
+Fatal Fracture | EUR | `00040000001da600`
 Breakout Defender | EUR | `00040000001da700`
 Space Intervention | EUR | `00040000001da900`
 Pinball Breaker 4 | EUR | `00040000001daa00`
@@ -1542,6 +1545,8 @@ Maze Breaker | USA | `00040000001db800`
 Pinball Breakout 4 | EUR | `00040000001db900`
 Pinball Breakout 4 | USA | `00040000001dbb00`
 Breakout Defender 2 | USA | `00040000001dc000`
+Pinball Breaker V | EUR | `00040000001dc100`
+Pinball Breaker V | USA | `00040000001dc200`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
