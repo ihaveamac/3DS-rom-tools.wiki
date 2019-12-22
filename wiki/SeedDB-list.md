@@ -1,4 +1,4 @@
-This was last updated 23 November 2019.
+This was last updated 21 December 2019.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
@@ -1804,5 +1804,8 @@ Title ID | Name
 `00040000001d9c00` | ???
 `00040000001da900` | ???
 `00040000001db200` | ???
+`00040000001dca00` | ???
+`00040000001dcb00` | ???
 `000400000f70b600` | ???
+`000400000f712800` | ???
 `000400000f712f00` | ???
