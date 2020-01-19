@@ -1,10 +1,10 @@
-This was last updated 21 December 2019.
+This was last updated 18 January 2020.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1771 seeds of known titles.
+This contains 1778 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1547,6 +1547,8 @@ Pinball Breakout 4 | USA | `00040000001dbb00`
 Breakout Defender 2 | USA | `00040000001dc000`
 Pinball Breaker V | EUR | `00040000001dc100`
 Pinball Breaker V | USA | `00040000001dc200`
+Bricks Pinball | EUR | `00040000001dca00`
+Bricks Defender | EUR | `00040000001dcb00`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1767,10 +1769,14 @@ UP UP BOT | USA | `000400000f711000`
 Games for Toddlers 2 | USA | `000400000f711300`
 Storm Chaser - Tornado Alley | USA | `000400000f711400`
 PENGUIN HOP | USA | `000400000f711900`
+Small World Z | USA | `000400000f711c00`
 Phasmophobia:<br><br>Hall of Specters 3D | USA | `000400000f711d00`
 RTO 3 | EUR | `000400000f711f00`
 RTO 3 | USA | `000400000f712000`
+Silver Falls - 3 Down Stars | USA | `000400000f712200`
 Love Hero | USA | `000400000f712500`
+Silver Falls - 3 Down Stars | EUR | `000400000f712800`
+ドラゴンファングZ 竜者ロゼと宿り木の迷宮 | JPN | `000400000f712900`
 Love Hero | EUR | `000400000f712a00`
 ZARA the Fastest Fairy | EUR | `000400000f712e00`
 ZARA the Fastest Fairy | USA | `000400000f712f00`
@@ -1779,6 +1785,7 @@ Without Escape | EUR | `000400000f713300`
 Without Escape | USA | `000400000f713400`
 Cazzarion | EUR | `000400000f713500`
 Slime Slayer | USA | `000400000f713600`
+Cazzarion | USA | `000400000f713e00`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
@@ -1800,12 +1807,16 @@ Title ID | Name
 `00040000001d7f00` | ???
 `00040000001d8100` | ???
 `00040000001d8300` | ???
-`00040000001d9b00` | ???
-`00040000001d9c00` | ???
-`00040000001da900` | ???
-`00040000001db200` | ???
-`00040000001dca00` | ???
-`00040000001dcb00` | ???
+`00040000001d9b00` | ???.
+`00040000001d9c00` | ???.
+`00040000001da900` | ???.
+`00040000001db200` | ???.
+`00040000001dca00` | ???.
+`00040000001dcb00` | ???.
+`00040000001dcd00` | ???.
+`00040000001dce00` | ???.
+`00040000001dcf00` | ???.
+`00040000001dd000` | ???.
 `000400000f70b600` | ???
-`000400000f712800` | ???
+`000400000f712800` | ???.
 `000400000f712f00` | ???
