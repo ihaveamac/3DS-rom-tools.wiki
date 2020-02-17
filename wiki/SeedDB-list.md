@@ -1,10 +1,10 @@
-This was last updated 18 January 2020.
+This was last updated 16 February 2020.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1778 seeds of known titles.
+This contains 1785 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1519,6 +1519,7 @@ Horror Stories | EUR | `00040000001d8500`
 Pinball Breaker | EUR | `00040000001d8700`
 Horror Stories | USA | `00040000001d8800`
 Pinball Breaker | USA | `00040000001d8900`
+Tank Onslaught | USA | `00040000001d9000`
 Pinball Breaker 2 | EUR | `00040000001d9700`
 Shakedown: Hawaii | EUR | `00040000001d9a00`
 Pinball Breaker 2 | USA | `00040000001d9b00`
@@ -1541,14 +1542,20 @@ Space Intervention | USA | `00040000001db200`
 Pinball Breaker 4 | USA | `00040000001db300`
 Mountain Peak Battle Mess | USA | `00040000001db400`
 Maze Breaker | EUR | `00040000001db600`
+Quarters, Please! Vol. 2 | USA | `00040000001db700`
 Maze Breaker | USA | `00040000001db800`
 Pinball Breakout 4 | EUR | `00040000001db900`
 Pinball Breakout 4 | USA | `00040000001dbb00`
+Quarters, Please! Vol. 2 | EUR | `00040000001dbc00`
 Breakout Defender 2 | USA | `00040000001dc000`
 Pinball Breaker V | EUR | `00040000001dc100`
 Pinball Breaker V | USA | `00040000001dc200`
+Pinball Breaker VI | USA | `00040000001dc600`
 Bricks Pinball | EUR | `00040000001dca00`
 Bricks Defender | EUR | `00040000001dcb00`
+Pinball Breaker VI | EUR | `00040000001dcd00`
+Maze Breaker 2 | EUR | `00040000001dce00`
+Bricks Defender 2 | EUR | `00040000001dd000`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1807,16 +1814,18 @@ Title ID | Name
 `00040000001d7f00` | ???
 `00040000001d8100` | ???
 `00040000001d8300` | ???
-`00040000001d9b00` | ???.
-`00040000001d9c00` | ???.
-`00040000001da900` | ???.
-`00040000001db200` | ???.
-`00040000001dca00` | ???.
-`00040000001dcb00` | ???.
-`00040000001dcd00` | ???.
-`00040000001dce00` | ???.
-`00040000001dcf00` | ???.
-`00040000001dd000` | ???.
+`00040000001d8f00` | ???
+`00040000001d9b00` | ???
+`00040000001d9c00` | ???
+`00040000001da900` | ???
+`00040000001db200` | ???
+`00040000001dbf00` | ???
+`00040000001dca00` | ???
+`00040000001dcb00` | ???
+`00040000001dcd00` | ???
+`00040000001dce00` | ???
+`00040000001dcf00` | ???
+`00040000001dd000` | ???
 `000400000f70b600` | ???
-`000400000f712800` | ???.
+`000400000f712800` | ???
 `000400000f712f00` | ???
