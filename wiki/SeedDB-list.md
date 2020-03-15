@@ -1,10 +1,10 @@
-This was last updated 16 February 2020.
+This was last updated 14 March 2020.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1785 seeds of known titles.
+This contains 1789 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1519,6 +1519,7 @@ Horror Stories | EUR | `00040000001d8500`
 Pinball Breaker | EUR | `00040000001d8700`
 Horror Stories | USA | `00040000001d8800`
 Pinball Breaker | USA | `00040000001d8900`
+Tank Onslaught | EUR | `00040000001d8f00`
 Tank Onslaught | USA | `00040000001d9000`
 Pinball Breaker 2 | EUR | `00040000001d9700`
 Shakedown: Hawaii | EUR | `00040000001d9a00`
@@ -1547,6 +1548,7 @@ Maze Breaker | USA | `00040000001db800`
 Pinball Breakout 4 | EUR | `00040000001db900`
 Pinball Breakout 4 | USA | `00040000001dbb00`
 Quarters, Please! Vol. 2 | EUR | `00040000001dbc00`
+Tinboy | EUR | `00040000001dbf00`
 Breakout Defender 2 | USA | `00040000001dc000`
 Pinball Breaker V | EUR | `00040000001dc100`
 Pinball Breaker V | USA | `00040000001dc200`
@@ -1555,6 +1557,7 @@ Bricks Pinball | EUR | `00040000001dca00`
 Bricks Defender | EUR | `00040000001dcb00`
 Pinball Breaker VI | EUR | `00040000001dcd00`
 Maze Breaker 2 | EUR | `00040000001dce00`
+Bricks Pinball 2 | EUR | `00040000001dcf00`
 Bricks Defender 2 | EUR | `00040000001dd000`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
@@ -1792,6 +1795,7 @@ Without Escape | EUR | `000400000f713300`
 Without Escape | USA | `000400000f713400`
 Cazzarion | EUR | `000400000f713500`
 Slime Slayer | USA | `000400000f713600`
+War & Romance Visual Novel | EUR | `000400000f713800`
 Cazzarion | USA | `000400000f713e00`
 
 ## Unknown titles
