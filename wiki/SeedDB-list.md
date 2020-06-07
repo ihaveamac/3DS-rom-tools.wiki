@@ -1,10 +1,10 @@
-This was last updated 9 May 2020.
+This was last updated 6 June 2020.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1791 seeds of known titles.
+This contains 1792 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1522,6 +1522,7 @@ Pinball Breaker | USA | `00040000001d8900`
 Tank Onslaught | EUR | `00040000001d8f00`
 Tank Onslaught | USA | `00040000001d9000`
 Pinball Breaker 2 | EUR | `00040000001d9700`
+CITY SKATERS: RUN BOY, RUN GIRL! | USA | `00040000001d9800`
 Shakedown: Hawaii | EUR | `00040000001d9a00`
 Pinball Breaker 2 | USA | `00040000001d9b00`
 Squarcat | EUR | `00040000001d9c00`
