@@ -1,10 +1,10 @@
-This was last updated 29 August 2020.
+This was last updated 26 September 2020.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1799 seeds of known titles.
+This contains 1802 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1569,6 +1569,9 @@ Maze Breaker 2 | USA | `00040000001de600`
 Mia's Picnic | USA | `00040000001deb00`
 WordHerd | USA | `00040000001dec00`
 Escape From Forest | USA | `00040000001df400`
+Maze Breaker 3 | USA | `00040000001df600`
+Bricks Defender | USA | `00040000001dfb00`
+Maze Breaker 4 | USA | `00040000001dff00`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
