@@ -1,10 +1,10 @@
-This was last updated 26 September 2020.
+This was last updated 24 October 2020.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1802 seeds of known titles.
+This contains 1814 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1562,16 +1562,28 @@ Pinball Breaker VI | EUR | `00040000001dcd00`
 Maze Breaker 2 | EUR | `00040000001dce00`
 Bricks Pinball 2 | EUR | `00040000001dcf00`
 Bricks Defender 2 | EUR | `00040000001dd000`
+WordHerd | EUR | `00040000001dd600`
 Little Sheep | USA | `00040000001ddd00`
 JACK AND JANE JUNGLE ESCAPE | USA | `00040000001de300`
 DUNGEON RUNNER | USA | `00040000001de400`
 Maze Breaker 2 | USA | `00040000001de600`
+Dark Island | USA | `00040000001de900`
 Mia's Picnic | USA | `00040000001deb00`
 WordHerd | USA | `00040000001dec00`
+Dark Island | EUR | `00040000001def00`
+Mia's Picnic | EUR | `00040000001df000`
+Escape From Forest | EUR | `00040000001df100`
+Maze Breaker 3 | EUR | `00040000001df200`
 Escape From Forest | USA | `00040000001df400`
 Maze Breaker 3 | USA | `00040000001df600`
+snake3d | EUR | `00040000001df700`
+Atlantis-6 | EUR | `00040000001df800`
 Bricks Defender | USA | `00040000001dfb00`
+snake3d | USA | `00040000001dfc00`
 Maze Breaker 4 | USA | `00040000001dff00`
+Atlantis-6 | USA | `00040000001e0000`
+Bricks Pinball | USA | `00040000001e0300`
+Maze Breaker V | USA | `00040000001e0700`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
