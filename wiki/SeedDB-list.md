@@ -1,10 +1,10 @@
-This was last updated 24 October 2020.
+This was last updated 21 November 2020.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1814 seeds of known titles.
+This contains 1821 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1563,6 +1563,7 @@ Maze Breaker 2 | EUR | `00040000001dce00`
 Bricks Pinball 2 | EUR | `00040000001dcf00`
 Bricks Defender 2 | EUR | `00040000001dd000`
 WordHerd | EUR | `00040000001dd600`
+Kung Tutu | USA | `00040000001ddc00`
 Little Sheep | USA | `00040000001ddd00`
 JACK AND JANE JUNGLE ESCAPE | USA | `00040000001de300`
 DUNGEON RUNNER | USA | `00040000001de400`
@@ -1582,8 +1583,13 @@ Bricks Defender | USA | `00040000001dfb00`
 snake3d | USA | `00040000001dfc00`
 Maze Breaker 4 | USA | `00040000001dff00`
 Atlantis-6 | USA | `00040000001e0000`
+Bricks Defender 2 | USA | `00040000001e0200`
 Bricks Pinball | USA | `00040000001e0300`
 Maze Breaker V | USA | `00040000001e0700`
+Cazzarion Adventureland | USA | `00040000001e0c00`
+Maze Breaker VI | USA | `00040000001e0d00`
+Bricks Pinball 2 | USA | `00040000001e0e00`
+Bricks Defender 3 | USA | `00040000001e0f00`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1822,6 +1828,7 @@ Cazzarion | EUR | `000400000f713500`
 Slime Slayer | USA | `000400000f713600`
 War & Romance Visual Novel | EUR | `000400000f713800`
 Cazzarion | USA | `000400000f713e00`
+B.O.O.L: Master<br><br>labyrinth puzzles | USA | `000400000f714400`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
