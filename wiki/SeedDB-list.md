@@ -1,10 +1,10 @@
-This was last updated 21 November 2020.
+This was last updated 19 December 2020.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1821 seeds of known titles.
+This contains 1823 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1590,6 +1590,7 @@ Cazzarion Adventureland | USA | `00040000001e0c00`
 Maze Breaker VI | USA | `00040000001e0d00`
 Bricks Pinball 2 | USA | `00040000001e0e00`
 Bricks Defender 3 | USA | `00040000001e0f00`
+Bricks Pinball 3 | USA | `00040000001e1400`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1827,6 +1828,7 @@ Without Escape | USA | `000400000f713400`
 Cazzarion | EUR | `000400000f713500`
 Slime Slayer | USA | `000400000f713600`
 War & Romance Visual Novel | EUR | `000400000f713800`
+The Queen TV-Game 2 | USA | `000400000f713b00`
 Cazzarion | USA | `000400000f713e00`
 B.O.O.L: Master<br><br>labyrinth puzzles | USA | `000400000f714400`
 
@@ -1839,3 +1841,6 @@ Title ID | Name
 `000400000019b000` | Yo-kai Watch 2 Bony Spirits
 `000400000019b100` | Yo-kai Watch 2 Fleshy Souls
 `00040000001b2800` | YO-KAI WATCH 2:<br>PSYCHIC SPECTERS
+`00040000001dc800` | ???
+`00040000001e1a00` | ???
+`000400000f714300` | ???
