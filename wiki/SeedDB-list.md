@@ -1,10 +1,10 @@
-This was last updated 19 April 2021.
+This was last updated 13 May 2021.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1834 seeds of known titles.
+This contains 1835 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1842,6 +1842,7 @@ The Queen TV-Game 2 | USA | `000400000f713b00`
 Cazzarion | USA | `000400000f713e00`
 B.O.O.L: Master<br><br>labyrinth puzzles | EUR | `000400000f714300`
 B.O.O.L: Master<br><br>labyrinth puzzles | USA | `000400000f714400`
+Harold Reborn | USA | `000400000f714900`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
