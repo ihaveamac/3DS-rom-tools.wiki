@@ -1,10 +1,10 @@
-This was last updated 13 May 2021.
+This was last updated 26 May 2021.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1835 seeds of known titles.
+This contains 1836 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1570,6 +1570,7 @@ Little Sheep | USA | `00040000001ddd00`
 JACK AND JANE JUNGLE ESCAPE | USA | `00040000001de300`
 DUNGEON RUNNER | USA | `00040000001de400`
 Maze Breaker 2 | USA | `00040000001de600`
+Flying Axe | USA | `00040000001de800`
 Dark Island | USA | `00040000001de900`
 Mia's Picnic | USA | `00040000001deb00`
 WordHerd | USA | `00040000001dec00`
