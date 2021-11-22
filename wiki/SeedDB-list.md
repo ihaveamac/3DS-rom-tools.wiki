@@ -1,10 +1,10 @@
-This was last updated 25 September 2021.
+This was last updated 20 November 2021.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1837 seeds of known titles.
+This contains 1840 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1464,6 +1464,7 @@ Sanrio characters Picross | EUR | `00040000001d3100`
 スクエアピクト Block-a-Pix | JPN | `00040000001d3200`
 Sanrio characters Picross | USA | `00040000001d3400`
 Dragon Lapis | USA | `00040000001d3500`
+Moonbound | USA | `00040000001d3600`
 Japanese Rail Sim 3D <br><br>5 types of trains | EUR | `00040000001d3700`
 Rainbow Snake | EUR | `00040000001d3800`
 Japanese Rail Sim 3D <br><br>5 types of trains | USA | `00040000001d3900`
@@ -1844,7 +1845,9 @@ Cazzarion | USA | `000400000f713e00`
 B.O.O.L: Master<br><br>labyrinth puzzles | EUR | `000400000f714300`
 B.O.O.L: Master<br><br>labyrinth puzzles | USA | `000400000f714400`
 Harold Reborn | USA | `000400000f714900`
+Horseshoe Crab Rescue! | USA | `000400000f714a00`
 Harold's Walk | EUR | `000400000f714c00`
+Soccer Shootout | USA | `000400000f714e00`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
