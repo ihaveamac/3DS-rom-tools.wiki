@@ -1,10 +1,10 @@
-This was last updated 19 December 2021.
+This was last updated 28 December 2021.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1841 seeds of known titles.
+This contains 1842 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1849,6 +1849,7 @@ Horseshoe Crab Rescue! | USA | `000400000f714a00`
 Harold's Walk | EUR | `000400000f714c00`
 Harold Reborn | EUR | `000400000f714d00`
 Soccer Shootout | USA | `000400000f714e00`
+Gal Galaxy Pain | USA | `000400000f714f00`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
