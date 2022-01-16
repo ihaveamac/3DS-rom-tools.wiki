@@ -1,10 +1,10 @@
-This was last updated 28 December 2021.
+This was last updated 16 January 2021.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1842 seeds of known titles.
+This contains 1843 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1603,6 +1603,7 @@ Cazzarion Adventureland | EUR | `00040000001e1a00`
 Bricks Pinball V | USA | `00040000001e1b00`
 Bricks Defender V | USA | `00040000001e1c00`
 Bricks Pinball VI | USA | `00040000001e1d00`
+Moonbound | EUR | `00040000001e2200`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
