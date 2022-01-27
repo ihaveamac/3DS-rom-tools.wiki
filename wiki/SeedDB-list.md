@@ -1,4 +1,4 @@
-This was last updated 20 January 2021.
+This was last updated 27 January 2021.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
@@ -1862,3 +1862,4 @@ Title ID | Name
 `000400000019b000` | Yo-kai Watch 2 Bony Spirits
 `000400000019b100` | Yo-kai Watch 2 Fleshy Souls
 `00040000001b2800` | YO-KAI WATCH 2:<br>PSYCHIC SPECTERS
+`000400000f715500` | ???
