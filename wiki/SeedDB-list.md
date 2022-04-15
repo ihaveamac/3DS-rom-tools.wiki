@@ -1,10 +1,10 @@
-This was last updated 27 January 2021.
+This was last updated 14 April 2022.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1844 seeds of known titles.
+This contains 1848 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1604,6 +1604,7 @@ Bricks Pinball V | USA | `00040000001e1b00`
 Bricks Defender V | USA | `00040000001e1c00`
 Bricks Pinball VI | USA | `00040000001e1d00`
 Moonbound | EUR | `00040000001e2200`
+Fragrant Story | USA | `00040000001e2b00`
 CRYGHT | USA | `00040000001e3700`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
@@ -1852,6 +1853,9 @@ Harold's Walk | EUR | `000400000f714c00`
 Harold Reborn | EUR | `000400000f714d00`
 Soccer Shootout | USA | `000400000f714e00`
 Gal Galaxy Pain | USA | `000400000f714f00`
+NekoBop | USA | `000400000f715400`
+The Queen TV-Game 2 | EUR | `000400000f715500`
+Gal Galaxy Pain | EUR | `000400000f715700`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
@@ -1862,4 +1866,3 @@ Title ID | Name
 `000400000019b000` | Yo-kai Watch 2 Bony Spirits
 `000400000019b100` | Yo-kai Watch 2 Fleshy Souls
 `00040000001b2800` | YO-KAI WATCH 2:<br>PSYCHIC SPECTERS
-`000400000f715500` | ???
