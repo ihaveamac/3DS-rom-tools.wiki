@@ -1,10 +1,10 @@
-This was last updated 4 July 2022.
+This was last updated 1 August 2022.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1850 seeds of known titles.
+This contains 1851 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1585,6 +1585,7 @@ snake3d | EUR | `00040000001df700`
 Atlantis-6 | EUR | `00040000001df800`
 Bricks Defender | USA | `00040000001dfb00`
 snake3d | USA | `00040000001dfc00`
+Silver Falls - Ghoul Busters | USA | `00040000001dfd00`
 Maze Breaker 4 | USA | `00040000001dff00`
 Atlantis-6 | USA | `00040000001e0000`
 Bricks Defender 2 | USA | `00040000001e0200`
