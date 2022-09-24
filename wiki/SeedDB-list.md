@@ -1,10 +1,10 @@
-This was last updated 1 August 2022.
+This was last updated 24 September 2022.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1851 seeds of known titles.
+This contains 1854 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1608,6 +1608,7 @@ Moonbound | EUR | `00040000001e2200`
 Automaton Lung | USA | `00040000001e2300`
 Fragrant Story | USA | `00040000001e2b00`
 CRYGHT | USA | `00040000001e3700`
+Hunting & Camping:<br><br>in a singularity | USA | `00040000001e4600`
 Xenoblade \(영어\) | KOR | `000400000f700400`
 Xenoblade \(일본어\) | KOR | `000400000f700700`
 The Binding of Isaac: Rebirth | USA | `000400000f700800`
@@ -1859,6 +1860,8 @@ D.U.N.K.L.E.R | EUR | `000400000f715300`
 NekoBop | USA | `000400000f715400`
 The Queen TV-Game 2 | EUR | `000400000f715500`
 Gal Galaxy Pain | EUR | `000400000f715700`
+Shovel Software Insurance Claim | EUR | `000400000f715c00`
+Silver Falls - Guardians And Metal Exterminators | USA | `000400000f715f00`
 
 ## Unknown titles
 Seeds for these exist, but info about the title ID is a mystery.  Names added from [SciresM's pastebin](https://pastebin.com/fQHB5nzJ) or [another one](https://pastebin.com/6Gzuf5xv).
