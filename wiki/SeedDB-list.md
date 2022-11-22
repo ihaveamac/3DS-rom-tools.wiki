@@ -1,10 +1,10 @@
-This was last updated 24 September 2022.
+This was last updated 22 November 2022.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1854 seeds of known titles.
+This contains 1855 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1829,6 +1829,7 @@ UP UP BOT | USA | `000400000f711000`
 Games for Toddlers 2 | USA | `000400000f711300`
 Storm Chaser - Tornado Alley | USA | `000400000f711400`
 PENGUIN HOP | USA | `000400000f711900`
+CosmiBall 3D | USA | `000400000f711a00`
 Small World Z | USA | `000400000f711c00`
 Phasmophobia:<br><br>Hall of Specters 3D | USA | `000400000f711d00`
 RTO 3 | EUR | `000400000f711f00`
