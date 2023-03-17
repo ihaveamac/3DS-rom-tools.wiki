@@ -1,10 +1,10 @@
-This was last updated 22 November 2022.
+This was last updated 17 March 2023.
 
 [Download a `seeddb.bin` based on the contents below](https://github.com/ihaveamac/3DS-rom-tools/raw/master/seeddb/seeddb.bin)
 
 You may need to add extra seeds by installing a game and visiting its page in the eShop. Note that this only works for in-region games.
 
-This contains 1855 seeds of known titles.
+This contains 1857 seeds of known titles.
 
 Game | Region | Title ID
 --- | --- | ---
@@ -1607,6 +1607,8 @@ Bricks Pinball VI | USA | `00040000001e1d00`
 Moonbound | EUR | `00040000001e2200`
 Automaton Lung | USA | `00040000001e2300`
 Fragrant Story | USA | `00040000001e2b00`
+Silver Falls Gaiden Deathly Delusion Destroyers | USA | `00040000001e3200`
+Otosan: Nintendo 3DS Edition | USA | `00040000001e3400`
 CRYGHT | USA | `00040000001e3700`
 Hunting & Camping:<br><br>in a singularity | USA | `00040000001e4600`
 Xenoblade \(영어\) | KOR | `000400000f700400`
